@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:08+00:00",
+ "updated": "2026-12-09T03:48+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -415,7 +415,9 @@
   "10.1109/tap.2026.3749014": "2026-12-08",
   "10.1109/tvt.2026.3724182": "2026-12-08",
   "10.1109/lwc.2026.3759412": "2026-12-08",
-  "10.1109/ojap.2026.3667295": "2026-12-08"
+  "10.1109/ojap.2026.3667295": "2026-12-08",
+  "10.1109/tap.2026.3759462": "2026-12-09",
+  "10.1109/tcsi.2026.3747892": "2026-12-09"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -628,7 +630,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-08",
+ "crossref_created": "2026-12-09",
  "crossref_version": 2,
  "papers": [
   {
@@ -10816,7 +10818,6 @@
    ],
    "abstract": "Integrated sensing and communication (ISAC) has emerged as a key technology for 6G wireless networks. In this paper, wireless sensing for the indoor multi-person tracking is explored with 6G mmWave ISAC systems. To limit the sensing overhead, a sparse deployment of sensing reference signals (RS) is applied in the orthogonal frequency-division multiplexing (OFDM) frame, where the channel state information (CSI) at the sensing RS is extracted for the multi-person tracking. To enable a robust tracking of multiple persons in a complex indoor environment, three key mechanisms are proposed: 1) a modified moving target indicator (MTI) scheme is proposed to remove the static environmental clutter under a sparse RS time spacing; 2) an effective target identification mechanism is developed to exclude false target points; 3) the Kalman filter with a penalty association algorithm is designed to associate the detected points with the right tracks, especially handling the crossover case of two tracks. With the above mechanisms, multiple persons can be effectively tracked with an extremely low sensing overhead. An mmWave bistatic ISAC prototype system at 26 GHz with 500 MHz bandwidth has been developed to validate our design, where the overhead of the sensing RS is less than 0.005\\%. Experimental results demonstrate that our proposed design achieves a median position error of 12 cm for multi-person tracking with path-crossing in the indoor environment with a single receiver.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IEEE Wireless Communications Letters",
    "dois": [
     "10.1109/lwc.2026.3698810",
@@ -10830,7 +10831,8 @@
    "note": "Published in IEEE Wireless Communications Letters, 2026",
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
+   "pose": false,
+   "date_q": 3
   },
   {
    "id": "arxiv:2506.06757",
@@ -10842,7 +10844,6 @@
    ],
    "abstract": "To translate synthetic aperture radar (SAR) image into interpretable forms for human understanding is the ultimate goal of SAR advanced information retrieval. Existing methods mainly focus on 3D surface reconstruction or local geometric feature extraction of targets, neglecting the role of structural modeling in capturing semantic information. This paper proposes a novel task: SAR target structure recovery, which aims to infer the components of a target and the structural relationships between its components, specifically symmetry and adjacency, from a single-view SAR image. Through learning the structural consistency and geometric diversity across the same type of targets as observed in different SAR images, it aims to derive the semantic representation of target directly from its 2D SAR image. To solve this challenging task, a two-step algorithmic framework based on structural descriptors is developed. Specifically, in the training phase, it first detects 2D keypoints from real SAR images, and then learns the mapping from these keypoints to 3D hierarchical structures using simulated data. During the testing phase, these two steps are integrated to infer the 3D structure from real SAR images. Experimental results validated the effectiveness of each step and demonstrated, for the first time, that 3D semantic structural representation of aircraft targets can be directly derived from a single-view SAR image.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IEEE Transactions on Image Processing",
    "dois": [
     "10.1109/tip.2026.3743079",
@@ -10855,7 +10856,8 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/jsen.2025.3630323",
@@ -10871,7 +10873,6 @@
    ],
    "abstract": "Rehabilitation exercise after breast cancer surgery is very important for the recovery of female patients. Unfortunately, the shortage of professional nursing staff has resulted in the inability to monitor patients exercise in real-time. Human activity recognition (HAR) technology based on visual sensors can alleviate the current situation, but the technology has the risk of disclosing the privacy of patients. Wireless human action sensing (esp. mmWave radar) technology can protect patients privacy, which is a potential solution. However, the rehabilitation nursing exercises after breast cancer surgery are mainly completed by the upper limbs, and the research on recognizing such actions based on a radar sensing system is still blank. Thus, we propose a high-precision breast cancer postoperative rehabilitation nursing action recognition system using commercial millimeter-wave radar, termed mm-BCRAR. In this paper, we first extract the range-time map (RTM) and micro-Doppler map (MDM) of rehabilitation action. Then, a multi-feature enhancement fusion network is constructed, termed MFEF-Net, which extracts the key features of rehabilitation actions by a deep neural network and attention mechanism. In addition, we design a joint loss function to distinguish the similarity between samples to improve the recognition accuracy of the system. Finally, the experimental results show that the overall accuracy of the mm-BCRAR system in recognizing 9 different rehabilitation actions is 98.44%, and it has good generalization. The method proposed in this paper has good application potential in helping medical staff to monitor the rehabilitation exercise of patients with breast cancer after surgery.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IEEE Sensors Journal",
    "dois": [
     "10.1109/jsen.2025.3630323"
@@ -10881,7 +10882,9 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/jsen.2025.3633200",
@@ -10896,7 +10899,6 @@
    ],
    "abstract": "Millimeter-wave radar offers advantages such as insensitivity to lighting conditions, strong environmental adaptability, non-contact sensing, and inherent protection of user privacy. These characteristics have led to its increasing application in human activity recognition, with promising use cases in smart homes, healthcare monitoring, and security systems. However, during radar data acquisition, substantial background interference and noise can significantly reduce recognition accuracy. To address this issue, this paper proposes a human action recognition method that integrates a deep convolutional autoencoder with a multi-scale attention mechanism. In the preprocessing stage, phase mean subtraction and moving average filtering are applied to suppress static background clutter in the radar micro-Doppler features. Subsequently, feature denoising and enhancement are performed using a convolutional autoencoder and attention modules to improve focus on motion-relevant regions. Experimental results demonstrate that the proposed method achieves over 96% accuracy on both a self-constructed dataset and a public benchmark dataset. Furthermore, the model maintains high recognition performance under low signal-to-noise ratio conditions, confirming its robustness and effectiveness in complex environments.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IEEE Sensors Journal",
    "dois": [
     "10.1109/jsen.2025.3633200"
@@ -10906,7 +10908,9 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/tim.2025.3650236",
@@ -11557,41 +11561,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": true
-  },
-  {
-   "id": "arxiv:2512.07136",
-   "title": "A Large-Scale Multimodal Dataset and Benchmarks for Human Activity Scene Understanding and Reasoning",
-   "authors": [
-    "Siyang Jiang",
-    "Mu Yuan",
-    "Xiang Ji",
-    "Bufang Yang",
-    "Zeyu Liu",
-    "Lilin Xu",
-    "Yang Li",
-    "Yuting He",
-    "Liran Dong",
-    "Wenrui Lu",
-    "Zhenyu Yan",
-    "Xiaofan Jiang",
-    "Wei Gao",
-    "Hongkai Chen",
-    "Guoliang Xing"
-   ],
-   "abstract": "Multimodal human action recognition (HAR) leverages complementary sensors for activity classification. Beyond recognition, recent advances in large language models (LLMs) enable detailed descriptions and causal reasoning, motivating new tasks: human action understanding (HAU) and human action reasoning (HARn). However, most LLMs, especially large vision language models (LVLMs), struggle with non-RGB modalities such as depth, IMU, and mmWave due to the lack of large-scale data-caption resources. Existing HAR datasets mainly provide coarse data-label annotations, which are insufficient to capture fine-grained action dynamics needed for HAU and HARn. We consider two ground-truth pair types: (1) data label (discrete category) and (2) data caption (textual description). Naively generating captions from labels often lacks logical and spatiotemporal consistency. We introduce CUHK-X, a large-scale multimodal dataset and benchmark suite for HAR, HAU, and HARn. CUHK-X contains 58,445 samples covering 40 actions performed by 30 participants across two indoor environments. To improve caption consistency, we propose a prompt-based scene creation method that leverages LLMs to generate logically connected activity sequences, followed by human validation. CUHK-X includes three benchmarks with six evaluation tasks. Experiments report average accuracies of 76.52% (HAR), 40.76% (HAU), and 70.25% (HARn). CUHK-X aims to enable the community to apply and develop data-intensive learning methods for robust, multimodal human activity analysis. Project page and code: https://openaiotlab.github.io/CUHK-X/ and https://github.com/openaiotlab/CUHK-X.",
-   "published": "2025-12-08",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2512.07136"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2512.07136v1",
-    "PDF": "https://arxiv.org/pdf/2512.07136v1"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
-   "pose": false
   },
   {
    "id": "10.1145/3743093.3770996",
@@ -18609,7 +18578,6 @@
    ],
    "abstract": "Human pose estimation involves detecting and tracking the positions of various body parts using input data from sources such as images, videos, or motion and inertial sensors. This paper presents a novel approach to human pose estimation using machine learning algorithms to predict human posture and translate them into robot motion commands using ultra-wideband (UWB) nodes, as an alternative to motion sensors. The study utilizes five UWB sensors implemented on the human body to enable the classification of still poses and more robust posture recognition. This approach ensures effective posture recognition across a variety of subjects. These range measurements serve as input features for posture prediction models, which are implemented and compared for accuracy. For this purpose, machine learning algorithms including K-Nearest Neighbors (KNN), Support Vector Machine (SVM), and deep Multi-Layer Perceptron (MLP) neural network are employed and compared in predicting corresponding postures. We demonstrate the proposed approach for real-time control of different mobile/aerial robots with inference implemented in a ROS 2 node. Experimental results demonstrate the efficacy of the approach, showcasing successful prediction of human posture and corresponding robot movements with high accuracy.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "IEEE Sensors Journal",
    "dois": [
     "10.1109/jsen.2024.3493256",
@@ -18622,7 +18590,8 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/jiot.2024.3476350",
@@ -18638,7 +18607,6 @@
    ],
    "abstract": "Nowadays, human pose estimation (HPE) is widely used in several application areas. The current mainstream method based on vision suffers from privacy leakage and relies on lighting conditions. To adopt a more privacy-preserving and pervasive HPE approach, recent studies have implemented 3-D HPE using commodity radio frequency (RF) signals. However, RF-based HPE faces issues, such as resolution limitations and complex data processing, which makes it challenging to extract and utilize multiscale human activity features. In this article, we propose mmHPE, a novel approach to detect and reconstruct 3-D human posture in multiscale scenarios using a single millimeter wave radar. mmHPE consists of three main parts. Specifically, we develop a 3-D target detection network (TDN) and design an optimized loss function for it to enhance its 3-D target bounding box (BBox) detection capability in radar 3-D space. Next, an enhanced point cloud generator (EPCG) algorithm based on the 3-D target BBox is proposed to generate a stable and accurate point cloud of the target. Furthermore, we design a multiscale coarse-fine HPE network (CFN) ranging from approximate to precise estimation for reconstructing a 3-D skeleton from point cloud data. Extensive experiments demonstrate that our method surpasses other methods for 3-D human pose reconstruction in multiscale scenes, with an average error of 4.50 cm. Our method is robust enough to accurately estimate the target pose even in occluded or low-light scenes.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "IEEE Internet of Things Journal",
    "dois": [
     "10.1109/jiot.2024.3476350"
@@ -18648,7 +18616,9 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": true
+   "pose": true,
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1145/3696409.3700254",
@@ -24823,7 +24793,6 @@
    ],
    "abstract": "",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IEEE Internet of Things Journal",
    "dois": [
     "10.1109/jiot.2025.3622658"
@@ -24831,7 +24800,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/jiot.2025.3622658"
    },
-   "added": "2026-12-08T11:08+00:00"
+   "added": "2026-12-08T11:08+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/lawp.2025.3623346",
@@ -25872,6 +25843,45 @@
     "PDF": "https://doi.org/10.1109/ojap.2026.3667295"
    },
    "added": "2026-12-08T11:08+00:00"
+  },
+  {
+   "id": "10.1109/tap.2026.3759462",
+   "title": "Wideband, Multi-Beam, Millimeter Wave Hourglass Reflectors for 360\u00b0 Azimuth Sensing",
+   "authors": [
+    "Benjamin S. Cross",
+    "Dejan S. Filipovic"
+   ],
+   "abstract": "",
+   "published": "2026-12-08",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Antennas and Propagation",
+   "dois": [
+    "10.1109/tap.2026.3759462"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tap.2026.3759462"
+   },
+   "added": "2026-12-09T03:48+00:00"
+  },
+  {
+   "id": "10.1109/tcsi.2026.3747892",
+   "title": "A CMOS Ising Machine Using Millimeter-Wave Coupled LC Oscillators",
+   "authors": [
+    "Adam Belkhadir",
+    "Aylin Bayrak",
+    "Aritra Banerjee"
+   ],
+   "abstract": "",
+   "published": "2026-12-08",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
+   "dois": [
+    "10.1109/tcsi.2026.3747892"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tcsi.2026.3747892"
+   },
+   "added": "2026-12-09T03:48+00:00"
   }
  ]
 }
