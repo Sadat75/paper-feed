@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:48+00:00",
+ "updated": "2026-12-10T07:40+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -417,7 +417,8 @@
   "10.1109/lwc.2026.3759412": "2026-12-08",
   "10.1109/ojap.2026.3667295": "2026-12-08",
   "10.1109/tap.2026.3759462": "2026-12-09",
-  "10.1109/tcsi.2026.3747892": "2026-12-09"
+  "10.1109/tcsi.2026.3747892": "2026-12-09",
+  "10.1109/trs.2026.3760716": "2026-12-10"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -630,9 +631,55 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-09",
+ "crossref_created": "2026-12-10",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.15153",
+   "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
+   "authors": [
+    "Praval Gupta",
+    "Ayon Borthakur"
+   ],
+   "abstract": "Spiking neural networks and state-space models offer complementary approaches to efficient sequence processing, combining sparse event-driven computation with scalable long-range modelling without quadratic dependence on sequence length. Existing spiking state-space models focus largely on generic sequence modelling, with limited exploration in radar sensing and signal processing. We propose radar-oriented spiking state-space models (RFspkSSM), built around a second-order oscillatory spiking state-space model (OscSpikeSSM) that combines trainable neuronal parameterisations with stability-constrained oscillatory dynamics. For radar sensing, the core extends to structured point clouds, multi-view heatmaps, and radar-IMU representations spanning applications such as activity and gesture recognition, 3D human and hand pose estimation, and raw FMCW signal processing. Across ten benchmark datasets, RFspkSSM efficiently outperform baselines. More specifically, RFspkSSM attains 96.8% accuracy in radar gesture recognition, reduces pose centre-distance error to 9.2 cm (3.41 x lower), uses up to 125 x fewer parameters for mmWave recognition, and achieves up to 3.6 x lower theoretical compute energy in radar signal processing. Our results show that RFspkSSM generalises across heterogeneous sequence and radar representations, combining strong task performance with efficient modelling that learns spectral processing from sequence data.",
+   "published": "2026-12-09",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.15153"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.15153v1",
+    "PDF": "https://arxiv.org/pdf/2612.15153v1"
+   },
+   "added": "2026-12-10T07:40+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2612.14047",
+   "title": "WiMLoGeR: Spatially Resolved Multi-Person Gesture Recognition with Distributed Radar",
+   "authors": [
+    "Aritrik Ghosh",
+    "Vijay Kumar Singh",
+    "Mukulika Maity",
+    "Nirupam Roy"
+   ],
+   "abstract": "Jointly recognizing the gestures of multiple people and where each occurs enables a range of applications in shared spaces, including location-specific device control, behavior monitoring, and anomaly detection. Achieving this with wireless signals raises three intertwined challenges: which regions can be told apart depends on the collective geometry of the transceivers, the reflections of people gesturing at the same time overlap and the same gesture looks different from each sensing viewpoint, and training a model for every deployment is prohibitively labor-intensive. We propose WiMLoGeR, a camera-free distributed radar built from commercial off-the-shelf (COTS) ultra-wideband modules that addresses these challenges. A geometry-aware placement optimizes the transceiver positions and derives tessellated zones that the resulting transmitter-receiver pairs can distinguish. A zone-conditioned, Doppler-aware neural beamformer fuses the observations, associating concurrent gestures with their zones. The system is trained on physics-based electromagnetic simulation for radar systems and transferred to real hardware through a sim-to-real transformation. In simulation, WiMLoGeR reaches F1-scores of 96% at unseen scenarios; in real-world experiments with up to four people gesturing simultaneously, it achieves 71% zero-shot, without labeled real-world data, and 91% with only eight labeled samples.",
+   "published": "2026-12-08",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.14047"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.14047v1",
+    "PDF": "https://arxiv.org/pdf/2612.14047v1"
+   },
+   "added": "2026-12-10T07:40+00:00",
+   "tab": "preprint",
+   "pose": false
+  },
   {
    "id": "arxiv:2612.11655",
    "title": "RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar",
@@ -25882,6 +25929,27 @@
     "Publisher": "https://doi.org/10.1109/tcsi.2026.3747892"
    },
    "added": "2026-12-09T03:48+00:00"
+  },
+  {
+   "id": "10.1109/trs.2026.3760716",
+   "title": "Perception Action Cycle Adaptive FMCW Radar: Experimental Over-the-Air Validation",
+   "authors": [
+    "Rikki Masson",
+    "Robert S. C. Winter",
+    "Colin Horne",
+    "Matthew Ritchie"
+   ],
+   "abstract": "",
+   "published": "2026-12-09",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Radar Systems",
+   "dois": [
+    "10.1109/trs.2026.3760716"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/trs.2026.3760716"
+   },
+   "added": "2026-12-10T07:40+00:00"
   }
  ]
 }
