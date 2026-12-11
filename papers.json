@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:40+00:00",
+ "updated": "2026-12-11T09:16+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -418,7 +418,9 @@
   "10.1109/ojap.2026.3667295": "2026-12-08",
   "10.1109/tap.2026.3759462": "2026-12-09",
   "10.1109/tcsi.2026.3747892": "2026-12-09",
-  "10.1109/trs.2026.3760716": "2026-12-10"
+  "10.1109/trs.2026.3760716": "2026-12-10",
+  "10.1109/lwc.2026.3762842": "2026-12-11",
+  "10.1109/tmc.2026.3762146": "2026-12-11"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -631,9 +633,62 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-10",
+ "crossref_created": "2026-12-11",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.15958",
+   "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+   "authors": [
+    "Tarik Reza Toha",
+    "Gengwei Zhang",
+    "Zhenyu Wang",
+    "Tianlong Chen",
+    "Shahriar Nirjon"
+   ],
+   "abstract": "Video is the most direct record of human activity, but cameras are often unwelcome in private spaces. We ask whether wearable sensors can produce video of a person in their own room with no camera at run time. Existing wearable methods either drift or cannot place the person in the room. We present AnchorPoser, which reads six body-worn tags, each recording inertial (IMU) motion and distances to fixed ultra-wideband (UWB) anchors. A physics-grounded denoiser keeps the sensor physics and corrects each tag's readings with a predicted uncertainty, and a per-tag tracker combines the corrected distances with the IMU's motion. A recurrent network then predicts the full-body pose and places the body around the waist tag's track, and the pose drives a 3D Gaussian avatar in a scan of the room. We collect W2V, a dataset of 264 sessions (1.6 h) from 13 subjects with wearable sensors, RGB-D video and a 3D scan of the room. AnchorPoser places the body 7.6 cm from the reference on W2V, against 11.6 cm for the best baseline, and processes each 30 Hz tick in 27.5 ms. It has the lowest placement and body-floor contact error on W2V and three public datasets with simulated anchors, and the lowest pose error in most cases. Its avatar matches the person in the real camera as closely as a render of the reference does. As the avatar shows none of the wearer's appearance, such video could support home rehabilitation and elder care.",
+   "published": "2026-12-10",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.15958"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.15958v1",
+    "PDF": "https://arxiv.org/pdf/2612.15958v1"
+   },
+   "added": "2026-12-11T09:16+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "10.1109/tmc.2026.3762146",
+   "title": "mmDEAR++: mmWave Point Cloud Density Enhancement for Cross-domain Accurate Human Body Reconstruction",
+   "authors": [
+    "Jiarui Yang",
+    "Songpengcheng Xia",
+    "Zengyuan Lai",
+    "Lan Sun",
+    "Lizhou Lin",
+    "Zhen Sun",
+    "Qi Wu",
+    "Pengwen Xiong",
+    "Ling Pei"
+   ],
+   "abstract": "",
+   "published": "2026-12-10",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3762146"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3762146"
+   },
+   "added": "2026-12-11T09:16+00:00",
+   "tab": "ieee",
+   "pose": true
+  },
   {
    "id": "arxiv:2612.15153",
    "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
@@ -677,6 +732,34 @@
     "PDF": "https://arxiv.org/pdf/2612.14047v1"
    },
    "added": "2026-12-10T07:40+00:00",
+   "tab": "preprint",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2612.15604",
+   "title": "HumaRadar: A High-Fidelity Differentiable Millimeter-Wave Radar Simulator for Human Sensing",
+   "authors": [
+    "Runnan Si",
+    "Raied Caromi",
+    "Samuel Berweger",
+    "Jelena Senic",
+    "Camillo Gentile",
+    "Longfei Shangguan",
+    "Kyle Jamieson",
+    "Zhenlin An"
+   ],
+   "abstract": "Millimeter-wave (mmWave) radar enables reliable human sensing in settings where camera use is constrained by limited visibility or privacy concerns. However, collecting high-resolution radar data requires expensive, complex hardware, making large-scale acquisition challenging. Simulation offers a scalable way to address this shortage, but its fidelity depends on accurate modeling and calibration with high-quality real measurements. The National Institute of Standards and Technology (NIST) developed a bistatic radar platform with 64 transmit and 256 receive antennas and collected two high-resolution human sensing datasets. To our knowledge, its physical receive array is the largest publicly reported for such datasets, with approximately 5.3 times the previous maximum antenna count. Using these datasets, we develop HumaRadar, a high-fidelity, physics-inspired and differentiable mmWave radar simulator that can accurately synthesize radar signals for large antenna arrays. To reproduce both the spatial structure and strength of human reflections, we introduce a calibration strategy that optimizes regional material parameters by jointly matching simulated and measured spatial heatmaps and echo energy. Cross-subject evaluation on the Walking and Gesture datasets shows that HumaRadar improves average heatmap correlation by 7.6% and 16.8%, respectively, while reducing absolute echo energy error by 8.3% and 16.8% over the strongest evaluated baselines. Demo videos and more technical details are in supplementary materials. Project repository: https://github.com/Pervasive-Intelligence-Lab/humaradar-project",
+   "published": "2026-12-08",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.15604"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.15604v1",
+    "PDF": "https://arxiv.org/pdf/2612.15604v1"
+   },
+   "added": "2026-12-11T09:16+00:00",
    "tab": "preprint",
    "pose": false
   },
@@ -6102,6 +6185,34 @@
    "date_checked": true,
    "date_q": 2,
    "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2606.28396",
+   "title": "RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception",
+   "authors": [
+    "Emily Bejerano",
+    "Federico Tondolo",
+    "Devang Gupta",
+    "Aaron Mano Cherian",
+    "Taeyoo Kim",
+    "Ayaan Qayyum",
+    "Xiaofan Yu",
+    "Xiaofan Jiang"
+   ],
+   "abstract": "Millimeter-wave (mmWave) radar offers a promising alternative to cameras for indoor object recognition under challenging visual conditions, such as poor lighting and glare, yet labeled radar data remains scarce. Existing radar synthesis frameworks primarily target human activities, driving scenes, or isolated objects. Recognizing static objects in real indoor environments remains challenging due to complex signal reflections that depend on object geometry, material composition, surrounding structures, and sensing viewpoints. In this paper, we present RadarTwin, a scalable radar synthesis framework that transforms readily available 3D scene scans and object models into realistic radar signatures for indoor object recognition. Our key insight is that even geometrically imperfect 3D models can capture discriminative scattering patterns across viewpoints, enabling recognition without prior radar recordings of target objects or trained recognition models. RadarTwin integrates three components: (1) automated material inference using vision-language models (VLMs), (2) object-centric radar synthesis accounting for materials, surrounding structures, and sensing viewpoints, and (3) object recognition through matching synthesized and measured radar signatures. Across 19 household objects, synthesized and measured signal strengths achieve a correlation of 0.78 at 1 m. Experiments with a mobile robot across five indoor environments demonstrate that RadarTwin achieves 60% recognition accuracy using only synthesized reference signatures, outperforming existing radar synthesis baselines that achieve at most 47%.",
+   "published": "2026-06-24",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2606.28396"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2606.28396v2",
+    "PDF": "https://arxiv.org/pdf/2606.28396v2"
+   },
+   "added": "2026-12-11T09:16+00:00",
+   "tab": "preprint",
    "pose": false
   },
   {
@@ -25950,6 +26061,25 @@
     "Publisher": "https://doi.org/10.1109/trs.2026.3760716"
    },
    "added": "2026-12-10T07:40+00:00"
+  },
+  {
+   "id": "10.1109/lwc.2026.3762842",
+   "title": "Breathing-Waveform Reconstruction Using Millimeter-Wave ISAC: Model-Based versus Learned Estimation",
+   "authors": [
+    "Bixing Yan",
+    "Yang Miao"
+   ],
+   "abstract": "",
+   "published": "2026-12-10",
+   "date_q": 2,
+   "venue": "IEEE Wireless Communications Letters",
+   "dois": [
+    "10.1109/lwc.2026.3762842"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lwc.2026.3762842"
+   },
+   "added": "2026-12-11T09:16+00:00"
   }
  ]
 }
