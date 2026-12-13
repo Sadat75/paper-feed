@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:40+00:00",
+ "updated": "2026-12-13T07:36+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -422,7 +422,9 @@
   "10.1109/lwc.2026.3762842": "2026-12-11",
   "10.1109/tmc.2026.3762146": "2026-12-11",
   "10.1109/tap.2026.3755957": "2026-12-12",
-  "10.1109/jiot.2026.3762866": "2026-12-12"
+  "10.1109/jiot.2026.3762866": "2026-12-12",
+  "10.1109/lsp.2026.3762477": "2026-12-13",
+  "10.1109/lcomm.2026.3760858": "2026-12-13"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -635,7 +637,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-12",
+ "crossref_created": "2026-12-13",
  "crossref_version": 2,
  "papers": [
   {
@@ -677,7 +679,7 @@
     "Pengwen Xiong",
     "Ling Pei"
    ],
-   "abstract": "",
+   "abstract": "While human body reconstruction has been extensively studied, methods relying on RGB cameras face limitations due to privacy concerns and poor performance in adverse environments. Millimeter-wave (mmWave) radar offers a robust alternative, yet its application is hindered by inherent point cloud sparsity and significant domain gaps arising from diverse sensing hardware. To address these challenges, we propose mmDEAR++, an innovative two-stage framework for cross-domain human body reconstruction through supervised domain adaptation with limited target-domain annotations. First, a point cloud enhancement module is designed to generate a more complete body representation and mitigate the domain gaps. This module uses RGB-derived human masks as supervision during offline training, while inference requires only radar point clouds, enabling camera-free inference. Second, a 2D-3D aware reconstruction module effectively combines the enhanced point clouds, which provide detailed shape information, with the raw point clouds' rich 3D spatial data. This module employs a 2D-3D lifting strategy to achieve accurate cross-domain reconstruction. To comprehensively evaluate our method, we collect and open-source a new MoCap-based mmWave dataset specifically designed for cross-domain evaluation. Extensive results demonstrate that mmDEAR++ significantly outperforms state-of-the-art methods in both accuracy and generalization. Furthermore, our enhancement module improves reconstruction performance across the evaluated models when incorporated during training under supervised domain adaptation.",
    "published": "2026-12-10",
    "date_q": 2,
    "venue": "IEEE Transactions on Mobile Computing",
@@ -690,6 +692,53 @@
    "added": "2026-12-11T09:16+00:00",
    "tab": "ieee",
    "pose": true
+  },
+  {
+   "id": "10.1109/lwc.2026.3762842",
+   "title": "Breathing-Waveform Reconstruction Using Millimeter-Wave ISAC: Model-Based versus Learned Estimation",
+   "authors": [
+    "Bixing Yan",
+    "Yang Miao"
+   ],
+   "abstract": "Contactless respiration monitoring is a promising application of integrated sensing and communication (ISAC), yet most studies estimate breathing rate on near-stationary subjects. This letter reconstructs the normalized respiration waveform from a 28.25GHz millimeter-wave ISAC sensing link, validated against optical motion capture (four subjects, 12 recordings). A common-mode phase-disturbance model provides a Cram\u00e9r\u2013Rao lower bound under stated assumptions. Calibrated from the same full-band phase and optical reference, its correlation prediction approximately describes the observed dependence on retained subcarrier count. Under cross-scenario evaluation with test participants excluded from training, breathing-band filtering increases the learned estimator\u2019s mean correlation from 0.38 to 0.62, compared with 0.63 for the full-band model-based estimator. Matching this preprocessing substantially reduces the observed performance gap on this dataset. With 1/64 of the subcarriers, the correlation changes only from 0.63 to 0.61.",
+   "published": "2026-12-10",
+   "date_q": 2,
+   "venue": "IEEE Wireless Communications Letters",
+   "dois": [
+    "10.1109/lwc.2026.3762842"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lwc.2026.3762842"
+   },
+   "added": "2026-12-11T09:16+00:00",
+   "tab": "ieee",
+   "pose": true
+  },
+  {
+   "id": "10.1109/ojap.2026.3762380",
+   "title": "Forearm Metallization for Enhanced End-Fire Propagation of a 24 GHz Uda\u2013Yagi Monopole Antenna",
+   "authors": [
+    "Wasi Ur Rehman Khan",
+    "Max James Ammann",
+    "Hossein Raghib Hokmabadi",
+    "William G. Scanlon",
+    "Adam Z. Narbudowicz"
+   ],
+   "abstract": "This paper presents a 24 GHz Uda\u2013Yagi monopole array antenna for millimetre-wave (mmWave) on-body communications and investigates the use of forearm metallization to mitigate the performance degradation caused by the human body. The proposed antenna has overall dimensions of 15 \u00d7 12.5 \u00d7 4.3 mm3(1.15\u03bb0\u00d7 1.0\u03bb0\u00d7 0.33\u03bb0) and comprises an array of driven monopole elements, a metallic wall reflector, and parasitic directors to produce end-fire radiation. In free space, the antenna exhibits a simulated impedance bandwidth of 1.5 GHz (23.8\u201325.3 GHz), compared with a measured impedance bandwidth of 1.2 GHz (23.7\u201324.9 GHz), and achieves a realised end-fire gain of 10 dBi and a radiation efficiency of 90%. When positioned on a forearm phantom, strong near-field coupling and electromagnetic absorption within lossy tissue reduce the realised gain and radiation efficiency to 2.7 dBi and 39%, respectively. To overcome these limitations, metallic strips are introduced within the antenna near field on the forearm. Metallic strips of 20 mm and 40 mm length increase the realised end-fire gain by 1.9 dB and 2.8 dB, respectively. Furthermore, the narrow metallic strips increase the realized gain of the main beam beyond the level observed for the lossless free-space measurement. This demonstrates that appropriately positioned forearm metallization can not only compensate for tissue-induced losses but also enhance end-fire radiation. Measured and simulated results are in close agreement, confirming the effectiveness of this simple, low-cost technique for improving mmWave on-body antenna performance.",
+   "published": "2026-12-10",
+   "venue": "IEEE Open Journal of Antennas and Propagation",
+   "dois": [
+    "10.1109/ojap.2026.3762380"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ojap.2026.3762380",
+    "PDF": "https://doi.org/10.1109/ojap.2026.3762380"
+   },
+   "added": "2026-12-13T07:36+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
+   "pose": false
   },
   {
    "id": "arxiv:2612.15153",
@@ -763,6 +812,34 @@
    },
    "added": "2026-12-11T09:16+00:00",
    "tab": "preprint",
+   "pose": false
+  },
+  {
+   "id": "10.1109/tmtt.2026.3758748",
+   "title": "A Low-Power Cascadable Two-TX Four-RX Radar Transceiver in D-Band With Antenna-in-Package and 2-D MIMO Operation",
+   "authors": [
+    "Julien Baumgartner",
+    "Vincent Lammert",
+    "Zunnurain Ahmad",
+    "Hans Peter Forstner",
+    "Tetiana Oleksiivna Baluta",
+    "H. Knapp",
+    "J\u00fcrgen Hartmann",
+    "\u0412\u0430\u0434\u0438\u043c \u0406\u0441\u0441\u0430\u043a\u043e\u0432"
+   ],
+   "abstract": "This article presents a fully integrated 140 GHz two-TX four-RX frequency-modulated continuous wave (FMCW) radar transceiver fabricated in 90 nm SiGe BiCMOS technology, targeting low-power, high-resolution sensing for automotive in-cabin applications. The transceiver combines a laminate antenna-in-package (AiP) with a staggered 2-D virtual aperture and experimental 2-D multiple-input multiple-output (MIMO) radar imaging, at the lowest per-channel power consumption among the multichannel D-band transceivers compared in this work, including on-chip local oscillator (LO) generation and distribution, and at a correspondingly low transmit output power. The transceiver is assembled in a laminate ball grid array (BGA) package housing six staggered patch antennas. A bidirectional primary\u2013secondary LO interface lets secondary units operate from the LO of the primary unit without an oscillator or phase-locked loop of their own, and is verified in a two-chip arrangement. An on-chip push\u2013push voltage-controlled oscillator (VCO) covers 125\u2013155 GHz with a phase noise of \u221292.2 dBc/Hz at 1 MHz offset. The module draws 360 mW in primary mode (60 mW per channel) and 265 mW in secondary mode (44 mW per channel) from a 1.8 V supply. The mixer-first receiver achieves a conversion gain (CG) of 14 dB, a noise figure (NF) of 14.2 dB, and an$\\mathit {IP}_{\\text {1dB}}$of \u22123.4 dBm. The transmitter delivers a peak equivalent isotropic radiated power (EIRP) of 5.5 and 1.86dBm at boresight. System-level measurements using a phase-locked loop (PLL) synchronized FMCW chirp spanning 25.6 GHz demonstrate a range resolution of 6.41 mm. The staggered virtual aperture formed by the in-package antennas enables joint azimuth and elevation angle estimation, demonstrated through 2-D MIMO imaging of spatially separated targets.",
+   "published": "2026-12-08",
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3758748"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3758748"
+   },
+   "added": "2026-12-13T07:36+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
    "pose": false
   },
   {
@@ -4105,7 +4182,8 @@
     "10.1109/tim.2026.3729019"
    ],
    "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3729019"
+    "Publisher": "https://doi.org/10.1109/tim.2026.3729019",
+    "PDF": "https://hdl.handle.net/2078.5/279554"
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
@@ -10158,27 +10236,6 @@
    "pose": false
   },
   {
-   "id": "arxiv:2602.05344",
-   "title": "Wi-Fi Radar via Over-the-Air Referencing: Bridging Wi-Fi Sensing and Bistatic Radar",
-   "authors": [
-    "Koji Yamamoto"
-   ],
-   "abstract": "Wi-Fi channel state information (CSI), which is originally acquired for communication purposes, has recently been reused for sensing and radar-like functionalities. However, in practical Wi-Fi systems with independent clocks at the transmitter and receiver, the lack of a common delay and phase reference fundamentally precludes phase-coherent radar-like delay--Doppler analysis. By exploiting the line-of-sight (LoS) path component, i.e., the earliest-arriving direct path, as an over-the-air (OTA) reference for delay and phase, we propose an OTA LoS-path referencing scheme, termed LoSRef, that enables delay calibration and phase alignment under this practical constraint. Unlike conventional Wi-Fi bistatic radar systems that rely on wired reference signals or dedicated reference antennas, the proposed LoSRef-based framework enables phase-coherent bistatic radar-like operation that can be integrated into typically deployed Wi-Fi systems. Through human gait and respiration experiments in indoor environments, we demonstrate that phase-coherent channel impulse responses and corresponding delay--Doppler responses can be obtained using only commodity Wi-Fi devices. This enables physically interpretable human motion sensing, including gait-induced range variation and respiration-induced sub-wavelength displacement, as well as the extraction of target-induced dynamics up to 20 dB weaker than dominant static multipath components.",
-   "published": "2026-02-05",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2602.05344"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2602.05344v3",
-    "PDF": "https://arxiv.org/pdf/2602.05344v3"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
-   "pose": false
-  },
-  {
    "id": "arxiv:2602.04436",
    "title": "Hand Gesture Recognition from Doppler Radar Signals Using Echo State Networks",
    "authors": [
@@ -10968,6 +11025,29 @@
    "pose": false
   },
   {
+   "id": "arxiv:2602.05344",
+   "title": "Wi-Fi Radar via Over-the-Air Referencing: Bridging Wi-Fi Sensing and Bistatic Radar",
+   "authors": [
+    "Koji Yamamoto"
+   ],
+   "abstract": "Wi-Fi channel state information (CSI), which is originally acquired for communication purposes, has recently been reused for sensing and radar-like functionalities. However, in practical Wi-Fi systems with independent clocks at the transmitter and receiver, the lack of a common delay and phase reference fundamentally precludes phase-coherent radar-like delay--Doppler analysis. By exploiting the line-of-sight (LoS) path component, i.e., the earliest-arriving direct path, as an over-the-air (OTA) reference for delay and phase, we propose an OTA LoS-path referencing scheme, termed LoSRef, that enables delay calibration and phase alignment under this practical constraint. Unlike conventional Wi-Fi bistatic radar systems that rely on wired reference signals or dedicated reference antennas, the proposed LoSRef-based framework enables phase-coherent bistatic radar-like operation that can be integrated into typically deployed Wi-Fi systems. Through human gait and respiration experiments in indoor environments, we demonstrate that phase-coherent channel impulse responses and corresponding delay--Doppler responses can be obtained using only commodity Wi-Fi devices. This enables physically interpretable human motion sensing, including gait-induced range variation and respiration-induced sub-wavelength displacement, as well as the extraction of target-induced dynamics up to 20 dB weaker than dominant static multipath components.",
+   "published": "2026-01-01",
+   "date_q": 3,
+   "venue": "IEEE Sensors Journal",
+   "dois": [
+    "10.1109/jsen.2026.3759077",
+    "10.48550/arxiv.2602.05344"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2602.05344v3",
+    "PDF": "https://arxiv.org/pdf/2602.05344v3",
+    "Publisher": "https://doi.org/10.1109/jsen.2026.3759077"
+   },
+   "added": "2026-12-08T11:08+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
+  {
    "id": "arxiv:2605.03333",
    "title": "Enabling Indoor Multi-Person Tracking With 6G mmWave ISAC Systems",
    "authors": [
@@ -11610,28 +11690,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "preprint",
    "pose": false
-  },
-  {
-   "id": "arxiv:2512.14746",
-   "title": "BLINDSPOT: Enabling Bystander-Controlled Privacy Signaling for Camera-Enabled Devices",
-   "authors": [
-    "Jad Al Aaraj",
-    "Athina Markopoulou"
-   ],
-   "abstract": "Camera-equipped mobile devices, such as phones, smart glasses, and AR headsets, pose a privacy challenge for bystanders, who currently lack effective real-time mechanisms to control the capture of their picture, video, including their face. We present BlindSpot, an on-device system that enables bystanders to manage their own privacy by signaling their privacy preferences in real-time without previously sharing any sensitive information. Our main contribution is the design and comparative evaluation of three distinct signaling modalities: a hand gesture mechanism, a significantly improved visible light communication (VLC) protocol, and a novel ultra-wideband (UWB) communication protocol. For all these modalities, we also design a validation mechanism that uses geometric consistency checks to verify the origin of a signal relative to the sending bystander, and defend against impersonation attacks. We implement the complete system (BlindSpot) on a commodity smartphone and conduct a comprehensive evaluation of each modality's accuracy and latency across various distances, lighting conditions, and user movements. Our results demonstrate the feasibility of these novel bystander signaling techniques and their trade-offs in terms of system performance and convenience.",
-   "published": "2025-12-12",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2512.14746"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2512.14746v1",
-    "PDF": "https://arxiv.org/pdf/2512.14746v1"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
-   "pose": true
   },
   {
    "id": "10.1109/tap.2025.3641214",
@@ -26015,25 +26073,6 @@
    "added": "2026-12-10T07:40+00:00"
   },
   {
-   "id": "10.1109/lwc.2026.3762842",
-   "title": "Breathing-Waveform Reconstruction Using Millimeter-Wave ISAC: Model-Based versus Learned Estimation",
-   "authors": [
-    "Bixing Yan",
-    "Yang Miao"
-   ],
-   "abstract": "",
-   "published": "2026-12-10",
-   "date_q": 2,
-   "venue": "IEEE Wireless Communications Letters",
-   "dois": [
-    "10.1109/lwc.2026.3762842"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lwc.2026.3762842"
-   },
-   "added": "2026-12-11T09:16+00:00"
-  },
-  {
    "id": "10.1109/jiot.2026.3762866",
    "title": "DRIVO: A Behaviour-Aware mmWave Radar Framework for Safety and Comfort Control in Autonomous Cabins",
    "authors": [
@@ -26054,6 +26093,54 @@
     "Publisher": "https://doi.org/10.1109/jiot.2026.3762866"
    },
    "added": "2026-12-12T09:40+00:00"
+  },
+  {
+   "id": "10.1109/lsp.2026.3762477",
+   "title": "Structured Signal Prompting for Domain-Generalized Radar HRRP Recognition",
+   "authors": [
+    "Zheyuan Cai",
+    "Xin Zhang",
+    "Zheng Yang",
+    "Jinlin Zhu",
+    "Xinghao Ding",
+    "Huangxing Lin",
+    "Yue Huang"
+   ],
+   "abstract": "",
+   "published": "2026-12-11",
+   "venue": "IEEE Signal Processing Letters",
+   "dois": [
+    "10.1109/lsp.2026.3762477"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lsp.2026.3762477"
+   },
+   "added": "2026-12-13T07:36+00:00",
+   "date_checked": true,
+   "date_q": 2
+  },
+  {
+   "id": "10.1109/lcomm.2026.3760858",
+   "title": "Joint Range and Angle Estimation for FDA-MIMO Radar via Efficient Parameter Separation",
+   "authors": [
+    "Yunfei Fang",
+    "Kuili Liu",
+    "Lan Lan",
+    "Huihui Ma",
+    "Huaan Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-07",
+   "venue": "IEEE Communications Letters",
+   "dois": [
+    "10.1109/lcomm.2026.3760858"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lcomm.2026.3760858"
+   },
+   "added": "2026-12-13T07:36+00:00",
+   "date_checked": true,
+   "date_q": 2
   }
  ]
 }
