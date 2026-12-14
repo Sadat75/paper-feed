@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:36+00:00",
+ "updated": "2026-12-14T08:00+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -637,7 +637,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-13",
+ "crossref_created": "2026-12-14",
  "crossref_version": 2,
  "papers": [
   {
@@ -11032,7 +11032,6 @@
    ],
    "abstract": "Wi-Fi channel state information (CSI), which is originally acquired for communication purposes, has recently been reused for sensing and radar-like functionalities. However, in practical Wi-Fi systems with independent clocks at the transmitter and receiver, the lack of a common delay and phase reference fundamentally precludes phase-coherent radar-like delay--Doppler analysis. By exploiting the line-of-sight (LoS) path component, i.e., the earliest-arriving direct path, as an over-the-air (OTA) reference for delay and phase, we propose an OTA LoS-path referencing scheme, termed LoSRef, that enables delay calibration and phase alignment under this practical constraint. Unlike conventional Wi-Fi bistatic radar systems that rely on wired reference signals or dedicated reference antennas, the proposed LoSRef-based framework enables phase-coherent bistatic radar-like operation that can be integrated into typically deployed Wi-Fi systems. Through human gait and respiration experiments in indoor environments, we demonstrate that phase-coherent channel impulse responses and corresponding delay--Doppler responses can be obtained using only commodity Wi-Fi devices. This enables physically interpretable human motion sensing, including gait-induced range variation and respiration-induced sub-wavelength displacement, as well as the extraction of target-induced dynamics up to 20 dB weaker than dominant static multipath components.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IEEE Sensors Journal",
    "dois": [
     "10.1109/jsen.2026.3759077",
@@ -11045,7 +11044,8 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
+   "pose": false,
+   "date_q": 3
   },
   {
    "id": "arxiv:2605.03333",
@@ -11633,62 +11633,6 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "arxiv:2512.12378",
-   "title": "M4Human: A Large-Scale Multimodal mmWave Radar Benchmark for Human Mesh Reconstruction",
-   "authors": [
-    "Junqiao Fan",
-    "Yunjiao Zhou",
-    "Yizhuo Yang",
-    "Xinyuan Cui",
-    "Jiarui Zhang",
-    "Lihua Xie",
-    "Jianfei Yang",
-    "Chris Xiaoxuan Lu",
-    "Fangqiang Ding"
-   ],
-   "abstract": "Human mesh reconstruction (HMR) provides direct insights into body-environment interaction, which enables various immersive applications. While existing large-scale HMR datasets rely heavily on line-of-sight RGB input, vision-based sensing is limited by occlusion, lighting variation, and privacy concerns. To overcome these limitations, recent efforts have explored radio-frequency (RF) mmWave radar for privacy-preserving indoor human sensing. However, current radar datasets are constrained by sparse skeleton labels, limited scale, and simple in-place actions. To advance the HMR research community, we introduce M4Human, the current largest-scale (661K-frame) ($9\\times$ prior largest) multimodal benchmark, featuring high-resolution mmWave radar, RGB, and depth data. M4Human provides both raw radar tensors (RT) and processed radar point clouds (RPC) to enable research across different levels of RF signal granularity. M4Human includes high-quality motion capture (MoCap) annotations with 3D meshes and global trajectories, and spans 20 subjects and 50 diverse actions, including in-place, sit-in-place, and free-space sports or rehabilitation movements. We establish benchmarks on both RT and RPC modalities, as well as multimodal fusion with RGB-D modalities. Extensive results highlight the significance of M4Human for radar-based human modeling while revealing persistent challenges under fast, unconstrained motion. The dataset and code will be released after the paper publication.",
-   "published": "2025-12-13",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2512.12378"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2512.12378v3",
-    "PDF": "https://arxiv.org/pdf/2512.12378v3"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
-   "pose": true
-  },
-  {
-   "id": "arxiv:2512.12206",
-   "title": "ALERT Open Dataset and Input-Size-Agnostic Vision Transformer for Driver Activity Recognition using IR-UWB",
-   "authors": [
-    "Jeongjun Park",
-    "Sunwook Hwang",
-    "Hyeonho Noh",
-    "Jin Mo Yang",
-    "Hyun Jong Yang",
-    "Saewoong Bahk"
-   ],
-   "abstract": "Distracted driving contributes to fatal crashes worldwide. To address this, researchers are using driver activity recognition (DAR) with impulse radio ultra-wideband (IR-UWB) radar, which offers advantages such as interference resistance, low power consumption, and privacy preservation. However, two challenges limit its adoption: the lack of large-scale real-world UWB datasets covering diverse distracted driving behaviors, and the difficulty of adapting fixed-input Vision Transformers (ViTs) to UWB radar data with non-standard dimensions. This work addresses both challenges. We present the ALERT dataset, which contains 10,220 radar samples of seven distracted driving activities collected in real driving conditions. We also propose the input-size-agnostic Vision Transformer (ISA-ViT), a framework designed for radar-based DAR. The proposed method resizes UWB data to meet ViT input requirements while preserving radar-specific information such as Doppler shifts and phase characteristics. By adjusting patch configurations and leveraging pre-trained positional embedding vectors (PEVs), ISA-ViT overcomes the limitations of naive resizing approaches. In addition, a domain fusion strategy combines range- and frequency-domain features to further improve classification performance. Comprehensive experiments demonstrate that ISA-ViT achieves a 22.68% accuracy improvement over an existing ViT-based approach for UWB-based DAR. By publicly releasing the ALERT dataset and detailing our input-size-agnostic strategy, this work facilitates the development of more robust and scalable distracted driving detection systems for real-world deployment.",
-   "published": "2025-12-13",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2512.12206"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2512.12206v2",
-    "PDF": "https://arxiv.org/pdf/2512.12206v2"
-   },
-   "note": "Published in IEEE Access",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
    "pose": false
   },
   {
