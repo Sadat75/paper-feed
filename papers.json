@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:00+00:00",
+ "updated": "2026-12-15T01:51+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -424,7 +424,10 @@
   "10.1109/tap.2026.3755957": "2026-12-12",
   "10.1109/jiot.2026.3762866": "2026-12-12",
   "10.1109/lsp.2026.3762477": "2026-12-13",
-  "10.1109/lcomm.2026.3760858": "2026-12-13"
+  "10.1109/lcomm.2026.3760858": "2026-12-13",
+  "10.1109/tmtt.2026.3760497": "2026-12-15",
+  "10.1109/lawp.2026.3761396": "2026-12-15",
+  "10.1109/jsen.2026.3760381": "2026-12-15"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -637,7 +640,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-14",
+ "crossref_created": "2026-12-15",
  "crossref_version": 2,
  "papers": [
   {
@@ -26085,6 +26088,72 @@
    "added": "2026-12-13T07:36+00:00",
    "date_checked": true,
    "date_q": 2
+  },
+  {
+   "id": "10.1109/tmtt.2026.3760497",
+   "title": "Miniaturized Millimeter-Wave Bandpass Filter Based on Coaxial-Capacitor-Loaded Stepped Impedance Resonator (CCLSIR) and Its Surface-Mounted Installation Method",
+   "authors": [
+    "Song-Yao Ji",
+    "Jin Xu",
+    "Zhi-Qiang Zhou",
+    "Jia-Hao Zhao"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3760497"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3760497"
+   },
+   "added": "2026-12-15T01:51+00:00"
+  },
+  {
+   "id": "10.1109/lawp.2026.3761396",
+   "title": "A Wideband Low-profile Millimeter-wave Fabry-Perot Cavity Antenna Based on Tapered AMC and PRS",
+   "authors": [
+    "Kui Tang",
+    "Weixu Yang",
+    "Shaojie Wang",
+    "Kai Qu",
+    "Junming Zhao",
+    "Tian Jiang",
+    "Ke Chen",
+    "Yijun Feng"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Antennas and Wireless Propagation Letters",
+   "dois": [
+    "10.1109/lawp.2026.3761396"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lawp.2026.3761396"
+   },
+   "added": "2026-12-15T01:51+00:00"
+  },
+  {
+   "id": "10.1109/jsen.2026.3760381",
+   "title": "Multi-Radar Based Ghost Image Suppression for Forward Looking and Sparse Array Millimeter-wave Radar",
+   "authors": [
+    "Naoki Kamo",
+    "Yi Yang",
+    "Shouhei Kidera"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "date_q": 2,
+   "venue": "IEEE Sensors Journal",
+   "dois": [
+    "10.1109/jsen.2026.3760381"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jsen.2026.3760381"
+   },
+   "added": "2026-12-15T01:51+00:00"
   }
  ]
 }
