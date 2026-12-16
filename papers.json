@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:51+00:00",
+ "updated": "2026-12-16T02:22+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -243,60 +243,51 @@
  "abs_tried": {
   "10.1109/tim.2024.3368497": "2026-12-08",
   "10.1109/tce.2024.3375513": "2026-12-08",
-  "10.1109/led.2024.3470117": "2026-12-08",
+  "10.1109/led.2024.3470117": "2026-12-16",
   "10.1109/jiot.2025.3531316": "2026-12-08",
-  "10.1109/lawp.2025.3534080": "2026-12-08",
-  "10.1109/tmag.2025.3548521": "2026-12-08",
+  "10.1109/lawp.2025.3534080": "2026-12-16",
+  "10.1109/tmag.2025.3548521": "2026-12-16",
   "10.1109/jsen.2025.3562260": "2026-12-08",
   "10.1109/taes.2025.3575061": "2026-12-08",
   "10.1109/jsen.2025.3578202": "2026-12-08",
   "10.1109/ojcs.2025.3584205": "2026-12-08",
-  "10.1109/tits.2025.3586924": "2026-12-08",
-  "10.1109/tmtt.2025.3597240": "2026-12-08",
-  "10.1109/thms.2025.3591369": "2026-12-08",
-  "10.1109/tap.2025.3597430": "2026-12-08",
-  "10.1109/tcsii.2025.3607378": "2026-12-08",
-  "10.1109/tvt.2025.3608748": "2026-12-08",
-  "10.1109/jssc.2025.3605564": "2026-12-08",
-  "10.1109/tap.2025.3607197": "2026-12-08",
-  "10.1109/ojap.2025.3612587": "2026-12-08",
-  "10.1109/tap.2025.3610207": "2026-12-08",
-  "10.1109/tap.2025.3610700": "2026-12-08",
-  "10.1109/ojcoms.2025.3613504": "2026-12-08",
-  "10.1109/tap.2025.3611297": "2026-12-08",
-  "10.1109/taes.2025.3614595": "2026-12-08",
-  "10.1109/trs.2025.3614589": "2026-12-08",
-  "10.1109/lra.2025.3617727": "2026-12-08",
-  "10.1109/trs.2025.3618481": "2026-12-08",
-  "10.1109/jmw.2025.3605998": "2026-12-08",
-  "10.1109/lmwt.2025.3614889": "2026-12-08",
-  "10.1109/lsp.2025.3619879": "2026-12-08",
-  "10.1109/lwc.2025.3622342": "2026-12-08",
-  "10.1109/tvt.2025.3622363": "2026-12-08",
-  "10.1109/taes.2025.3622577": "2026-12-08",
-  "10.1109/jiot.2025.3622658": "2026-12-08",
+  "10.1109/tmtt.2025.3597240": "2026-12-16",
+  "10.1109/thms.2025.3591369": "2026-12-16",
+  "10.1109/tap.2025.3597430": "2026-12-16",
+  "10.1109/tcsii.2025.3607378": "2026-12-16",
+  "10.1109/tvt.2025.3608748": "2026-12-16",
+  "10.1109/jssc.2025.3605564": "2026-12-16",
+  "10.1109/tap.2025.3607197": "2026-12-16",
+  "10.1109/ojap.2025.3612587": "2026-12-16",
+  "10.1109/tap.2025.3610207": "2026-12-16",
+  "10.1109/tap.2025.3610700": "2026-12-16",
+  "10.1109/ojcoms.2025.3613504": "2026-12-16",
+  "10.1109/tap.2025.3611297": "2026-12-16",
+  "10.1109/taes.2025.3614595": "2026-12-16",
+  "10.1109/trs.2025.3614589": "2026-12-16",
+  "10.1109/lra.2025.3617727": "2026-12-16",
+  "10.1109/trs.2025.3618481": "2026-12-16",
+  "10.1109/jmw.2025.3605998": "2026-12-16",
+  "10.1109/lmwt.2025.3614889": "2026-12-16",
+  "10.1109/lsp.2025.3619879": "2026-12-16",
+  "10.1109/lwc.2025.3622342": "2026-12-16",
+  "10.1109/tvt.2025.3622363": "2026-12-16",
+  "10.1109/taes.2025.3622577": "2026-12-16",
+  "10.1109/jiot.2025.3622658": "2026-12-16",
   "10.1109/jiot.2025.3635865": "2026-12-08",
-  "10.1109/lawp.2025.3623346": "2026-12-08",
-  "10.1109/tgrs.2025.3649315": "2026-12-08",
+  "10.1109/lawp.2025.3623346": "2026-12-16",
+  "10.1109/tgrs.2025.3649315": "2026-12-16",
   "10.1109/lwc.2026.3652523": "2026-12-08",
-  "10.1109/tmtt.2026.3655396": "2026-12-08",
-  "10.1109/jsen.2026.3680096": "2026-12-08",
-  "10.1109/tmc.2026.3682297": "2026-12-08",
-  "10.1109/tgrs.2026.3681551": "2026-12-08",
-  "10.1109/tcsi.2026.3680965": "2026-12-08",
+  "10.1109/tmtt.2026.3655396": "2026-12-16",
+  "10.1109/jsen.2026.3680096": "2026-12-16",
+  "10.1109/tmc.2026.3682297": "2026-12-16",
+  "10.1109/tgrs.2026.3681551": "2026-12-16",
+  "10.1109/tcsi.2026.3680965": "2026-12-16",
   "10.1109/taes.2026.3713434": "2026-12-08",
-  "10.1109/jmw.2026.3726770": "2026-12-08",
-  "10.1109/tvt.2026.3745500": "2026-12-08",
-  "10.1109/jrfid.2026.3745300": "2026-12-08",
+  "10.1109/jmw.2026.3726770": "2026-12-16",
+  "10.1109/tvt.2026.3745500": "2026-12-16",
+  "10.1109/jrfid.2026.3745300": "2026-12-16",
   "10.1109/tii.2026.3742677": "2026-12-08",
-  "10.1109/tim.2026.3761500": "2026-12-08",
-  "10.1109/tim.2026.3761192": "2026-12-08",
-  "10.1109/tthz.2026.3760862": "2026-12-08",
-  "10.1109/jsen.2026.3758935": "2026-12-08",
-  "10.1109/ojap.2026.3760796": "2026-12-08",
-  "10.1109/tmtt.2026.3758162": "2026-12-08",
-  "10.1109/lawp.2026.3760974": "2026-12-08",
-  "10.1109/tim.2026.3761493": "2026-12-08",
   "10.1109/icassp48485.2024.10446797": "2026-12-08",
   "10.1109/icassp48485.2024.10447288": "2026-12-08",
   "10.1145/3625468.3652181": "2026-12-08",
@@ -333,13 +324,13 @@
   "10.1109/cvpr52734.2025.02584": "2026-12-08",
   "10.1109/3dv66043.2025.00077": "2026-12-08",
   "10.1109/icra55743.2025.11128165": "2026-12-08",
-  "10.1109/infocom55648.2025.11044442": "2026-12-08",
-  "10.1109/infocom55648.2025.11044456": "2026-12-08",
-  "10.1109/infocom55648.2025.11044604": "2026-12-08",
-  "10.1109/infocom55648.2025.11044715": "2026-12-08",
+  "10.1109/infocom55648.2025.11044442": "2026-12-16",
+  "10.1109/infocom55648.2025.11044456": "2026-12-16",
+  "10.1109/infocom55648.2025.11044604": "2026-12-16",
+  "10.1109/infocom55648.2025.11044715": "2026-12-16",
   "10.1145/3746027.3755399": "2026-12-08",
   "10.1109/radarconf2559087.2025.11204889": "2026-12-08",
-  "10.1109/radarconf2559087.2025.11204934": "2026-12-08",
+  "10.1109/radarconf2559087.2025.11204934": "2026-12-16",
   "10.1109/radarconf2559087.2025.11205040": "2026-12-08",
   "10.1109/radarconf2559087.2025.11205051": "2026-12-08",
   "10.1109/radarconf2559087.2025.11205096": "2026-12-08",
@@ -361,7 +352,7 @@
   "10.1109/icassp55912.2026.11464087": "2026-12-08",
   "10.1109/icassp55912.2026.11464885": "2026-12-08",
   "10.1109/percom67906.2026.11524493": "2026-12-08",
-  "10.1145/3745756.3809227": "2026-12-08",
+  "10.1145/3745756.3809227": "2026-12-16",
   "10.1109/icrai70912.2026.11551957": "2026-12-08",
   "10.1109/radarconf2663773.2026.11674939": "2026-12-08",
   "10.1109/radarconf2663773.2026.11675359": "2026-12-08",
@@ -384,38 +375,32 @@
   "10.23919/eurad69232.2026.11747369": "2026-12-08",
   "10.1109/iros61738.2026.11776685": "2026-12-08",
   "10.1109/iros61738.2026.11776510": "2026-12-08",
-  "10.1109/tits.2026.3676634": "2026-12-08",
-  "10.1109/tii.2026.3751473": "2026-12-08",
-  "10.1109/lsp.2026.3682995": "2026-12-08",
-  "10.1109/tgrs.2026.3755102": "2026-12-08",
-  "10.1109/lgrs.2026.3744760": "2026-12-08",
-  "10.1109/tim.2026.3704268": "2026-12-08",
-  "10.1109/tvt.2026.3758930": "2026-12-08",
-  "10.1109/lsp.2026.3749568": "2026-12-08",
-  "10.1109/taes.2026.3759210": "2026-12-08",
-  "10.1109/taes.2026.3750839": "2026-12-08",
-  "10.1109/taes.2026.3726923": "2026-12-08",
-  "10.1109/taes.2026.3759937": "2026-12-08",
-  "10.1109/taes.2026.3759938": "2026-12-08",
-  "10.1109/taes.2026.3750019": "2026-12-08",
-  "10.1109/ojemb.2024.3409086": "2026-12-08",
-  "10.1109/tiv.2024.3424942": "2026-12-08",
-  "10.1109/lmwt.2026.3720718": "2026-12-08",
-  "10.1109/trs.2026.3654820": "2026-12-08",
-  "10.1109/trs.2023.3343512": "2026-12-08",
-  "10.1109/trs.2024.3500857": "2026-12-08",
-  "10.1109/trs.2025.3638097": "2026-12-08",
-  "10.1109/trs.2025.3601306": "2026-12-08",
-  "10.1109/tap.2026.3717123": "2026-12-08",
-  "10.1109/tap.2026.3728220": "2026-12-08",
-  "10.1109/tap.2026.3737347": "2026-12-08",
-  "10.1109/tap.2026.3746013": "2026-12-08",
-  "10.1109/tmc.2026.3760393": "2026-12-08",
-  "10.1109/tap.2026.3729897": "2026-12-08",
-  "10.1109/tap.2026.3749014": "2026-12-08",
-  "10.1109/tvt.2026.3724182": "2026-12-08",
-  "10.1109/lwc.2026.3759412": "2026-12-08",
-  "10.1109/ojap.2026.3667295": "2026-12-08",
+  "10.1109/tits.2026.3676634": "2026-12-16",
+  "10.1109/tii.2026.3751473": "2026-12-16",
+  "10.1109/lsp.2026.3682995": "2026-12-16",
+  "10.1109/tgrs.2026.3755102": "2026-12-16",
+  "10.1109/lgrs.2026.3744760": "2026-12-16",
+  "10.1109/tim.2026.3704268": "2026-12-16",
+  "10.1109/lsp.2026.3749568": "2026-12-16",
+  "10.1109/taes.2026.3750839": "2026-12-16",
+  "10.1109/taes.2026.3726923": "2026-12-16",
+  "10.1109/taes.2026.3750019": "2026-12-16",
+  "10.1109/ojemb.2024.3409086": "2026-12-16",
+  "10.1109/tiv.2024.3424942": "2026-12-16",
+  "10.1109/lmwt.2026.3720718": "2026-12-16",
+  "10.1109/trs.2026.3654820": "2026-12-16",
+  "10.1109/trs.2023.3343512": "2026-12-16",
+  "10.1109/trs.2024.3500857": "2026-12-16",
+  "10.1109/trs.2025.3638097": "2026-12-16",
+  "10.1109/trs.2025.3601306": "2026-12-16",
+  "10.1109/tap.2026.3717123": "2026-12-16",
+  "10.1109/tap.2026.3728220": "2026-12-16",
+  "10.1109/tap.2026.3737347": "2026-12-16",
+  "10.1109/tap.2026.3746013": "2026-12-16",
+  "10.1109/tap.2026.3729897": "2026-12-16",
+  "10.1109/tap.2026.3749014": "2026-12-16",
+  "10.1109/tvt.2026.3724182": "2026-12-16",
+  "10.1109/ojap.2026.3667295": "2026-12-16",
   "10.1109/tap.2026.3759462": "2026-12-09",
   "10.1109/tcsi.2026.3747892": "2026-12-09",
   "10.1109/trs.2026.3760716": "2026-12-10",
@@ -427,7 +412,8 @@
   "10.1109/lcomm.2026.3760858": "2026-12-13",
   "10.1109/tmtt.2026.3760497": "2026-12-15",
   "10.1109/lawp.2026.3761396": "2026-12-15",
-  "10.1109/jsen.2026.3760381": "2026-12-15"
+  "10.1109/jsen.2026.3760381": "2026-12-15",
+  "10.1109/lawp.2026.3746525": "2026-12-16"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -640,9 +626,187 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-15",
+ "crossref_created": "2026-12-16",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2501.13805",
+   "title": "mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU",
+   "authors": [
+    "Yizhe Lv",
+    "Zhijian Wang",
+    "Tingting Zhang",
+    "Yunpeng Song",
+    "Han Ding",
+    "Jinsong Han",
+    "Fei Wang"
+   ],
+   "abstract": "Recent advancements in millimeter-wave (mmWave) radar have demonstrated its potential for human action recognition and pose estimation, offering privacy-preserving advantages over conventional cameras while maintaining occlusion robustness, with promising applications in human-computer interaction and wellness care. However, existing mmWave systems typically employ fixed-position configurations that require a predefined sensing zone. We introduce mmEgoHand, a head-mounted egocentric system for hand pose estimation to support applications such as gesture recognition, VR interaction, skill digitization and assessment, and robotic teleoperation. The current prototype is designed and evaluated for controlled, quasi-stationary interaction in standing, sitting, and lying postures. It fuses mmWave radar with inertial measurement unit (IMU) measurements to reduce radar variations caused by natural head motion within these postures. The end-to-end Transformer regresses MediaPipe-derived 3D hand pseudo-label coordinates through multimodal sensor fusion of temporally aligned mmWave and IMU streams.. We further demonstrate that intermediate hand pose representations substantially improve performance in a downstream task, i.e., VR gesture recognition. Evaluations with 10 subjects performing 8 gestures across 3 distinct postures achieve {93.46%} recognition accuracy under the adopted protocol. To clarify the evidence supported by the current study, the revised manuscript separates pose error against MediaPipe-derived pseudo labels from absolute hand-pose accuracy, reports edge-device overhead, and clarifies the adopted data-partitioning protocol and its limitations. Dataset and code are available at https://github.com/airslab2020/mmEgoHand",
+   "published": "2026-12-15",
+   "date_q": 3,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3761945",
+    "10.48550/arxiv.2501.13805"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2501.13805v3",
+    "PDF": "https://arxiv.org/pdf/2501.13805v3",
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3761945"
+   },
+   "note": "Accepted by IEEE Transactions on Mobile Computing 2026",
+   "added": "2026-12-16T02:22+00:00",
+   "tab": "ieee",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2511.06020",
+   "title": "RF-Behavior: A Multimodal Radio-Frequency Dataset for Activity and Affective Behavior Analysis",
+   "authors": [
+    "Si Zuo",
+    "Yuqing Song",
+    "Jin Han",
+    "Sahar Golipoor",
+    "Ying Liu",
+    "Xujun Ma",
+    "Peter Holme",
+    "Stephan Sigg"
+   ],
+   "abstract": "We introduce RF-Behavior, a multimodal radio frequency dataset for comprehensive human activity and affective behavior analysis. We collected data from 61 participants performing 21 gestures, 10 activities, and 6 affective behavior expressions from three environmental settings: lab, living room and industrial factory. Data were captured using synchronized sensors, including 13 radars (8 ground-mounted and 5 ceiling-mounted), 6 to 8 RFID tags (attached to arms and torso) and a LoRa transmitter/receiver. Inertial measurement units (IMUs) and 24 infrared cameras are used to provide precise motion ground truth. RF-Behavior comprises a unified multimodal dataset spanning a wide spectrum of human behavior, from brief gestures to activities and affective behaviors, enabling research on multi-task learning across motion and affective behavior recognition. Benchmark results demonstrate that the strategic sensor placement is complementary across modalities, with distinct performance characteristics for different behavioral categories.",
+   "published": "2026-12-11",
+   "date_q": 3,
+   "venue": "IMWUT",
+   "dois": [
+    "10.1145/3857992",
+    "10.48550/arxiv.2511.06020"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2511.06020v2",
+    "PDF": "https://arxiv.org/pdf/2511.06020v2",
+    "Publisher": "https://doi.org/10.1145/3857992"
+   },
+   "added": "2026-12-16T02:22+00:00",
+   "conf": "IMWUT 2026",
+   "tab": "conf",
+   "pose": false
+  },
+  {
+   "id": "10.1145/3857967",
+   "title": "mmBed: Motion-Scale-Aware Point Cloud Fusion for mmWave Radar-Based Human In-Bed State Sensing",
+   "authors": [
+    "Hongliu Yang",
+    "Zizhou Fan",
+    "Yichen Jie",
+    "Yue Wang",
+    "Duo Zhang",
+    "Xusheng Zhang",
+    "Zhuo Zhang",
+    "Dan Wu",
+    "Daqing Zhang"
+   ],
+   "abstract": "Human in-bed state sensing is important for health monitoring and safety-oriented care. Despite its importance, existing solutions still face practical limitations: pressure-based systems require instrumented beds or mats and can be less reliable when body-bed contact is incomplete, while vision-based systems raise privacy concerns. mmWave radar provides a contactless and privacy-preserving alternative by capturing human spatial and motion information through radar point clouds. In this paper, we present mmBed, an mmWave radar-based system that models human in-bed states as a behavioral evolution process beyond static sleep posture classification, covering lying postures, sitting, in-bed activity, and bed-exit attempts. However, human in-bed states span substantially different motion scales, from significant body motions to micro-motions. Point clouds dominated by a single motion scale may therefore provide incomplete or unstable representations across these states. To address this issue, mmBed jointly exploits dynamic and micro-motion point clouds as complementary representations of body motion at different scales. Dynamic point clouds characterize significant motions, while micro-motion point clouds provide additional observations under weak-motion and near-static conditions. To effectively integrate these complementary representations, mmBed uses a dual-stream temporal fusion network to model the two point cloud streams. The network encodes point cloud geometry together with bed-region priors, aligns the two streams through bidirectional cross-modal attention, and adaptively fuses them for robust recognition. We construct a prototype validation dataset comprising 882,407 frames with frame-level in-bed state annotations, collected from 10 participants across 8 scenarios. Extensive experiments show that mmBed achieves a recognition accuracy of 97.88% with only 47.56 ms end-to-end processing latency, and generalizes well across participants, beds, cover conditions, and radar platforms.",
+   "published": "2026-12-11",
+   "venue": "IMWUT",
+   "dois": [
+    "10.1145/3857967"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1145/3857967",
+    "PDF": "https://doi.org/10.1145/3857967"
+   },
+   "conf": "IMWUT 2026",
+   "added": "2026-12-16T02:22+00:00",
+   "tab": "conf",
+   "pose": false
+  },
+  {
+   "id": "10.1145/3857970",
+   "title": "EavesSense: Eavesdropping-Based UWB Sensing on Ubiquitous Commercial Devices",
+   "authors": [
+    "Zhiyang Li",
+    "Fusang Zhang",
+    "Jie Xiong",
+    "Junqi Ma",
+    "Zhi Wang",
+    "Yijing Lu",
+    "Qi Wang",
+    "Hongbin Luo"
+   ],
+   "abstract": "Ultra-Wideband (UWB), traditionally used for ranging and localization, has recently emerged as a promising technology for contactless sensing. However, existing studies still lack a systematic exploration of the privacy leakage risks associated with UWB sensing. In this paper, we propose EavesSense, an eavesdropping system that can infer a target's private information by passively listening to ongoing UWB packet exchanges. While the scrambled timestamp sequence field of UWB packets is protected by the latest IEEE 802.15.4z standard, we develop a method to obtain the Channel Impulse Response (CIR) based on the preamble for sensing. Furthermore, since the captured CIR may originate from different devices and thus affect eavesdropping accuracy, we design a CIR source identification method to associate each CIR with its corresponding device. To extract high-quality CIR, we correct the offset of CIR sequences along the distance dimension. We further propose a novel signal-division-based method to remove phase offsets and amplitude scaling introduced by carrier frequency offset and automatic gain control, while effectively preserving the true signal variations caused by target motion. We evaluate EavesSense on mainstream commercial UWB devices. The results show that the system can eavesdrop on privacy-sensitive information, including vital signs, gestures, and human activities, even in through-wall scenarios.",
+   "published": "2026-12-11",
+   "venue": "IMWUT",
+   "dois": [
+    "10.1145/3857970"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1145/3857970",
+    "PDF": "https://doi.org/10.1145/3857970"
+   },
+   "conf": "IMWUT 2026",
+   "added": "2026-12-16T02:22+00:00",
+   "tab": "conf",
+   "pose": false
+  },
+  {
+   "id": "10.1145/3857933",
+   "title": "SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration",
+   "authors": [
+    "Jiale Zhang",
+    "Shufeng Yin",
+    "Lingxiao Yang",
+    "Jisu Yim",
+    "Kaiyi Guo",
+    "Yuxuan Miao",
+    "Daniel Vena",
+    "Pei Zhang",
+    "Yiyue Luo",
+    "Junyi Zhu"
+   ],
+   "abstract": "Daily sleep stage monitoring is essential for assessing sleep quality and diagnosing sleep-related disorders. Recent approaches have explored scalable and affordable solutions for home sleep monitoring (e.g., wearables, cameras, RF-based sensing, passive vibration sensing). However, these approaches raise significant privacy and discomfort concerns and mostly suffer from inaccuracy due to the limited information that can be collected from users in different postures or under coverings. In this paper, we present SleepVibe, the first sleep stage monitoring system through active bed-frame vibration sensing. The key insight is that sleep-related physiological processes (heartbeat, respiration, muscle twitches, etc.) alter the physical vibration response of the bed frame. However, these physiological effects are mixed together in the structural vibration response and do not consistently appear as distinct, measurable vibration signals. SleepVibe approaches this challenge by actively exciting the bed frame with an imperceptible interrogation vibration signal. This excitation, guided by structural characterization, enables these mixed vibration responses to be spectrally separable. Consequently, we identify and extract explainable sleep-related features beyond rate-level estimations from the separated vibration signal for sleep stage classification across various postures. We validate SleepVibe against an mmWave baseline in the real-world full- and partial-night sleep studies involving 34 young adults with no known severe sleep-related disorders (some reported mild obstructive sleep apnea). A consumer-grade EEG headband is used to provide reference sleep-stage labels. SleepVibe achieves up to 78% and 70% balanced accuracy in epoch-level KFold validation and leave-one-subject-out evaluation under full-night studies, exceeding mmWave by 11 and 6.4 percentage points, respectively. In addition, SleepVibe achieves 3.3 beats per minute (bpm) mean absolute error (MAE) for heart rate and 3.0 cycles per minute (cpm) MAE for respiration, outperforming state-of-the-art contact-free methods on heart rate by 4x while maintaining comparable respiratory accuracy.",
+   "published": "2026-12-11",
+   "venue": "IMWUT",
+   "dois": [
+    "10.1145/3857933"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1145/3857933",
+    "PDF": "https://doi.org/10.1145/3857933"
+   },
+   "conf": "IMWUT 2026",
+   "added": "2026-12-16T02:22+00:00",
+   "tab": "conf",
+   "pose": false
+  },
+  {
+   "id": "10.1145/3857991",
+   "title": "Removing Non-Human Reflections from mmWave Point Clouds for Human-Centric Sensing",
+   "authors": [
+    "Hongliu Yang",
+    "Yue Wang",
+    "Zizhou Fan",
+    "Jie Xiong",
+    "Duo Zhang",
+    "Xusheng Zhang",
+    "Junzhe Wang",
+    "Z X Yin",
+    "Jiarun Zhou",
+    "Daqing Zhang"
+   ],
+   "abstract": "mmWave radars have been widely explored for in-home human sensing, yet their deployment in real homes remains vulnerable to everyday non-human interferers, which can cause persistent false alarms and target confusion. Addressing such interference is therefore critical to enabling reliable mmWave human sensing in real homes. To this end, we first conduct a systematic empirical study across diverse home settings to characterize common dynamic interferers and identify stable, physically grounded cues for separating human and non-human reflections. Guided by these findings, we develop CleanPC, a lightweight and interpretable front end for removing interference reflections. CleanPC follows a human-centric principle: characterizing humans rather than enumerating interferers. Specifically, it exploits priors on human shape and motion to distinguish human reflections from interference. To meet real-time requirements, we further co-design an interference-aware point cloud generation pipeline that uses previously identified interference to reduce redundant computation. Extensive experiments on three commercial mmWave radars demonstrate that CleanPC is both effective and low-latency: it achieves a 99.46% interference removal rate while retaining 99.63% of human points, runs in 24.4 ms per frame on average, and consistently improves downstream sensing performance.",
+   "published": "2026-12-11",
+   "venue": "IMWUT",
+   "dois": [
+    "10.1145/3857991"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1145/3857991",
+    "PDF": "https://doi.org/10.1145/3857991"
+   },
+   "conf": "IMWUT 2026",
+   "added": "2026-12-16T02:22+00:00",
+   "tab": "conf",
+   "pose": false
+  },
   {
    "id": "arxiv:2612.15958",
    "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
@@ -891,6 +1055,30 @@
     "PDF": "https://arxiv.org/pdf/2612.10279v1"
    },
    "added": "2026-12-08T11:08+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2612.19145",
+   "title": "Within Budget: Embedded mmWave Human Pose Estimation",
+   "authors": [
+    "Nicole Rosi",
+    "Andreas Nicolaou",
+    "Chang Gao",
+    "Marco Zu\u00f1iga Zamalloa"
+   ],
+   "abstract": "Millimeter-wave (mmWave) radar is increasingly used for human pose estimation (HPE) because it operates in poor lighting and captures less identifiable information than cameras. However, existing models target GPU- and CPU-based workstations that consume several tens of watts and cost hundreds of dollars. Moving HPE to microcontrollers (MCUs) would reduce cost and power consumption, enabling battery-powered deployment and keeping sensor data on-device. The key challenge is fitting the complete pipeline within MCU memory budgets. Existing models can exceed MCU flash capacity by $100\\times$ and contain operators unsupported by embedded runtimes. We present mMCUPose, to our knowledge the first fully embedded mmWave HPE system, running preprocessing and inference on an MCU with 1 MB of flash and 320 KB of RAM. Starting from an established high-end HPE model, we resolve runtime incompatibilities, simplify its architecture, and redesign its temporal backbone to recover accuracy, evaluating the resulting architecture across three public datasets. We then optimize preprocessing and jointly configure the input dimensions, reducing model flash and RAM requirements by $28.4\\times$ and $30.4\\times$ relative to the runtime-compatible baseline. The complete MCU-side pipeline occupies 202.0 KB of flash and 246.8 KB of RAM while consuming 2.2 W. Evaluated on a newly collected dataset from seven participants, our system achieves a within-subject MPJPE of 5.16 cm, a 29.0% increase over the high-end baseline, while producing 8.7 pose estimates per second. These results demonstrate the feasibility of mmWave HPE on MCUs with roughly $30\\times$ smaller model memory requirements and $40\\times$ lower computing power consumption, with the reported accuracy tradeoff.",
+   "published": "2026-12-07",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.19145"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.19145v1",
+    "PDF": "https://arxiv.org/pdf/2612.19145v1"
+   },
+   "added": "2026-12-16T02:22+00:00",
    "tab": "preprint",
    "pose": true
   },
@@ -11516,29 +11704,6 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "arxiv:2512.13018",
-   "title": "Comprehensive Deployment-Oriented Assessment for Cross-Environment Generalization in Deep Learning-Based mmWave Radar Sensing",
-   "authors": [
-    "Tomoya Tanaka",
-    "Tomonori Ikeda",
-    "Ryo Yonemoto"
-   ],
-   "abstract": "This study presents the first comprehensive evaluation of spatial generalization techniques, which are essential for the practical deployment of deep learning-based radio-frequency (RF) sensing. Focusing on people counting in indoor environments using frequency-modulated continuous-wave (FMCW) multiple-input multiple-output (MIMO) radar, we systematically investigate a broad set of approaches, including amplitude-based statistical preprocessing (sigmoid weighting and threshold zeroing), frequency-domain filtering, autoencoder-based background suppression, data augmentation strategies, and transfer learning. Experimental results collected across two environments with different layouts demonstrate that sigmoid-based amplitude weighting consistently achieves superior cross-environment performance, yielding 50.1% and 55.2% reductions in root-mean-square error (RMSE) and mean absolute error (MAE), respectively, compared with baseline methods. Data augmentation provides additional though modest benefits, with improvements up to 8.8% in MAE. By contrast, transfer learning proves indispensable for large spatial shifts, achieving 82.1% and 91.3% reductions in RMSE and MAE, respectively, with 540 target-domain samples. Taken together, these findings establish a highly practical direction for developing radar sensing systems capable of maintaining robust accuracy under spatial variations by integrating deep learning models with amplitude-based preprocessing and efficient transfer learning.",
-   "published": "2025-12-15",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2512.13018"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2512.13018v1",
-    "PDF": "https://arxiv.org/pdf/2512.13018v1"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
    "pose": false
   },
   {
@@ -24456,28 +24621,6 @@
    "added": "2026-12-08T11:08+00:00"
   },
   {
-   "id": "10.1109/tits.2025.3586924",
-   "title": "Generator-as-a-Matcher: Joint Optimization of Tracklet Matching and Gap Filling for Sparser mmWave Radar Placements on Smart Freeways",
-   "authors": [
-    "Xinghao Su",
-    "Xuejian Chen",
-    "Guoyang Qin",
-    "Juyuan Yin",
-    "Jian Sun"
-   ],
-   "abstract": "",
-   "published": "2025-07-18",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Intelligent Transportation Systems",
-   "dois": [
-    "10.1109/tits.2025.3586924"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tits.2025.3586924"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
    "id": "10.1109/tmtt.2025.3597240",
    "title": "System-Level Calibration of a Millimeter-Wave Vector Signal Analyzer With Uncertainties",
    "authors": [
@@ -25122,178 +25265,6 @@
    "added": "2026-12-08T11:08+00:00"
   },
   {
-   "id": "10.1109/tim.2026.3761500",
-   "title": "Measurement-Domain Kernel Adaptive Super-Resolution for Multi-Frequency Near-Field Millimeter-Wave Imaging",
-   "authors": [
-    "Jinghao Li",
-    "Xilai Xie",
-    "Xifeng Li",
-    "Dongjie Bi",
-    "Libiao Peng"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3761500"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3761500"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/tim.2026.3761192",
-   "title": "TraceMC-TransGAN: Speech-Bearing Trace Mining for Measurement-Consistent Speech Reconstruction With Millimeter-Wave Radar",
-   "authors": [
-    "Shuo Li",
-    "Shenqin Tang",
-    "Dingyue Zhou",
-    "Heng Li",
-    "Weirong Liu",
-    "Feng Zhou"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3761192"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3761192"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/tthz.2026.3760862",
-   "title": "Mode-Locked Laser Diode Excitation for Enhanced (Sub-)Millimeter-Wave Photomixing Efficiency in Photodiodes",
-   "authors": [
-    "Mert Y\u00f6nten",
-    "Jan C. Balzer",
-    "Kevin Kolpatzeck"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Terahertz Science and Technology",
-   "dois": [
-    "10.1109/tthz.2026.3760862"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tthz.2026.3760862"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/jsen.2026.3758935",
-   "title": "A 4D mmWave Radar Vehicle Tracking Method in Low-Visibility and Complex Metallic Environments",
-   "authors": [
-    "ZiWei Xiong",
-    "XiangWei Dang",
-    "XingDong Liang"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Sensors Journal",
-   "dois": [
-    "10.1109/jsen.2026.3758935"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jsen.2026.3758935"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/ojap.2026.3760796",
-   "title": "Toward Affordable Large-Scale Millimeter Wave Antenna Arrays Based On Hybrid Mushroom Groove Waveguide Technology",
-   "authors": [
-    "Alvaro Martin-Nu\u00f1ez",
-    "Miguel Ferrando-Rocher",
-    "Alejandro Valero-Nogueira",
-    "Jose I. Herranz-Herruzo"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Open Journal of Antennas and Propagation",
-   "dois": [
-    "10.1109/ojap.2026.3760796"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ojap.2026.3760796"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/tmtt.2026.3758162",
-   "title": "Prototype and Real-Time Over-the-Air Evaluation of Millimeter-Wave Integrated Sensing and Communication Transceiver at Edge",
-   "authors": [
-    "Jai Mangal",
-    "Antriksh Choudhary",
-    "Ahilan R",
-    "Sumit Darak",
-    "Utkarsh Tripathi",
-    "Shobha Sundar Ram"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Microwave Theory and Techniques",
-   "dois": [
-    "10.1109/tmtt.2026.3758162"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmtt.2026.3758162"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/lawp.2026.3760974",
-   "title": "Multifunctional Polarization Diverse High Gain Wideband Metalens Antenna for High Resolution Millimeter-Wave Imaging",
-   "authors": [
-    "Akhilesh Kumar",
-    "Amit K. Singh"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Antennas and Wireless Propagation Letters",
-   "dois": [
-    "10.1109/lawp.2026.3760974"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lawp.2026.3760974"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/tim.2026.3761493",
-   "title": "Spectral and Spatial Diversity in Continuous-Wave Bio-Radar: Respiratory Monitoring Robustness",
-   "authors": [
-    "Beatriz Soares",
-    "Andr\u00e9 Rouco",
-    "Sigurd S\u00e1ndor Petersen",
-    "Vera Afreixo",
-    "Daniel Albuquerque",
-    "Ming Shen",
-    "Pedro Pinho"
-   ],
-   "abstract": "",
-   "published": "2026-12-07",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3761493"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3761493"
-   },
-   "added": "2026-12-08T11:08+00:00"
-  },
-  {
    "id": "10.1109/infocom55648.2025.11044442",
    "title": "3DVidar: A Contact-free 3D Vibration Sensing System Based on a Single mmWave Radar",
    "authors": [
@@ -25496,32 +25467,6 @@
    "date_q": 2
   },
   {
-   "id": "10.1109/tvt.2026.3758930",
-   "title": "Mamba4RCFusion: Reliable State-Space BEV Fusion of 4D Radar and Camera for Vehicular 3D Object Detection",
-   "authors": [
-    "Haoyu Li",
-    "Xinyang Zhang",
-    "Xiongji Yang",
-    "Xinping Li",
-    "Changjiu Ning",
-    "Da Wen",
-    "Jianghao Leng",
-    "Chao Sun"
-   ],
-   "abstract": "",
-   "published": "2026-12-01",
-   "venue": "IEEE Transactions on Vehicular Technology",
-   "dois": [
-    "10.1109/tvt.2026.3758930"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tvt.2026.3758930"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
    "id": "10.1109/lsp.2026.3749568",
    "title": "BiSCO for Fixed Penalty Binary Split Consistency in Sub-Rayleigh Low-Slow-Small Radar Echoes",
    "authors": [
@@ -25538,28 +25483,6 @@
    ],
    "links": {
     "Publisher": "https://doi.org/10.1109/lsp.2026.3749568"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
-   "id": "10.1109/taes.2026.3759210",
-   "title": "Time-Varying Angle Estimation for High-Speed Beam-Crossing Targets in Ubiquitous Radar",
-   "authors": [
-    "Qiang An",
-    "Wei Cui",
-    "Jinzhi Xiang",
-    "Shuang Wu"
-   ],
-   "abstract": "",
-   "published": "2026-12-01",
-   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-   "dois": [
-    "10.1109/taes.2026.3759210"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/taes.2026.3759210"
    },
    "added": "2026-12-08T11:08+00:00",
    "date_checked": true,
@@ -25603,54 +25526,6 @@
    ],
    "links": {
     "Publisher": "https://doi.org/10.1109/taes.2026.3726923"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
-   "id": "10.1109/taes.2026.3759937",
-   "title": "Counterfactual reasoning-driven radar target tracking architecture via physics-regulated dual expert networks",
-   "authors": [
-    "Yanwen Bai",
-    "Chenrui Li",
-    "Yanan Zhou",
-    "Tiancheng Li",
-    "Hongwei Liu",
-    "Jibin Zheng"
-   ],
-   "abstract": "",
-   "published": "2026-12-04",
-   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-   "dois": [
-    "10.1109/taes.2026.3759937"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/taes.2026.3759937"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
-   "id": "10.1109/taes.2026.3759938",
-   "title": "Task-Oriented Learnable Signal Processing for Holographic Staring Radar: Joint Detection and 2-D Angle Estimation",
-   "authors": [
-    "Mingjun Liang",
-    "Shiyou Xu",
-    "Kairui Zhang",
-    "Wenbin Wei",
-    "Biao Tian",
-    "Yue Zhang"
-   ],
-   "abstract": "",
-   "published": "2026-12-04",
-   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-   "dois": [
-    "10.1109/taes.2026.3759938"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/taes.2026.3759938"
    },
    "added": "2026-12-08T11:08+00:00",
    "date_checked": true,
@@ -25826,31 +25701,6 @@
    "added": "2026-12-08T11:08+00:00"
   },
   {
-   "id": "10.1109/tmc.2026.3760393",
-   "title": "Real-Time Room Boundary Estimation using Stationary mmWave Radars with Minimal Antennas",
-   "authors": [
-    "Kai Zheng",
-    "Priyabrata Parida",
-    "V. V. Ratnam",
-    "Tao Chen",
-    "Hao Chen",
-    "Hosik Cho",
-    "Hyuncheol Park"
-   ],
-   "abstract": "",
-   "published": "2026-12-04",
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2026.3760393"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2026.3760393"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "date_checked": true,
-   "date_q": 2
-  },
-  {
    "id": "10.1109/tap.2026.3729897",
    "title": "Optimization Design of Dynamic Sparse Channel Configuration for Radar Forward-Looking Imaging Based on Space\u2013Time Processing",
    "authors": [
@@ -25916,26 +25766,6 @@
     "Publisher": "https://doi.org/10.1109/tvt.2026.3724182"
    },
    "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/lwc.2026.3759412",
-   "title": "Complexity-Efficient Hardware-Aware RIS Control for Reliable mmWave Coverage",
-   "authors": [
-    "Donghee Yi",
-    "Sumin Jeong"
-   ],
-   "abstract": "",
-   "published": "2026-12-01",
-   "venue": "IEEE Wireless Communications Letters",
-   "dois": [
-    "10.1109/lwc.2026.3759412"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lwc.2026.3759412"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "date_checked": true,
-   "date_q": 2
   },
   {
    "id": "10.1109/ojap.2026.3667295",
@@ -26154,6 +25984,28 @@
     "Publisher": "https://doi.org/10.1109/jsen.2026.3760381"
    },
    "added": "2026-12-15T01:51+00:00"
+  },
+  {
+   "id": "10.1109/lawp.2026.3746525",
+   "title": "Guest Editorial: Special Cluster on Leaky Wave Antennas: Development and Applications in Communication, Radar, Wireless Power Transfer, and Biomedicine",
+   "authors": [
+    "Juhua Liu",
+    "Dongze Zheng",
+    "Zheng Li",
+    "Jos\u00e9 Luis G\u00f3mez-Tornero",
+    "David R. Jackson"
+   ],
+   "abstract": "",
+   "published": "2026-12-15",
+   "date_q": 2,
+   "venue": "IEEE Antennas and Wireless Propagation Letters",
+   "dois": [
+    "10.1109/lawp.2026.3746525"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lawp.2026.3746525"
+   },
+   "added": "2026-12-16T02:22+00:00"
   }
  ]
 }
