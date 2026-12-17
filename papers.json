@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:22+00:00",
+ "updated": "2026-12-17T00:13+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -401,8 +401,6 @@
   "10.1109/tap.2026.3749014": "2026-12-16",
   "10.1109/tvt.2026.3724182": "2026-12-16",
   "10.1109/ojap.2026.3667295": "2026-12-16",
-  "10.1109/tap.2026.3759462": "2026-12-09",
-  "10.1109/tcsi.2026.3747892": "2026-12-09",
   "10.1109/trs.2026.3760716": "2026-12-10",
   "10.1109/lwc.2026.3762842": "2026-12-11",
   "10.1109/tmc.2026.3762146": "2026-12-11",
@@ -413,7 +411,13 @@
   "10.1109/tmtt.2026.3760497": "2026-12-15",
   "10.1109/lawp.2026.3761396": "2026-12-15",
   "10.1109/jsen.2026.3760381": "2026-12-15",
-  "10.1109/lawp.2026.3746525": "2026-12-16"
+  "10.1109/lawp.2026.3746525": "2026-12-16",
+  "10.1109/tap.2026.3762244": "2026-12-17",
+  "10.1109/lawp.2026.3764693": "2026-12-17",
+  "10.1109/tmc.2026.3764092": "2026-12-17",
+  "10.1109/jiot.2026.3764114": "2026-12-17",
+  "10.1109/lgrs.2026.3764556": "2026-12-17",
+  "10.1109/jrfid.2026.3764889": "2026-12-17"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -626,7 +630,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-16",
+ "crossref_created": "2026-12-17",
  "crossref_version": 2,
  "papers": [
   {
@@ -688,7 +692,8 @@
    "added": "2026-12-16T02:22+00:00",
    "conf": "IMWUT 2026",
    "tab": "conf",
-   "pose": false
+   "pose": false,
+   "note": "Published in Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. 10, 4, Article 281 (2026), 48 pages"
   },
   {
    "id": "10.1145/3857967",
@@ -25790,45 +25795,6 @@
    "added": "2026-12-08T11:08+00:00"
   },
   {
-   "id": "10.1109/tap.2026.3759462",
-   "title": "Wideband, Multi-Beam, Millimeter Wave Hourglass Reflectors for 360\u00b0 Azimuth Sensing",
-   "authors": [
-    "Benjamin S. Cross",
-    "Dejan S. Filipovic"
-   ],
-   "abstract": "",
-   "published": "2026-12-08",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Antennas and Propagation",
-   "dois": [
-    "10.1109/tap.2026.3759462"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tap.2026.3759462"
-   },
-   "added": "2026-12-09T03:48+00:00"
-  },
-  {
-   "id": "10.1109/tcsi.2026.3747892",
-   "title": "A CMOS Ising Machine Using Millimeter-Wave Coupled LC Oscillators",
-   "authors": [
-    "Adam Belkhadir",
-    "Aylin Bayrak",
-    "Aritra Banerjee"
-   ],
-   "abstract": "",
-   "published": "2026-12-08",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
-   "dois": [
-    "10.1109/tcsi.2026.3747892"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tcsi.2026.3747892"
-   },
-   "added": "2026-12-09T03:48+00:00"
-  },
-  {
    "id": "10.1109/trs.2026.3760716",
    "title": "Perception Action Cycle Adaptive FMCW Radar: Experimental Over-the-Air Validation",
    "authors": [
@@ -26006,6 +25972,139 @@
     "Publisher": "https://doi.org/10.1109/lawp.2026.3746525"
    },
    "added": "2026-12-16T02:22+00:00"
+  },
+  {
+   "id": "10.1109/tap.2026.3762244",
+   "title": "FFT-Accelerated Backprojection via Ellipsoidal In-Phase Wavefronts for Near-Field MIMO Millimeter-Wave Imaging",
+   "authors": [
+    "Yibo Lin",
+    "Wei Zhang",
+    "Baiyu Zhu",
+    "Zishu He"
+   ],
+   "abstract": "",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Antennas and Propagation",
+   "dois": [
+    "10.1109/tap.2026.3762244"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tap.2026.3762244"
+   },
+   "added": "2026-12-17T00:13+00:00"
+  },
+  {
+   "id": "10.1109/lawp.2026.3764693",
+   "title": "Dual-Polarized Shared-Aperture Traveling-Wave Endfire Antenna for Millimeter-Wave Applications",
+   "authors": [
+    "Shangkun Ge",
+    "Yiyun Luo",
+    "Daxin Wang",
+    "Qingle Zhang",
+    "Qingfeng Zhang",
+    "Cheng Jin"
+   ],
+   "abstract": "",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Antennas and Wireless Propagation Letters",
+   "dois": [
+    "10.1109/lawp.2026.3764693"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lawp.2026.3764693"
+   },
+   "added": "2026-12-17T00:13+00:00"
+  },
+  {
+   "id": "10.1109/tmc.2026.3764092",
+   "title": "uwBP: Contactless Blood Pressure Monitoring with IR-UWB Radar via Pulse Mode Decomposition and Pseudo-Siamese Network",
+   "authors": [
+    "Zhengxin Guo",
+    "Dongzi Wang",
+    "Bincheng Fu",
+    "Huiying Li",
+    "Zhenyu Yin",
+    "Ning Ye",
+    "Fu Xiao"
+   ],
+   "abstract": "",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3764092"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3764092"
+   },
+   "added": "2026-12-17T00:13+00:00"
+  },
+  {
+   "id": "10.1109/jiot.2026.3764114",
+   "title": "Non-Contact Detection of FPGA Hardware Trojans Using FMCW Radar-Based Intermodulation Signal Analysis",
+   "authors": [
+    "Gyeong-Deok Ju",
+    "Mun-Cheol Lim",
+    "Yong-Myeong Kim",
+    "Dae-Hyeon Lee",
+    "Young-Gui Jung",
+    "Koo-Hyeong Kwon",
+    "Young-Bae Jung"
+   ],
+   "abstract": "",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3764114"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3764114"
+   },
+   "added": "2026-12-17T00:13+00:00"
+  },
+  {
+   "id": "10.1109/lgrs.2026.3764556",
+   "title": "Wave Period, Direction, and Height From Shadow Statistics of Coastal X-Band Radar Images",
+   "authors": [
+    "Youngjun Yang"
+   ],
+   "abstract": "",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Geoscience and Remote Sensing Letters",
+   "dois": [
+    "10.1109/lgrs.2026.3764556"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lgrs.2026.3764556"
+   },
+   "added": "2026-12-17T00:13+00:00"
+  },
+  {
+   "id": "10.1109/jrfid.2026.3764889",
+   "title": "Enhanced Blind-Spot Sensing by Using a Screen-Printed Beam-Splitting Metasurface Reflector for 24-GHz FMCW Radar",
+   "authors": [
+    "Heqing Zhang",
+    "Papa Sakyi",
+    "Gaozhi Xiao",
+    "Zheng Liu",
+    "Shulabh Gupta",
+    "Wilson Hou-Sheng Huang"
+   ],
+   "abstract": "",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Journal of Radio Frequency Identification",
+   "dois": [
+    "10.1109/jrfid.2026.3764889"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jrfid.2026.3764889"
+   },
+   "added": "2026-12-17T00:13+00:00"
   }
  ]
 }
