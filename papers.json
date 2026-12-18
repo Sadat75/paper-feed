@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:13+00:00",
+ "updated": "2026-12-18T12:50+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -401,7 +401,6 @@
   "10.1109/tap.2026.3749014": "2026-12-16",
   "10.1109/tvt.2026.3724182": "2026-12-16",
   "10.1109/ojap.2026.3667295": "2026-12-16",
-  "10.1109/trs.2026.3760716": "2026-12-10",
   "10.1109/lwc.2026.3762842": "2026-12-11",
   "10.1109/tmc.2026.3762146": "2026-12-11",
   "10.1109/tap.2026.3755957": "2026-12-12",
@@ -417,7 +416,9 @@
   "10.1109/tmc.2026.3764092": "2026-12-17",
   "10.1109/jiot.2026.3764114": "2026-12-17",
   "10.1109/lgrs.2026.3764556": "2026-12-17",
-  "10.1109/jrfid.2026.3764889": "2026-12-17"
+  "10.1109/jrfid.2026.3764889": "2026-12-17",
+  "10.1109/tim.2026.3764536": "2026-12-18",
+  "10.1109/lsens.2026.3765039": "2026-12-18"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -630,9 +631,36 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-17",
+ "crossref_created": "2026-12-18",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.28641",
+   "title": "Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars",
+   "authors": [
+    "Qian Li",
+    "Lihao Wang",
+    "Bo Liang",
+    "Haobo Wang",
+    "Yixin Yang",
+    "Chenren Xu",
+    "Renjie Zhao"
+   ],
+   "abstract": "Millimeter-wave (mmWave) radar offers privacy advantages and robustness to lighting variations for 3D human pose estimation. However, limited spatial generalization and the cost of high-resolution radar hardware hinder its widespread application. To address these challenges, we introduce mmSpaceRig, a synchronized capture system comprising six low-cost 1T3R radars, one 3T4R radar, and five cameras. Using this system, we construct mmSpace, a benchmark containing 619K temporally aligned frames across six human positions, six orientations, and four radar layouts. We further propose mmGeoFuse, a geometry-aware multi-view framework for 3D human pose estimation from 1T3R radar point clouds. Specifically, mmGeoFuse estimates pelvis locations and body poses in each radar's local coordinate system, aligns per-view predictions using known sensor geometry, and refines bone orientations using complementary views and temporal information. Compared with the best-performing 3T4R radar baseline, our six-1T3R configuration reduces absolute MPJPE by 87.6% on unseen positions and 47.7% on unseen orientations. Ablation studies identify explicit geometric fusion as a key contributor to generalization across unseen radar layouts. Moreover, a configuration using only four 1T3R radars matches or outperforms the 3T4R baseline on the evaluated position and orientation tests.",
+   "published": "2026-12-17",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.28641"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.28641v1",
+    "PDF": "https://arxiv.org/pdf/2612.28641v1"
+   },
+   "added": "2026-12-18T12:50+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
   {
    "id": "arxiv:2501.13805",
    "title": "mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU",
@@ -24509,56 +24537,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false
-  },
-  {
-   "id": "10.1109/tim.2023.3343790",
-   "title": "PMMWPoint: Weakly Supervised Dense Keypoint Detection and Description for Passive Millimeter-Wave Image Matching",
-   "authors": [
-    "Hao Yang",
-    "Anyong Hu",
-    "Weikang Si",
-    "Tie Jun Cui",
-    "Jungang Miao"
-   ],
-   "abstract": "Passive millimeter-wave (PMMW) imager has become a common device for detecting concealed objects in security screening. However, the current detection methods rely primarily on 2-D information, which is inefficient for objects with similar grayscale values to the human body. Exploiting the 3-D features of the objects will be conducive to tackling this challenge, where image matching is generally the first step before performing the 3-D reconstruction. However, the existing matching methods struggle to produce reliable keypoints in textureless and noisy PMMW images, since they mainly focus on texture regions with distinct features, such as corners and lines. To tackle this challenge, we present a weakly supervised framework to learn keypoints in PMMW images, named as PMMWPoint. Specifically, we first pretrain a diffusion model on unlabeled PMMW images in an unsupervised manner for better modeling the intricate characteristics of PMMW images. Then we employ a few labeled keypoints as guidance for network to detect keypoints from textureless regions. To compensate for the sparsity of manual labeling, a self-paced keypoint augmentation (SPKA) strategy is introduced to progressively increase the quantity and quality of ground-truth labels during training. In addition, we propose an improved contrastive loss for better descriptor learning by integrating the information from detection and description branches. Extensive experiments prove the superiority of PMMWPoint in producing dense and accurate keypoints, which deliver a notable improvement of +4.8% and +1.2% in homography accuracy over unsupervised baselines for PMMW and Hpatches datasets, respectively. Through our investigation, our work represents the first effort to address the problem of PMMW image matching.",
-   "published": "2023-12-18",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2023.3343790"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2023.3343790"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "ieee",
-   "pose": true
-  },
-  {
-   "id": "10.1109/jsen.2023.3342103",
-   "title": "mmCMD: Continuous Motion Detection From Visualized Radar Micro-Doppler Signatures Using Visual Object Detection Techniques",
-   "authors": [
-    "Zhimeng Xu",
-    "Junyin Ding",
-    "Shanshan Zhang",
-    "Yueming Gao",
-    "Liangqin Chen",
-    "\u017deljka Lu\u010dev Vasi\u0107",
-    "Mario Cifrek",
-    "Zhizhang David Chen"
-   ],
-   "abstract": "This article presents a novel millimeter-wave (mm-wave) radar-based continuous motion detection approach called mmCMD for the long-term care of the elderly. The proposed mmCMD visualizes the micro-Doppler signatures of continuous motions generated from millimeter radar as images, which are then analyzed by an object detection network for continuous motion detection. To improve the imaging quality of micro-Doppler signatures, a dynamic feature visualization (DFV) method is proposed by selectively mapping the micro-Doppler matrix (MDM) elements with significant values, highlighting human motion to enhance subsequent detection network\u2019s accuracy in capturing the details of the motion. Furthermore, a novel detection network is designed for the visualized micro-Doppler images by combining the specially designed fusion squeeze-and-excitation (FSE) module with the coordinate attention (CA) into the YOLOv5 architecture, which is distinct from prior works that overlook global contextual information. Experimental results demonstrate that the proposed mmCMD achieves a mean average precision (mAP) of 93% at the intersection over union (IoU) thresholds from 0.5 to 0.95 and an F1 score of 99% for 12 actions, which makes it a promising solution for remotely monitoring and detecting elderly individuals\u2019 activities to enhance safety and risk prevention capabilities.",
-   "published": "2023-12-18",
-   "venue": "IEEE Sensors Journal",
-   "dois": [
-    "10.1109/jsen.2023.3342103"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jsen.2023.3342103"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "ieee",
-   "pose": false
   }
  ],
  "pending": [
@@ -25795,27 +25773,6 @@
    "added": "2026-12-08T11:08+00:00"
   },
   {
-   "id": "10.1109/trs.2026.3760716",
-   "title": "Perception Action Cycle Adaptive FMCW Radar: Experimental Over-the-Air Validation",
-   "authors": [
-    "Rikki Masson",
-    "Robert S. C. Winter",
-    "Colin Horne",
-    "Matthew Ritchie"
-   ],
-   "abstract": "",
-   "published": "2026-12-09",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Radar Systems",
-   "dois": [
-    "10.1109/trs.2026.3760716"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/trs.2026.3760716"
-   },
-   "added": "2026-12-10T07:40+00:00"
-  },
-  {
    "id": "10.1109/jiot.2026.3762866",
    "title": "DRIVO: A Behaviour-Aware mmWave Radar Framework for Safety and Comfort Control in Autonomous Cabins",
    "authors": [
@@ -26105,6 +26062,48 @@
     "Publisher": "https://doi.org/10.1109/jrfid.2026.3764889"
    },
    "added": "2026-12-17T00:13+00:00"
+  },
+  {
+   "id": "10.1109/tim.2026.3764536",
+   "title": "An FMCW Radar Ranging Algorithm for Limited-Samples Based on Joint Hankel Low-Rank and Vandermonde Constraints",
+   "authors": [
+    "Zongtang Li",
+    "Baoguo Liu",
+    "Wei Feng",
+    "Huiguang Zhang"
+   ],
+   "abstract": "",
+   "published": "2026-12-17",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Instrumentation and Measurement",
+   "dois": [
+    "10.1109/tim.2026.3764536"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tim.2026.3764536"
+   },
+   "added": "2026-12-18T12:50+00:00"
+  },
+  {
+   "id": "10.1109/lsens.2026.3765039",
+   "title": "First Demonstration of SFCW and FMCW Ranging With an LNA-Free Single-Diode Mixer Radar Using Coherent Background Subtraction",
+   "authors": [
+    "Syed Doha",
+    "Derek Thompson",
+    "Christopher Williams",
+    "Changzhi Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-17",
+   "date_q": 2,
+   "venue": "IEEE Sensors Letters",
+   "dois": [
+    "10.1109/lsens.2026.3765039"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lsens.2026.3765039"
+   },
+   "added": "2026-12-18T12:50+00:00"
   }
  ]
 }
