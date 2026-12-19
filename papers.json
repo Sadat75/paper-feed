@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:50+00:00",
+ "updated": "2026-12-19T12:14+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -418,7 +418,9 @@
   "10.1109/lgrs.2026.3764556": "2026-12-17",
   "10.1109/jrfid.2026.3764889": "2026-12-17",
   "10.1109/tim.2026.3764536": "2026-12-18",
-  "10.1109/lsens.2026.3765039": "2026-12-18"
+  "10.1109/lsens.2026.3765039": "2026-12-18",
+  "10.1109/jiot.2026.3765121": "2026-12-19",
+  "10.1109/cvpr54509.2026.02925": "2026-12-19"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -631,9 +633,120 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-18",
+ "crossref_created": "2026-12-19",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2603.14507",
+   "title": "Expanding mmWave Datasets for Human Pose Estimation with Unlabeled Data and LiDAR Datasets",
+   "authors": [
+    "Zhuoxuan Peng",
+    "Boan Zhu",
+    "Xingjian Zhang",
+    "Wenying Li",
+    "S. -H. Gary Chan"
+   ],
+   "abstract": "Current millimeter-wave (mmWave) datasets for human pose estimation (HPE) are scarce and lack diversity in both point cloud (PC) attributes and human poses, hindering the generalization ability of their trained models. On the other hand, unlabeled mmWave HPE data and diverse LiDAR HPE datasets are readily available. We propose EMDUL, a novel approach to expand the volume and diversity of an existing mmWave dataset using unlabeled mmWave data and LiDAR datasets. EMDUL consists of two independent modules, namely a pseudo-label estimator to annotate unlabeled mmWave data, and a closed-form converter that translates an annotated LiDAR PC to its mmWave counterpart. Expanding the original dataset with both LiDAR-converted and pseudo-labeled mmWave PCs significantly boosts the performance and generalization ability of all the examined HPE models, reducing 15.1% and 18.9% error for in-domain and out-of-domain settings, respectively. Code is available at https://github.com/Shimmer93/EMDUL.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": "CVPR",
+   "dois": [
+    "10.1109/cvpr54509.2026.01981",
+    "10.48550/arxiv.2603.14507"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2603.14507v3",
+    "PDF": "https://arxiv.org/pdf/2603.14507v3",
+    "Publisher": "https://doi.org/10.1109/cvpr54509.2026.01981"
+   },
+   "note": "Accepted by CVPR2026",
+   "added": "2026-12-08T11:08+00:00",
+   "tab": "conf",
+   "pose": true,
+   "conf": "CVPR 2026"
+  },
+  {
+   "id": "arxiv:2512.12378",
+   "title": "M4Human: A Large-Scale Multimodal mmWave Radar Benchmark for Human Mesh Reconstruction",
+   "authors": [
+    "Junqiao Fan",
+    "Yunjiao Zhou",
+    "Yizhuo Yang",
+    "Xinyuan Cui",
+    "Jiarui Zhang",
+    "Lihua Xie",
+    "Jianfei Yang",
+    "Chris Xiaoxuan Lu",
+    "Fangqiang Ding"
+   ],
+   "abstract": "Human mesh reconstruction (HMR) provides direct insights into body-environment interaction, which enables various immersive applications. While existing large-scale HMR datasets rely heavily on line-of-sight RGB input, vision-based sensing is limited by occlusion, lighting variation, and privacy concerns. To overcome these limitations, recent efforts have explored radio-frequency (RF) mmWave radar for privacy-preserving indoor human sensing. However, current radar datasets are constrained by sparse skeleton labels, limited scale, and simple in-place actions. To advance the HMR research community, we introduce M4Human, the current largest-scale (661K-frame) ($9\\times$ prior largest) multimodal benchmark, featuring high-resolution mmWave radar, RGB, and depth data. M4Human provides both raw radar tensors (RT) and processed radar point clouds (RPC) to enable research across different levels of RF signal granularity. M4Human includes high-quality motion capture (MoCap) annotations with 3D meshes and global trajectories, and spans 20 subjects and 50 diverse actions, including in-place, sit-in-place, and free-space sports or rehabilitation movements. We establish benchmarks on both RT and RPC modalities, as well as multimodal fusion with RGB-D modalities. Extensive results highlight the significance of M4Human for radar-based human modeling while revealing persistent challenges under fast, unconstrained motion. The dataset and code will be released after the paper publication.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": "CVPR",
+   "dois": [
+    "10.1109/cvpr54509.2026.03992",
+    "10.48550/arxiv.2512.12378"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2512.12378v3",
+    "PDF": "https://arxiv.org/pdf/2512.12378v3",
+    "Publisher": "https://doi.org/10.1109/cvpr54509.2026.03992"
+   },
+   "added": "2026-12-19T12:14+00:00",
+   "conf": "CVPR 2026",
+   "tab": "conf",
+   "pose": true
+  },
+  {
+   "id": "10.1109/jiot.2026.3765121",
+   "title": "RA-MHAR: Reliability-Aware RGB-Audio-UWB Fusion for Robust Human Activity Recognition in AIoT Environments",
+   "authors": [
+    "Abdul Majid",
+    "Zhang Xing",
+    "Jehad Ali",
+    "Aqsa",
+    "Anwar Ullah",
+    "Mohammed J.F. Alenazi",
+    "HouBing Herbert Song"
+   ],
+   "abstract": "",
+   "published": "2026-12-18",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3765121"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3765121"
+   },
+   "added": "2026-12-19T12:14+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "10.1109/cvpr54509.2026.02925",
+   "title": "mmWaveFlow: Unified Enhancement and Generation of mmWave Human Point Clouds",
+   "authors": [
+    "Chang Su",
+    "Beihong Jin",
+    "Qiwen Shi",
+    "Zhi Wang"
+   ],
+   "abstract": "Millimeter-wave (mmWave) point clouds have attracted increasing interest in human sensing due to their robustness, privacy preservation, and low cost. However, their practical adoption is hindered by the inherent sparsity of data and the lack of large-scale annotated dataset. We revisit generative modeling and propose a unified flow-matching framework mmWaveFlow that unifies enhancement and generation of mmWave point clouds by learning an invertible transport between dense and sparse point clouds. We leverage paired data and a Cross-modal Latent Alignment module to enforce semantic alignment and bridge the modality gap. We find that condition-free flow matching is more vulnerable to latent path crossings, which impair transport. Therefore, we propose Origin-Aware Flow Matching (OA-Flow) by conditioning transport on the path origin to mitigate ambiguity in bidirectional transport. Results of experiments across multiple datasets demonstrate the effectiveness of mmWaveFlow for mmWave human point clouds generation and enhancement. We also observe consistent gains in downstream tasks, highlighting the promise of our framework for human sensing. Codes are available at https://github.com/suchang-99/mmWaveFlow.",
+   "published": "2026-12-18",
+   "date_q": 2,
+   "venue": "CVPR",
+   "dois": [
+    "10.1109/cvpr54509.2026.02925"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/cvpr54509.2026.02925"
+   },
+   "conf": "CVPR 2026",
+   "added": "2026-12-19T12:14+00:00",
+   "tab": "conf",
+   "pose": false
+  },
   {
    "id": "arxiv:2612.28641",
    "title": "Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars",
@@ -9361,32 +9474,6 @@
    "conf": "IMWUT 2026",
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "arxiv:2603.14507",
-   "title": "Expanding mmWave Datasets for Human Pose Estimation with Unlabeled Data and LiDAR Datasets",
-   "authors": [
-    "Zhuoxuan Peng",
-    "Boan Zhu",
-    "Xingjian Zhang",
-    "Wenying Li",
-    "S. -H. Gary Chan"
-   ],
-   "abstract": "Current millimeter-wave (mmWave) datasets for human pose estimation (HPE) are scarce and lack diversity in both point cloud (PC) attributes and human poses, hindering the generalization ability of their trained models. On the other hand, unlabeled mmWave HPE data and diverse LiDAR HPE datasets are readily available. We propose EMDUL, a novel approach to expand the volume and diversity of an existing mmWave dataset using unlabeled mmWave data and LiDAR datasets. EMDUL consists of two independent modules, namely a pseudo-label estimator to annotate unlabeled mmWave data, and a closed-form converter that translates an annotated LiDAR PC to its mmWave counterpart. Expanding the original dataset with both LiDAR-converted and pseudo-labeled mmWave PCs significantly boosts the performance and generalization ability of all the examined HPE models, reducing 15.1% and 18.9% error for in-domain and out-of-domain settings, respectively. Code is available at https://github.com/Shimmer93/EMDUL.",
-   "published": "2026-03-15",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2603.14507"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2603.14507v3",
-    "PDF": "https://arxiv.org/pdf/2603.14507v3"
-   },
-   "note": "Accepted by CVPR2026",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
    "pose": true
   },
   {
@@ -24507,32 +24594,6 @@
    ],
    "links": {
     "Publisher": "https://doi.org/10.1109/tgrs.2023.3345829"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "10.1109/taes.2023.3344685",
-   "title": "Radar-Based Human Activity Recognition Using Dual-Stream Spatial and Temporal Feature Fusion Network",
-   "authors": [
-    "Jianjun Li",
-    "Hongji Xu",
-    "Jiaqi Zeng",
-    "Wentao Ai",
-    "Shijie Li",
-    "Xiaoman Li",
-    "Xinya Li"
-   ],
-   "abstract": "Over the past few years, radar-based human activity recognition (HAR) has emerged as a prominent research area. The typical approach involves converting radar data into image data, such as micro-Doppler images, and then feeding them into networks for activity classification. However, relying solely on a single type of feature may restrict the ability of the networks to recognize activities accurately. To address this limitation and make the most of spatiotemporal features in the data, a dual-stream spatial and temporal feature fusion (DSTFF) network that leverages attention mechanism is proposed, which comprises a temporal feature extraction patial feature extraction stream (SFES) network. Additionally, a coordinates-based spatial attention mechanism (CSAM) is introduced to enhance the accuracy and efficiency of extracting deep spatial features. It focuses on the key spatial information from both horizontal and vertical directions of the feature map, which means range and velocity information in reality, respectively. Furthermore, it effectively connects the information across each channel. Meanwhile, a radar HAR (RadHAR) dataset based on two-dimensional (2D) and three-dimensional (3D) data is created by using a millimeter-wave radar. The evaluation experiments of the CSAM and the DSTFF network are carried out on the public dataset collected by the University of Glasgow (UOG) and the RadHAR dataset, respectively. The experimental results show that the CSAM exhibits strong generalization ability, and the DSTFF network presents effectiveness and superiority with the accuracy of 97.10%, which is higher than those of the classical and state-of-the-art networks.",
-   "published": "2023-12-19",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-   "dois": [
-    "10.1109/taes.2023.3344685"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/taes.2023.3344685"
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
