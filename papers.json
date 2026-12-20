@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:14+00:00",
+ "updated": "2026-12-20T12:22+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -403,7 +403,7 @@
   "10.1109/ojap.2026.3667295": "2026-12-16",
   "10.1109/lwc.2026.3762842": "2026-12-11",
   "10.1109/tmc.2026.3762146": "2026-12-11",
-  "10.1109/tap.2026.3755957": "2026-12-12",
+  "10.1109/tap.2026.3755957": "2026-12-20",
   "10.1109/jiot.2026.3762866": "2026-12-12",
   "10.1109/lsp.2026.3762477": "2026-12-13",
   "10.1109/lcomm.2026.3760858": "2026-12-13",
@@ -420,7 +420,11 @@
   "10.1109/tim.2026.3764536": "2026-12-18",
   "10.1109/lsens.2026.3765039": "2026-12-18",
   "10.1109/jiot.2026.3765121": "2026-12-19",
-  "10.1109/cvpr54509.2026.02925": "2026-12-19"
+  "10.1109/cvpr54509.2026.02925": "2026-12-19",
+  "10.1109/jsen.2026.3762949": "2026-12-20",
+  "10.1109/tsp.2026.3764051": "2026-12-20",
+  "10.1109/jstars.2026.3763050": "2026-12-20",
+  "10.1109/tmtt.2026.3758834": "2026-12-20"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -633,7 +637,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-19",
+ "crossref_created": "2026-12-20",
  "crossref_version": 2,
  "papers": [
   {
@@ -775,6 +779,85 @@
    "pose": true
   },
   {
+   "id": "10.1109/jiot.2026.3764728",
+   "title": "An Array-Optimized Ultrasonic Imaging and Deep Learning Gesture Recognition System for Human-Computer Interaction",
+   "authors": [
+    "Di Li",
+    "Xilong Duan",
+    "Zhaoxi Li",
+    "Chenxue Hou",
+    "Shishuo Liang",
+    "Yongli Lan",
+    "Shiyi Zhang",
+    "Jingwen Liu",
+    "Yintang Yang"
+   ],
+   "abstract": "Gesture recognition is a key technology for human-computer interaction (HCI), and its demand is increasingly urgent in IoT applications such as virtual reality and smart homes. However, existing visual solutions are susceptible to interference from lighting and occlusion, wearable devices suffer from wearing burdens, and millimeter-wave radar faces high hardware complexity and computational overhead. To address the aforementioned challenges, this paper proposes a non-contact gesture recognition system that combines array topology optimization and amplitude imaging with deep learning. Finite-element acoustic simulations and measurements using a real human hand show that the circular array provides the strongest overall echo response among the three tested layouts under forward-facing and 45\u00b0 physical-rotation conditions. The circuit uses \u00b15 V supply rails and achieves an echo-detection range of 10 cm to 1.4 m with fixed 20-cycle excitation, with an echo-to-noise amplitude ratio of 16 dB at 1.4 m. Echo amplitudes are arranged in a two-dimensional image and classified with a MobileNetV2 transfer-learning model. For the eight-class dynamic task, the participant-mixed internal test accuracy was 99.09%, and the mean accuracy across 11 leave-one-subject-out (LOSO) folds was 89.17%. These results show performance under participant-mixed and participant-independent evaluation protocols. This system provides a computationally efficient approach to non-contact gesture recognition, with a measured model-only CPU inference time of 6.297 ms per image.",
+   "published": "2026-12-17",
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3764728"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3764728"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3764092",
+   "title": "uwBP: Contactless Blood Pressure Monitoring with IR-UWB Radar via Pulse Mode Decomposition and Pseudo-Siamese Network",
+   "authors": [
+    "Zhengxin Guo",
+    "Dongzi Wang",
+    "Bincheng Fu",
+    "Huiying Li",
+    "Zhenyu Yin",
+    "Ning Ye",
+    "Fu Xiao"
+   ],
+   "abstract": "Blood pressure (BP) is a critical indicator of cardiovascular health. Traditional BP monitoring methods rely on cuff-based or wearable devices that require direct skin contact, which causes user discomfort and limits continuous monitoring. In this paper, we propose a contactless BP monitoring system based on Impulse Radio Ultra-wideband (IR-UWB) signals, uwBP. The system captures pulse-induced micro-movements through RF signal variations, enabling continuous and contactless BP monitoring. We design a Pulse Mode Decomposition (PMD) method to adaptively extract pulse signals from UWB signals with high accuracy by leveraging physiological priors and joint objective optimization. Subsequently, a Variational Encoder-Decoder (VED) model is employed to map pulse features to high-precision Electrocardiogram (ECG) waveforms. Finally, we use a find-peaks algorithm for Heartbeat Rate (HR) estimation and propose a Pseudo-Siamese network to independently extract Systolic BP (SBP) and Diastolic BP (DBP) features, achieving precise measurements. We construct a prototype of the uwBP system and conduct extensive experiments with 47 participants, 20 of whom are from hospital organizations. Experimental results show that uwBP achieves a Mean Error (ME) $\\pm$ Standard Deviation (STD) of -0.67 $\\pm$ 5.35 mmHg for SBP and -0.37 $\\pm$ 4.04 mmHg for DBP. The heartbeat rate estimation error is 2.95 BPM, indicating its suitability for daily monitoring.",
+   "published": "2026-12-16",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3764092"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3764092"
+   },
+   "added": "2026-12-17T00:13+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3764456",
+   "title": "SoRCL: Second-Order Riemannian Contrastive Learning for Few-Shot Cross-Domain CSI Gesture Recognition",
+   "authors": [
+    "Han Li",
+    "Qinghua Yang",
+    "Zhipeng Yuan",
+    "Xiaolei Wang"
+   ],
+   "abstract": "Wi-Fi channel state information (CSI)-based gesture recognition enables device-free human-computer interaction, yet its practical deployment remains constrained by distribution shifts and limited labeled data in unseen domains. To address these challenges, we propose SoRCL, a source-label-free selfsupervised framework for few-shot cross-domain CSI gesture recognition. During pretraining, augmented source-domain CSI views are processed by a shared multi-scale temporal encoder to capture gesture dynamics, followed by a multi-scale relational attention (MSR-Attention) module for feature recalibration. Regularized symmetric positive definite (SPD) covariance matrices summarize second-order dependencies among these features and are mapped into a Log-Euclidean representation space through the matrix logarithm. A contrastive objective operates on embeddings derived from these representations, incorporating covariance geometry into augmentation-invariant feature learning without source-domain class labels. The pretrained model is subsequently adapted to an unseen target domain using a small labeled support set. Under the cross-user 5-shot setting, SoRCL achieves mean accuracies of 90.39% and 84.93% on WiGesture and a self-collected CSI dataset, respectively. On ESP-Fi HAR, it achieves mean accuracies of 85.80%, 69.86%, and 71.69% under cross-user, cross-environment, and cross-activity settings, respectively. External validation on MCD-Gesture further supports the applicability of the proposed architecture to mmWave sensing beyond Wi-Fi CSI.",
+   "published": "2026-12-16",
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3764456"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3764456"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
+   "pose": false
+  },
+  {
    "id": "arxiv:2501.13805",
    "title": "mmEgoHand: Egocentric Hand Pose Estimation and Gesture Recognition with Head-mounted Millimeter-wave Radar and IMU",
    "authors": [
@@ -803,6 +886,52 @@
    "added": "2026-12-16T02:22+00:00",
    "tab": "ieee",
    "pose": true
+  },
+  {
+   "id": "10.1109/lsens.2026.3761739",
+   "title": "IR-UWB based Fall Detection: An Accuracy-Frame Rate Trade-off for Embedded Deployment",
+   "authors": [
+    "Ashish Gaurav",
+    "Konrad Wartke",
+    "Satish Kumar"
+   ],
+   "abstract": "Impulse-radio ultra-wideband (IR-UWB) radar fall-detection systems treat frame rate as a fixed acquisition default rather than a design variable, with reported rates spanning 1\u2013100 Hz without ablation. We characterize the accuracy-versus-frame-rate trade-off for binary fall/normal-activity classification using a 133-subject, 200-session two-view (wall 1.2 m / ceiling 3.0 m) IR-UWB dataset captured at 100 fps, evaluating uniform temporal decimation down to 1 Hz. We identify a low \u201cknee\u201d frame rate at which accuracy and recall are statistically indistinguishable from full-rate performance, and quantify the corresponding reduction in processing latency on a Raspberry Pi 5 with a Hailo-8 accelerator. These findings give a practical, resource-aware frame-rate recommendation for embedded IR-UWB fall-detection deployment.",
+   "published": "2026-12-15",
+   "venue": "IEEE Sensors Letters",
+   "dois": [
+    "10.1109/lsens.2026.3761739"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lsens.2026.3761739"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "10.1109/jerm.2026.3756247",
+   "title": "Breathing Rate Estimation During Motion-Free Intervals of Moving Subjects With Multiple Elevated FMCW Radars",
+   "authors": [
+    "Mareike Wendelmuth",
+    "Alexander Georgievic Yarovoy",
+    "Francesco Fioranelli"
+   ],
+   "abstract": "The problem of contactless radar-based vital sign monitoring is investigated in environments in which wearable devices are impractical, such as psychiatric clinics. An experimental setup with three distributed, elevated and tilted Frequency Modulated Continuous Wave (FMCW) radars, mounted at ceiling height, is developed. A signal processing pipeline for breathing rate estimation is proposed which incorporates motion-based segmentation, localization using MIMO beamforming, phase extraction, and short-window respiratory rate estimation based on autoregressive (AR) models. To combine estimates from individual radars, a fusion approach is introduced and different weighting strategies, including correlation with an ideal respiration model, are evaluated. A dataset comprising 18 participants was collected, including activities involving frequent posture and location changes with moving subjects. It is demonstrated experimentally that fusing data from multiple radars improves robustness across varying body orientations and participant locations, with the breathing rate estimated during short motion-free intervals. Mean absolute errors (MAE) as low as 0.14 respirations per minute (rpm) (with the variance based fusion approach) were achieved for the best-performing participant, with an average MAE of 3.42 rpm across all participants for one activity. These findings suggest the potential of breathing rate monitoring for actively moving individuals using distributed, elevated radar systems in representative psychiatric care environments by exploiting motion-free intervals.",
+   "published": "2026-12-14",
+   "venue": "IEEE Journal of Electromagnetics RF and Microwaves in Medicine and Biology",
+   "dois": [
+    "10.1109/jerm.2026.3756247"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jerm.2026.3756247"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
+   "pose": false
   },
   {
    "id": "arxiv:2511.06020",
@@ -951,6 +1080,30 @@
    "conf": "IMWUT 2026",
    "added": "2026-12-16T02:22+00:00",
    "tab": "conf",
+   "pose": false
+  },
+  {
+   "id": "10.1109/jiot.2026.3762866",
+   "title": "DRIVO: A Behaviour-Aware mmWave Radar Framework for Safety and Comfort Control in Autonomous Cabins",
+   "authors": [
+    "Naveed Imran",
+    "Sana Hameed",
+    "Peiwu Qin",
+    "Jehad Ali",
+    "Lian Zhang"
+   ],
+   "abstract": "Autonomous and electric vehicles increasingly require in-cabin sensing systems that go beyond seat occupancy, child presence detection, and coarse driver-state monitoring. This paper introduces Drivo, a behaviour-aware mmWave radar framework that links occupant motion directly to safety and comfort control in autonomous cabins. Drivo organizes passenger activity into three vehicle-centric behaviour levels: Risk-Intensive Behaviour (RIB), Discomfort and Arousal Behaviour (DAB), and Neutral and Routine Behaviour (NRB). From ego-motion-compensated radar measurements and vehicle dynamics, Drivo constructs a seat-wise Drivo Signature composed of Motion-Compensated Micro-Doppler Energy (MMD-E), Behaviour Jerk Index (BJI), Posture Transition Rate (PTR), and Seat-Region Activity Imbalance (SRAI). This representation is processed by DrivoNet, a lightweight dual-task architecture that combines shared seat-wise encoding, behaviour attention, vehicle-context fusion, and dual output heads to jointly predict the behaviour class and a continuous risk/arousal score in [0, 1]. On a 12-hour in-cabin dataset containing 720 clips from 20 participants, DrivoNet achieves 93.4% accuracy, 93.0% macro-F1, and a risk-regression MAE of 0.094 with Pearson correlationr= 0.89, while using fewer than 0.5M parameters. Additional evaluation against conventional and advanced baselines, leave-subjects-out validation, naturalistic zero-/few-shot transfer, blind risk reannotation, rare-event-prior testing, and context-decorrelation analysis demonstrate that DrivoNet generalizes across occupants and driving contexts rather than relying on dataset or label artifacts. These results show that a single mmWave radar, combined with vehicle context, can provide interpretable behavior-aware control signals for future autonomous and electric vehicles without cameras or intrusive sensing.",
+   "published": "2026-12-11",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3762866"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3762866"
+   },
+   "added": "2026-12-12T09:40+00:00",
+   "tab": "ieee",
    "pose": false
   },
   {
@@ -9443,7 +9596,8 @@
     "10.1145/3790117"
    ],
    "links": {
-    "Publisher": "https://doi.org/10.1145/3790117"
+    "Publisher": "https://doi.org/10.1145/3790117",
+    "PDF": "https://dl.acm.org/doi/10.1145/3790117"
    },
    "conf": "IMWUT 2026",
    "added": "2026-12-08T11:08+00:00",
@@ -9469,7 +9623,8 @@
     "10.1145/3789687"
    ],
    "links": {
-    "Publisher": "https://doi.org/10.1145/3789687"
+    "Publisher": "https://doi.org/10.1145/3789687",
+    "PDF": "https://dl.acm.org/doi/10.1145/3789687"
    },
    "conf": "IMWUT 2026",
    "added": "2026-12-08T11:08+00:00",
@@ -25834,28 +25989,6 @@
    "added": "2026-12-08T11:08+00:00"
   },
   {
-   "id": "10.1109/jiot.2026.3762866",
-   "title": "DRIVO: A Behaviour-Aware mmWave Radar Framework for Safety and Comfort Control in Autonomous Cabins",
-   "authors": [
-    "Naveed Imran",
-    "Sana Hameed",
-    "Peiwu Qin",
-    "Jehad Ali",
-    "Lian Zhang"
-   ],
-   "abstract": "",
-   "published": "2026-12-11",
-   "date_q": 2,
-   "venue": "IEEE Internet of Things Journal",
-   "dois": [
-    "10.1109/jiot.2026.3762866"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jiot.2026.3762866"
-   },
-   "added": "2026-12-12T09:40+00:00"
-  },
-  {
    "id": "10.1109/lsp.2026.3762477",
    "title": "Structured Signal Prompting for Domain-Generalized Radar HRRP Recognition",
    "authors": [
@@ -26036,30 +26169,6 @@
    "added": "2026-12-17T00:13+00:00"
   },
   {
-   "id": "10.1109/tmc.2026.3764092",
-   "title": "uwBP: Contactless Blood Pressure Monitoring with IR-UWB Radar via Pulse Mode Decomposition and Pseudo-Siamese Network",
-   "authors": [
-    "Zhengxin Guo",
-    "Dongzi Wang",
-    "Bincheng Fu",
-    "Huiying Li",
-    "Zhenyu Yin",
-    "Ning Ye",
-    "Fu Xiao"
-   ],
-   "abstract": "",
-   "published": "2026-12-16",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Mobile Computing",
-   "dois": [
-    "10.1109/tmc.2026.3764092"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmc.2026.3764092"
-   },
-   "added": "2026-12-17T00:13+00:00"
-  },
-  {
    "id": "10.1109/jiot.2026.3764114",
    "title": "Non-Contact Detection of FPGA Hardware Trojans Using FMCW Radar-Based Intermodulation Signal Analysis",
    "authors": [
@@ -26165,6 +26274,100 @@
     "Publisher": "https://doi.org/10.1109/lsens.2026.3765039"
    },
    "added": "2026-12-18T12:50+00:00"
+  },
+  {
+   "id": "10.1109/jsen.2026.3762949",
+   "title": "Cross-Station Reliability-Guided Semi-Supervised Radar Signal Deinterleaving",
+   "authors": [
+    "Ruozhou Fan",
+    "Lianwen Sun",
+    "Jiabin Liu",
+    "Yunjie Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-18",
+   "venue": "IEEE Sensors Journal",
+   "dois": [
+    "10.1109/jsen.2026.3762949"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jsen.2026.3762949"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2
+  },
+  {
+   "id": "10.1109/tsp.2026.3764051",
+   "title": "False-Alarm-Controllable Region-level Target Detection Network for Radar Systems",
+   "authors": [
+    "Yiru Lin",
+    "Wei Yi",
+    "Hongbin Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "venue": "IEEE Transactions on Signal Processing",
+   "dois": [
+    "10.1109/tsp.2026.3764051"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tsp.2026.3764051"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2
+  },
+  {
+   "id": "10.1109/jstars.2026.3763050",
+   "title": "Moving Target Interference Suppression in Ground-Based PhasedArray Radar Deformation Monitoring",
+   "authors": [
+    "Yunkai Deng",
+    "Chengxing Wu",
+    "Xin Xie",
+    "Weiming Tian",
+    "Yuanhao Li"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+   "dois": [
+    "10.1109/jstars.2026.3763050"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jstars.2026.3763050",
+    "PDF": "https://doi.org/10.1109/jstars.2026.3763050"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2
+  },
+  {
+   "id": "10.1109/tmtt.2026.3758834",
+   "title": "A D-Band Sixteen-Channel Sparse Transmit Array Based on a Four-Channel RF Beamforming Transmitter CMOS IC for High-Resolution Radars",
+   "authors": [
+    "Yeonseung Kim",
+    "Seonjeong Park",
+    "Woohyun Chung",
+    "Changhoon Song",
+    "Jae\u2013Yong Kwon",
+    "Hyunji Koo",
+    "Eun\u2010Taek Sung",
+    "Wansik Kim",
+    "Songcheol Hong"
+   ],
+   "abstract": "",
+   "published": "2026-12-14",
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3758834"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3758834"
+   },
+   "added": "2026-12-20T12:22+00:00",
+   "date_checked": true,
+   "date_q": 2
   }
  ]
 }
