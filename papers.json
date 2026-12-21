@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:22+00:00",
+ "updated": "2026-12-21T15:28+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -405,8 +405,7 @@
   "10.1109/tmc.2026.3762146": "2026-12-11",
   "10.1109/tap.2026.3755957": "2026-12-20",
   "10.1109/jiot.2026.3762866": "2026-12-12",
-  "10.1109/lsp.2026.3762477": "2026-12-13",
-  "10.1109/lcomm.2026.3760858": "2026-12-13",
+  "10.1109/lcomm.2026.3760858": "2026-12-21",
   "10.1109/tmtt.2026.3760497": "2026-12-15",
   "10.1109/lawp.2026.3761396": "2026-12-15",
   "10.1109/jsen.2026.3760381": "2026-12-15",
@@ -637,7 +636,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-20",
+ "crossref_created": "2026-12-21",
  "crossref_version": 2,
  "papers": [
   {
@@ -750,6 +749,71 @@
    "added": "2026-12-19T12:14+00:00",
    "tab": "conf",
    "pose": false
+  },
+  {
+   "id": "arxiv:2612.30614",
+   "title": "Reliability-Aware Contactless Electrocardiogram Monitoring via End-to-End Learning From Raw FMCW Radar Signals",
+   "authors": [
+    "Jiawei Jia",
+    "Sheng-quan Xie",
+    "Zhi-qiang Zhang"
+   ],
+   "abstract": "Long-term electrocardiogram (ECG) monitoring with skin electrodes causes discomfort, whereas frequency-modulated continuous-wave (FMCW) radar can reconstruct the ECG without skin contact. However, body motion easily corrupts the weak cardiac component of the radar signal, and an erroneous reconstruction can look as plausible as a correct one. In this article, we propose a reliability-aware contactless ECG monitoring method, which outputs a continuous ECG together with a calibrated reliability for each second. An end-to-end dual-branch network reconstructs the ECG waveform and detects heartbeats directly from raw radar signals, with a front end that tracks the chest frame by frame and samples multiple points on the chest, and a beat branch that reads the features of the waveform branch to decouple heartbeat detection from waveform reconstruction. Following the beat-by-beat comparison used for medical devices, the detection confidence, missed-beat evidence, and interval deviation in the network's outputs are combined into the probability that each second is reliable. Experiments on seven healthy subjects sitting still or leaning forward give median correlations with the reference ECG of 0.940 and 0.858, respectively. Without body motion, the per-second accuracy is 99.8%, and all erroneous seconds lie among the 5% of these seconds with the lowest reliability. With body motion, the seconds with a reliability of at least 0.9, about 40% of them, reach an accuracy of 98.7%. These results show that the proposed method enables stable ECG monitoring in recordings that include body motion, and that its per-second reliability identifies the erroneous seconds.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.30614"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.30614v1",
+    "PDF": "https://arxiv.org/pdf/2612.30614v1"
+   },
+   "added": "2026-12-21T15:28+00:00",
+   "tab": "preprint",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2612.29965",
+   "title": "Learning under Target-Dependent Erasure: Risk Laws and Shift Propagation in Millimeter-Wave Pose Sensing",
+   "authors": [
+    "Shuntian Zheng"
+   ],
+   "abstract": "Millimeter-wave radar senses human pose through information that is heterogeneous across body parts, intermittent across frames, and erased by the pose itself through occlusion. An estimator trained on such data borrows the parts that it cannot measure from the training prior, and when the population changes while the sensor does not, the change reaches these parts through two channels: the shrinkage bias of the visible parts, propagated through the conditional prior, and a change of the conditional prior itself. For Gaussian priors, the propagated bias is unavoidable in the minimax sense without target data, and its minimax regret is the product of a propagation factor of order (\u03c32)\\b{eta}J , where \\b{eta}J < 2 is the lower-tail exponent of the information and \u03c32 the noise level, and an estimation factor of order 1/N in the number of unlabelled target observations; halving it costs either twice the target data or 3.01/\\b{eta}J dB of signal-to-noise ratio. Under self-masking erasure, a further component, the price of self-masking, depends on neither. The same information profile sets the Bayes risk, which decays as \u03c32 min(\\b{eta},mT,1) in terms of the lower tails of the pose-dependent gain and of the scintillation over T looks. Exact Bayes computations on real poses reproduce these rates, and on two public mmWave datasets trained networks apply the source conditional prior to their own visible estimates, with an excess risk that grows with the noise level at a rate comparable to that of the risk.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.29965"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.29965v1",
+    "PDF": "https://arxiv.org/pdf/2612.29965v1"
+   },
+   "added": "2026-12-21T15:28+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2612.29951",
+   "title": "Speckle, Looks, and Coherent Nuisance: The Sample Complexity of Learning from Coherent Wireless Measurements",
+   "authors": [
+    "Shuntian Zheng"
+   ],
+   "abstract": "Millimeter-wave radar senses human pose through information that is heterogeneous across body parts, intermittent across frames, and erased by the pose itself through occlusion. An estimator trained on such data borrows the parts that it cannot measure from the training prior, and when the population changes while the sensor does not, the change reaches these parts through two channels: the shrinkage bias of the visible parts, propagated through the conditional prior, and a change of the conditional prior itself. For Gaussian priors, the propagated bias is unavoidable in the minimax sense without target data, and its minimax regret is the product of a propagation factor of order (\u03c32)\\b{eta}J , where \\b{eta}J < 2 is the lower-tail exponent of the information and \u03c32 the noise level, and an estimation factor of order 1/N in the number of unlabelled target observations; halving it costs either twice the target data or 3.01/\\b{eta}J dB of signal-to-noise ratio. Under self-masking erasure, a further component, the price of self-masking, depends on neither. The same information profile sets the Bayes risk, which decays as \u03c32 min(\\b{eta},mT,1) in terms of the lower tails of the pose-dependent gain and of the scintillation over T looks. Exact Bayes computations on real poses reproduce these rates, and on two public mmWave datasets trained networks apply the source conditional prior to their own visible estimates, with an excess risk that grows with the noise level at a rate comparable to that of the risk.",
+   "published": "2026-12-18",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.29951"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.29951v1",
+    "PDF": "https://arxiv.org/pdf/2612.29951v1"
+   },
+   "added": "2026-12-21T15:28+00:00",
+   "tab": "preprint",
+   "pose": true
   },
   {
    "id": "arxiv:2612.28641",
@@ -24729,30 +24793,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false
-  },
-  {
-   "id": "10.1109/tgrs.2023.3345829",
-   "title": "Fine-Grained Spatial\u2013Temporal Gait Recognition Network Based on Millimeter-Wave Radar Point Cloud",
-   "authors": [
-    "Shikun Xue",
-    "Lan Du",
-    "Yu Shi",
-    "Xiaoyang Chen",
-    "Meng Xie"
-   ],
-   "abstract": "Radar-based gait recognition has gained wide attention recently for its ability to preserve privacy and adapt to low-light and poor-weather scenarios. Among different forms of input data, a radar point cloud is an appealing option as it captures not only the appearance signatures but also the motion signatures of the subject. For gait recognition, both appearance and motion are crucial signatures that can be represented by spatial features and temporal features, respectively. However, the spatial\u2013temporal features extracted by existing radar point cloud-based methods are coarse-grained, leading to poor performance in realistic applications. To enhance the spatial\u2013temporal feature representation ability of the radar point cloud-based method, in this article, we design a novel network to extract fine-grained spatial\u2013temporal gait features from a millimeter-wave (mmWave) radar point cloud. For fine-grained spatial feature extraction, we apply a dual-stream feature extraction (DSFE) module to exploit the 3-D coordinates, intensity, and velocity information within the radar point cloud. After that, since each body part has its unique characteristics in the gait task, we also propose a probability-guided body-part partition (PGBP) module to split the radar point cloud into fine-grained spatial body parts. For fine-grained temporal feature extraction, a local\u2013global temporal feature extraction (LGTE) module is used to further capture the temporal patterns of each body part. To evaluate the effectiveness of the proposed methods, we conduct extensive experiments with 90 subjects in various realistic settings, i.e., cross-view and cross-wearing conditions. The results demonstrate that our model achieves significant improvement over existing radar-based gait recognition methods.",
-   "published": "2023-12-21",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
-   "dois": [
-    "10.1109/tgrs.2023.3345829"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tgrs.2023.3345829"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "ieee",
-   "pose": false
   }
  ],
  "pending": [
@@ -25987,31 +26027,6 @@
     "PDF": "https://doi.org/10.1109/ojap.2026.3667295"
    },
    "added": "2026-12-08T11:08+00:00"
-  },
-  {
-   "id": "10.1109/lsp.2026.3762477",
-   "title": "Structured Signal Prompting for Domain-Generalized Radar HRRP Recognition",
-   "authors": [
-    "Zheyuan Cai",
-    "Xin Zhang",
-    "Zheng Yang",
-    "Jinlin Zhu",
-    "Xinghao Ding",
-    "Huangxing Lin",
-    "Yue Huang"
-   ],
-   "abstract": "",
-   "published": "2026-12-11",
-   "venue": "IEEE Signal Processing Letters",
-   "dois": [
-    "10.1109/lsp.2026.3762477"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lsp.2026.3762477"
-   },
-   "added": "2026-12-13T07:36+00:00",
-   "date_checked": true,
-   "date_q": 2
   },
   {
    "id": "10.1109/lcomm.2026.3760858",
