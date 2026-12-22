@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:28+00:00",
+ "updated": "2026-12-22T00:43+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -423,7 +423,13 @@
   "10.1109/jsen.2026.3762949": "2026-12-20",
   "10.1109/tsp.2026.3764051": "2026-12-20",
   "10.1109/jstars.2026.3763050": "2026-12-20",
-  "10.1109/tmtt.2026.3758834": "2026-12-20"
+  "10.1109/tmtt.2026.3758834": "2026-12-20",
+  "10.1109/tmtt.2026.3763559": "2026-12-22",
+  "10.1109/tmtt.2026.3749911": "2026-12-22",
+  "10.1109/tmtt.2026.3761715": "2026-12-22",
+  "10.1109/jsen.2026.3763637": "2026-12-22",
+  "10.1109/jsac.2026.3766370": "2026-12-22",
+  "10.1109/tthz.2026.3765756": "2026-12-22"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -636,9 +642,35 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-21",
+ "crossref_created": "2026-12-22",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/tmtt.2026.3763559",
+   "title": "Radar-Based Human Activity Recognition With Range-Distributed Adaptive Sparsity-Based Time\u2013Doppler Sparse Point Clouds",
+   "authors": [
+    "Chuanwei Ding",
+    "Te Zhu",
+    "Chengyang Zhang",
+    "Heng Zhao",
+    "Qing Zhou",
+    "Hong Hong",
+    "Xiaohua Zhu"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3763559"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3763559"
+   },
+   "added": "2026-12-22T00:43+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
   {
    "id": "arxiv:2603.14507",
    "title": "Expanding mmWave Datasets for Human Pose Estimation with Unlabeled Data and LiDAR Datasets",
@@ -24746,53 +24778,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false
-  },
-  {
-   "id": "10.1109/tim.2023.3345909",
-   "title": "Multibin Breathing Pattern Estimation by Radar Fusion for Enhanced Driver Monitoring",
-   "authors": [
-    "Ali Gharamohammadi",
-    "Mohammad Pirani",
-    "Amir Khajepour",
-    "George S. A. Shaker"
-   ],
-   "abstract": "Monitoring the status of the driver is a crucial aspect of health monitoring inside vehicles as it helps to identify potential health or safety risks that could affect a driver\u2019s ability to operate a vehicle safely. This includes monitoring for fatigue, distraction, or impairment, among other things, which can potentially cause car crashes. Although many solutions for health monitoring in private vehicles have been proposed, most of them are inconvenient to use or have the risk of leaking private information. Radars have the potential to address the above drawbacks by their inherent privacy protection and contactless operation in addition to their high accuracy, convenience, affordable price, and resilience to environmental factors. Among many possible radar configurations, millimeter Frequency Modulated Continuous Wave (FMCW) radars can accurately detect range and monitor displacements that are essential in breathing pattern monitoring. Breathing pattern monitoring is one of the key signatures of the driver\u2019s health. An accurate estimation of the breathing pattern enables the detection of breathing abnormalities, including Tachypnea, Bradypnea, Biot, Cheyne\u2013Stokes, and Apnea. The breathing pattern can be estimated from both the chest and abdomen. For this purpose, we employed two 60-GHz FMCW radars. The proposed algorithm is capable of detecting the mentioned breathing abnormalities through breathing rate (BR) estimation and breath-hold period detection. In addition, the proposed method in this article estimates BR based on the multiple range bins. We conducted a study on the human radar geometry problem inside a vehicle to determine the accurate number of range bins for BR estimation. The experimental results demonstrate a maximum BR error of 1.9 breaths/min using the proposed multibin technique. In addition, the dual radar fusion system can detect breath-hold periods with minimal false detections.",
-   "published": "2023-12-22",
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2023.3345909"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2023.3345909",
-    "PDF": "http://dx.doi.org/10.36227/techrxiv.24088713"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "10.1109/tccn.2023.3345869",
-   "title": "Cross-Scenario Device-Free Gesture Recognition Based on Parallel Adversarial Network",
-   "authors": [
-    "Jie Wang",
-    "Shenzhou Zhao",
-    "Yingying Lv",
-    "Xiaokai Liu",
-    "Qinghua Gao",
-    "Miao Pan"
-   ],
-   "abstract": "Wireless sensing has garnered significant attention as a key technique for 6G, as it empowers wireless networks with sensing capabilities. One emerging technology in this domain is device-free gesture recognition (DFGR), which enables the recognition of human gestures by analyzing the influence they exert on the surrounding wireless signals. Deep network based DFGR systems have demonstrated impressive performance thanks to the feature extraction capabilities of deep networks. However, these systems encounter significant performance degradation in cross-scenario conditions, wherein it becomes challenging, and sometimes even impossible, to extract common features that are unrelated to specific working scenarios, particularly when there are substantial differences among the scenarios. To solve this problem, in this paper, we propose and design a parallel adversarial network. Our key idea is to extract common features between the target scenario and each source scenario separately and parallelly, so that we can achieve common features even when the difference between the scenarios is quite large. Specifically, we design adversarial sub-networks for each pair of target and source scenarios to extract their common features and make coarse recognition, develop a similarity evaluation sub-network to estimate the similarity between the target scenario and every source scenario, and fuse the coarse results by leveraging similarity scores to accomplish accurate recognition. We conducted extensive evaluations on two mmWave testbeds and the publicly available Widar3.0 WiFi dataset, and confirmed the effectiveness of the proposed network.",
-   "published": "2023-12-22",
-   "venue": "IEEE Transactions on Cognitive Communications and Networking",
-   "dois": [
-    "10.1109/tccn.2023.3345869"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tccn.2023.3345869"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "ieee",
-   "pose": false
   }
  ],
  "pending": [
@@ -26383,6 +26368,112 @@
    "added": "2026-12-20T12:22+00:00",
    "date_checked": true,
    "date_q": 2
+  },
+  {
+   "id": "10.1109/tmtt.2026.3749911",
+   "title": "Asynchronous Code-Domain Multiplexing of Distributed Repeaters in Millimeter-Wave FMCW Radar",
+   "authors": [
+    "Tasin Nusrat",
+    "Stavros Vakalis"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3749911"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3749911"
+   },
+   "added": "2026-12-22T00:43+00:00"
+  },
+  {
+   "id": "10.1109/tmtt.2026.3761715",
+   "title": "Manifold Optimization of Multifinger Millimeter-Wave GaN HEMTs Using Thermoreflectance-Validated Multiphysics Modeling",
+   "authors": [
+    "Cristian Matei",
+    "Haris Votsi",
+    "Jonas Urbonas",
+    "Abhishek Sahu",
+    "Peter H. Aaen"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3761715"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3761715"
+   },
+   "added": "2026-12-22T00:43+00:00"
+  },
+  {
+   "id": "10.1109/jsen.2026.3763637",
+   "title": "Multistatic mmWave MIMO Radar for Multi-Target Localization and Vital Sign Sensing",
+   "authors": [
+    "Tofar C.-Y. Chang",
+    "Tung-Lin Tsai",
+    "Po-Hsuan Tseng"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Sensors Journal",
+   "dois": [
+    "10.1109/jsen.2026.3763637"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jsen.2026.3763637"
+   },
+   "added": "2026-12-22T00:43+00:00"
+  },
+  {
+   "id": "10.1109/jsac.2026.3766370",
+   "title": "Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks",
+   "authors": [
+    "Varun S. Advani",
+    "Khalid Kanaan",
+    "Ahmed Nasser",
+    "Mohamed Y. Selim",
+    "Ahmed M. Eltawil"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Journal on Selected Areas in Communications",
+   "dois": [
+    "10.1109/jsac.2026.3766370"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jsac.2026.3766370"
+   },
+   "added": "2026-12-22T00:43+00:00"
+  },
+  {
+   "id": "10.1109/tthz.2026.3765756",
+   "title": "Lens-absorber-coupled Kinetic Inductance Bolometers for Sub-millimeter Wave Detection: Design and Experimental Verification",
+   "authors": [
+    "Juho Luomahaara",
+    "Shahab Oddin Dabironezare",
+    "Leif Gr\u00f6nberg",
+    "Hannu Sipola",
+    "Nuria Llombart",
+    "Kirsi Tappura"
+   ],
+   "abstract": "",
+   "published": "2026-12-21",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Terahertz Science and Technology",
+   "dois": [
+    "10.1109/tthz.2026.3765756"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tthz.2026.3765756"
+   },
+   "added": "2026-12-22T00:43+00:00"
   }
  ]
 }
