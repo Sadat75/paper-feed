@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:43+00:00",
+ "updated": "2026-12-23T13:52+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -406,9 +406,6 @@
   "10.1109/tap.2026.3755957": "2026-12-20",
   "10.1109/jiot.2026.3762866": "2026-12-12",
   "10.1109/lcomm.2026.3760858": "2026-12-21",
-  "10.1109/tmtt.2026.3760497": "2026-12-15",
-  "10.1109/lawp.2026.3761396": "2026-12-15",
-  "10.1109/jsen.2026.3760381": "2026-12-15",
   "10.1109/lawp.2026.3746525": "2026-12-16",
   "10.1109/tap.2026.3762244": "2026-12-17",
   "10.1109/lawp.2026.3764693": "2026-12-17",
@@ -429,7 +426,8 @@
   "10.1109/tmtt.2026.3761715": "2026-12-22",
   "10.1109/jsen.2026.3763637": "2026-12-22",
   "10.1109/jsac.2026.3766370": "2026-12-22",
-  "10.1109/tthz.2026.3765756": "2026-12-22"
+  "10.1109/tthz.2026.3765756": "2026-12-22",
+  "10.1109/tmtt.2026.3764479": "2026-12-23"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -642,7 +640,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-22",
+ "crossref_created": "2026-12-23",
  "crossref_version": 2,
  "papers": [
   {
@@ -669,6 +667,74 @@
    },
    "added": "2026-12-22T00:43+00:00",
    "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2612.32980",
+   "title": "RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding",
+   "authors": [
+    "Shuang He",
+    "Yixuan Gao",
+    "Rajalakshmi Nandakumar"
+   ],
+   "abstract": "MmWave radar senses human motion without recording appearance or identity, which makes it attractive for privacy-aware applications. However, its raw point clouds and signal-level features are hard for people to read. Existing radar-language models make such data queryable by training a radar tokenizer aligned to a language model, at the cost of specialized pipelines, paired data, and architecture-specific engineering. We present RadarAgent, an agentic framework that exposes radar processing as callable tools and lets a foundation model reason over them to describe motion in natural language, with no radar-token pretraining. In HumanML3D-style motion captioning, it exceeds the RadarLLM baseline on key semantic metrics across several backbones, improving ROUGE-L from 36.0 to 39.6 and BERTScore from 83.3 to 90.7, and tool calling clearly outperforms flat feature prompting.",
+   "published": "2026-12-20",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.32980"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.32980v1",
+    "PDF": "https://arxiv.org/pdf/2612.32980v1"
+   },
+   "note": "Published in The 4th International Workshop on Human-Centered Sensing, Modeling, and Intelligent Systems (HumanSys '26), ACM, 2026, 6 pages",
+   "added": "2026-12-23T13:52+00:00",
+   "tab": "preprint",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2612.32579",
+   "title": "Part-Evidence Memory: Causal and Attributable Temporal Accumulation for mmWave Radar Human Mesh Recovery",
+   "authors": [
+    "Haochen Chai",
+    "Haobo Li"
+   ],
+   "abstract": "Monitoring how people move at home and in care needs a sensor that works in darkness without recording appearance. Millimeter-wave radar meets these needs, but each window sees only part of the body: limbs seen edge-on or behind the torso return few echoes. Learned recurrent models weight the past implicitly, and classical filters need a physical motion model. Our part-evidence memory for radar human mesh recovery instead runs a fading-memory filter on each learned body-part token, weighting every window by the part's share of radar returns. A part without returns keeps its state, and each state is a closed-form weighted average of past observations, so its supporting windows can be read off. The memory adds 0.43% parameters, a constant 0.6 ms per frame and a 4.6 kB state per person. Under a locked protocol with one opening of each M4Human test set, it lowers the cross-action vertex error by 3.0 mm over the same network trained without memory and by 1.7 mm over a gated recurrent unit, most at the wrists and feet, and on mmBody, from another radar, by 1.1 mm in every scene. In validation tests, memory-free blocks ten times its size do not reproduce the cross-action gain, and when a limb loses its returns the evidence weights cut the error rise of that limb by 0.9 mm, an advantage that largely vanishes with shuffled evidence. The model reaches the lowest vertex errors among published radar-only methods on both benchmarks. Code is available at https://github.com/rtb-1005/Part-Evidence-Memory.",
+   "published": "2026-12-19",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.32579"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.32579v1",
+    "PDF": "https://arxiv.org/pdf/2612.32579v1"
+   },
+   "added": "2026-12-23T13:52+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2612.32015",
+   "title": "mmGhost: Geometry-Guided Statistical Inference for Ghost Suppression and Reflector Mapping via Collaborative mmWave Radar",
+   "authors": [
+    "Anirban Banik",
+    "Upamanyu Madhow"
+   ],
+   "abstract": "We consider collaborative sensing using stationary monostatic millimeter wave (mmWave) radar nodes, exploiting the interdependence between estimating moving target states and learning the propagation environment. Multipath returns involving moving targets and stationary reflectors give rise to ghost targets, but also contain information regarding reflector geometry. We present mmGhost, a geometry-guided framework for statistical inference that exploits spatial and temporal diversity to decompose the joint inference problem into stages, accommodating measurement uncertainty and incomplete observations without requiring resolution of all ambiguities at each stage. We use cross-view spatial consistency to provisionally identify targets and ghosts, and exploit planar velocity estimates from multi-view Doppler fusion to interpret individual multipath returns. We retain competing hypotheses for reflector geometry in each frame, exploiting reflector stationarity to resolve ambiguities across frames. The recovered reflector map is, in turn, used for further ghost suppression. Our evaluation focuses on indoor human sensing. In simulations with eight radar placements and up to three targets, despite errors in more than a quarter of the provisional target associations, the mean distance from reconstructed segments to the true walls in the common field of view is below 10 cm. Maps learned from separate runs enable further ghost suppression. Experiments at two indoor sites illustrate cleaner target trajectories after cross-view association and the utility of collaboration in exploiting incomplete multipath observations: in a three-radar experiment, we recover 11.65 m of wall compared with 6.35 m obtained by combining maps reconstructed independently by each radar.",
+   "published": "2026-12-19",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.32015"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.32015v1",
+    "PDF": "https://arxiv.org/pdf/2612.32015v1"
+   },
+   "added": "2026-12-23T13:52+00:00",
+   "tab": "preprint",
    "pose": false
   },
   {
@@ -1836,6 +1902,31 @@
    "date_q": 2,
    "tab": "ieee",
    "pose": false
+  },
+  {
+   "id": "arxiv:2611.32113",
+   "title": "Training Language Models as Radar World Models with Loop-JEPA",
+   "authors": [
+    "Yicheng Huang",
+    "Feng Ke",
+    "Linhan Chen",
+    "Ziyi Jiang",
+    "Xiu Yin Zhang"
+   ],
+   "abstract": "How can a language model predict motion after the last radar echo? Loop-JEPA trains one backbone to estimate a scene state, advance it in three-second steps and describe the forecast. Each predicted state becomes the next input. Physical targets supervise every step. A moving-average encoder supplies clean latent targets for the current state and the first prediction. Across seven prespecified test pairs, Loop-JEPA reduces mean six-second displacement error by 13.3% for pedestrians and 14.9% for drones relative to direct predictors with the same backbones. Three-second torso tilt error falls by 37.6%. On 1,099 questions, macro token F1 rises from 0.415 to 0.492. Within each of 18 checkpoints, recurrence lowers all three mean errors at the cost of extra backbone calls. In controlled retraining on three backbones, physical rollout supervision retains most of the forecast gain. Latent supervision improves coarse action F1 on 16 of 18 backbones. Extending supervision from two to four steps reduces twelve-second walking error by 48.08 cm across 11 backbones on validation data. Alignment learned on source recordings also lets frozen models predict motion from coordinates and recognize posture from visual skeletons.",
+   "published": "2026-11-24",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2611.32113"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2611.32113v2",
+    "PDF": "https://arxiv.org/pdf/2611.32113v2"
+   },
+   "added": "2026-12-23T13:52+00:00",
+   "tab": "preprint",
+   "pose": true
   },
   {
    "id": "arxiv:2611.30176",
@@ -26037,72 +26128,6 @@
    "date_q": 2
   },
   {
-   "id": "10.1109/tmtt.2026.3760497",
-   "title": "Miniaturized Millimeter-Wave Bandpass Filter Based on Coaxial-Capacitor-Loaded Stepped Impedance Resonator (CCLSIR) and Its Surface-Mounted Installation Method",
-   "authors": [
-    "Song-Yao Ji",
-    "Jin Xu",
-    "Zhi-Qiang Zhou",
-    "Jia-Hao Zhao"
-   ],
-   "abstract": "",
-   "published": "2026-12-14",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Microwave Theory and Techniques",
-   "dois": [
-    "10.1109/tmtt.2026.3760497"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmtt.2026.3760497"
-   },
-   "added": "2026-12-15T01:51+00:00"
-  },
-  {
-   "id": "10.1109/lawp.2026.3761396",
-   "title": "A Wideband Low-profile Millimeter-wave Fabry-Perot Cavity Antenna Based on Tapered AMC and PRS",
-   "authors": [
-    "Kui Tang",
-    "Weixu Yang",
-    "Shaojie Wang",
-    "Kai Qu",
-    "Junming Zhao",
-    "Tian Jiang",
-    "Ke Chen",
-    "Yijun Feng"
-   ],
-   "abstract": "",
-   "published": "2026-12-14",
-   "date_q": 2,
-   "venue": "IEEE Antennas and Wireless Propagation Letters",
-   "dois": [
-    "10.1109/lawp.2026.3761396"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lawp.2026.3761396"
-   },
-   "added": "2026-12-15T01:51+00:00"
-  },
-  {
-   "id": "10.1109/jsen.2026.3760381",
-   "title": "Multi-Radar Based Ghost Image Suppression for Forward Looking and Sparse Array Millimeter-wave Radar",
-   "authors": [
-    "Naoki Kamo",
-    "Yi Yang",
-    "Shouhei Kidera"
-   ],
-   "abstract": "",
-   "published": "2026-12-14",
-   "date_q": 2,
-   "venue": "IEEE Sensors Journal",
-   "dois": [
-    "10.1109/jsen.2026.3760381"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jsen.2026.3760381"
-   },
-   "added": "2026-12-15T01:51+00:00"
-  },
-  {
    "id": "10.1109/lawp.2026.3746525",
    "title": "Guest Editorial: Special Cluster on Leaky Wave Antennas: Development and Applications in Communication, Radar, Wireless Power Transfer, and Biomedicine",
    "authors": [
@@ -26474,6 +26499,29 @@
     "Publisher": "https://doi.org/10.1109/tthz.2026.3765756"
    },
    "added": "2026-12-22T00:43+00:00"
+  },
+  {
+   "id": "10.1109/tmtt.2026.3764479",
+   "title": "Deep-Learning-Enabled End-to-End Sparse Array Design With Physics-Guided Pairwise DeepSets Evaluator for a K -Band Short-Range 4-D MIMO FMCW Radar System",
+   "authors": [
+    "Jiayu Zhang",
+    "Yiyan Cao",
+    "Yuchen Li",
+    "Jingyun Lu",
+    "Changzhan Gu",
+    "Junfa Mao"
+   ],
+   "abstract": "",
+   "published": "2026-12-22",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Microwave Theory and Techniques",
+   "dois": [
+    "10.1109/tmtt.2026.3764479"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmtt.2026.3764479"
+   },
+   "added": "2026-12-23T13:52+00:00"
   }
  ]
 }
