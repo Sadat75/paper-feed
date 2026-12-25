@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:56+00:00",
+ "updated": "2026-12-25T13:51+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -407,12 +407,8 @@
   "10.1109/jiot.2026.3762866": "2026-12-12",
   "10.1109/lcomm.2026.3760858": "2026-12-21",
   "10.1109/lawp.2026.3746525": "2026-12-24",
-  "10.1109/tap.2026.3762244": "2026-12-17",
-  "10.1109/lawp.2026.3764693": "2026-12-17",
+  "10.1109/tap.2026.3762244": "2026-12-25",
   "10.1109/tmc.2026.3764092": "2026-12-17",
-  "10.1109/jiot.2026.3764114": "2026-12-17",
-  "10.1109/lgrs.2026.3764556": "2026-12-17",
-  "10.1109/jrfid.2026.3764889": "2026-12-17",
   "10.1109/tim.2026.3764536": "2026-12-18",
   "10.1109/lsens.2026.3765039": "2026-12-18",
   "10.1109/jiot.2026.3765121": "2026-12-19",
@@ -429,7 +425,10 @@
   "10.1109/tthz.2026.3765756": "2026-12-22",
   "10.1109/tmtt.2026.3764479": "2026-12-23",
   "10.1109/tim.2026.3767320": "2026-12-24",
-  "10.1109/jiot.2026.3767155": "2026-12-24"
+  "10.1109/jiot.2026.3767155": "2026-12-24",
+  "10.1109/lawp.2026.3767686": "2026-12-25",
+  "10.1109/jiot.2026.3767763": "2026-12-25",
+  "10.1109/jiot.2026.3767568": "2026-12-25"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -642,9 +641,55 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-24",
+ "crossref_created": "2026-12-25",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "arxiv:2612.41064",
+   "title": "Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition",
+   "authors": [
+    "Lei Wang"
+   ],
+   "abstract": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi (27 categories, four environments), within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471. A three-modality attribution localizes the failure to the CSI observation layer: action semantics are environment-invariant (skeleton 0.9973 LODO, mmWave 0.5185, CSI 0.2471), and two falsifications close the zero-label route. Our alternative is geometry-first pretraining: regress pelvis-relative skeleton descriptors, freeze the encoder, rebind a linear readout on K labeled samples. On lightweight convolutional students, a paired five-seed protocol gives 0.419 at K=10 against 0.339 supervised (+8.07+/-0.20 pp, 5/5 seeds) for pretraining-seen target-room subjects; disjoint subjects leave +2.65 pp. The gain is family-scoped, not capacity-scoped: a stronger ResNet2D student reverses it (-2.26+/-0.39 pp, 5/5 seeds), a Transformer backbone is inconclusive, and a capacity scan confirms the sign follows family. A single 256-d model trails a five-backbone supervised ensemble by 0.38 pp at K=10 (within a pre-registered +/-0.5 pp margin, though not equivalent), exceeds it by +1.99 and +4.36 pp at K=20/40, and reaches 0.4860 with five distilled encoders, above the eleven-member pool (0.4519); the gain holds at every K (Bonferroni p<=0.017) and target composition. The recipe: distill geometry where annotation exists; freeze; rebind the readout where it does not.",
+   "published": "2026-12-24",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.41064"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.41064v1",
+    "PDF": "https://arxiv.org/pdf/2612.41064v1"
+   },
+   "added": "2026-12-25T13:51+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2612.40232",
+   "title": "Estimating Vadose-Zone Porosity and Volumetric Water Content Using Implicit Joint Full Waveform Inversion of Seismic and GPR Data",
+   "authors": [
+    "Lei Liu",
+    "Chao Song",
+    "Hang Geng",
+    "Jing Li",
+    "Cai Liu"
+   ],
+   "abstract": "Accurate characterization of vadose-zone porosity and volumetric water content is essential for assessing soil water storage, infiltration capacity, and groundwater recharge. Estimating these properties from surface ground penetrating radar (GPR) alone yields nonunique solutions, and conventional petrophysical inversions require empirical relationships calibrated from soil samples. To address these limitations, we develop an implicit joint full-waveform inversion (FWI) method combining surface GPR and seismic surface waves through neural petrophysical representation. Seismic surface waves are sensitive to soil skeleton stiffness, which relates to porosity, whereas GPR waveforms respond primarily to volumetric water content through dielectric permittivity. Two independent neural networks continuously represent porosity and water saturation, allowing direct evaluation on seismic and GPR grids of different resolutions. Uncertain petrophysical coefficients are jointly estimated during inversion. To improve accuracy, we replace the conventional normalized squared-error ($L_2$) loss with a multiscale structural similarity (MS-SSIM) loss measuring coherence between observed and simulated waveforms. Under exact petrophysical coefficients on a complex synthetic model where curved stratigraphic units intersect horizontal water saturation interfaces, our method substantially improves volumetric water content accuracy over conventional joint FWI. Even with $\\pm 20\\%$ initial biases in all seven petrophysical coefficients, it outperforms conventional joint FWI using exact coefficients for volumetric water content and bulk electrical conductivity, revealing equifinality between Archie exponents and water saturation. Synthetic and Rheinstetten, Germany, field tests demonstrate the method for noninvasive vadose-zone porosity and volumetric water content estimation.",
+   "published": "2026-12-24",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.40232"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.40232v1",
+    "PDF": "https://arxiv.org/pdf/2612.40232v1"
+   },
+   "added": "2026-12-25T13:51+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
   {
    "id": "10.1109/tmtt.2026.3763559",
    "title": "Radar-Based Human Activity Recognition With Range-Distributed Adaptive Sparsity-Based Time\u2013Doppler Sparse Point Clouds",
@@ -26175,94 +26220,6 @@
    "added": "2026-12-17T00:13+00:00"
   },
   {
-   "id": "10.1109/lawp.2026.3764693",
-   "title": "Dual-Polarized Shared-Aperture Traveling-Wave Endfire Antenna for Millimeter-Wave Applications",
-   "authors": [
-    "Shangkun Ge",
-    "Yiyun Luo",
-    "Daxin Wang",
-    "Qingle Zhang",
-    "Qingfeng Zhang",
-    "Cheng Jin"
-   ],
-   "abstract": "",
-   "published": "2026-12-16",
-   "date_q": 2,
-   "venue": "IEEE Antennas and Wireless Propagation Letters",
-   "dois": [
-    "10.1109/lawp.2026.3764693"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lawp.2026.3764693"
-   },
-   "added": "2026-12-17T00:13+00:00"
-  },
-  {
-   "id": "10.1109/jiot.2026.3764114",
-   "title": "Non-Contact Detection of FPGA Hardware Trojans Using FMCW Radar-Based Intermodulation Signal Analysis",
-   "authors": [
-    "Gyeong-Deok Ju",
-    "Mun-Cheol Lim",
-    "Yong-Myeong Kim",
-    "Dae-Hyeon Lee",
-    "Young-Gui Jung",
-    "Koo-Hyeong Kwon",
-    "Young-Bae Jung"
-   ],
-   "abstract": "",
-   "published": "2026-12-16",
-   "date_q": 2,
-   "venue": "IEEE Internet of Things Journal",
-   "dois": [
-    "10.1109/jiot.2026.3764114"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jiot.2026.3764114"
-   },
-   "added": "2026-12-17T00:13+00:00"
-  },
-  {
-   "id": "10.1109/lgrs.2026.3764556",
-   "title": "Wave Period, Direction, and Height From Shadow Statistics of Coastal X-Band Radar Images",
-   "authors": [
-    "Youngjun Yang"
-   ],
-   "abstract": "",
-   "published": "2026-12-16",
-   "date_q": 2,
-   "venue": "IEEE Geoscience and Remote Sensing Letters",
-   "dois": [
-    "10.1109/lgrs.2026.3764556"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lgrs.2026.3764556"
-   },
-   "added": "2026-12-17T00:13+00:00"
-  },
-  {
-   "id": "10.1109/jrfid.2026.3764889",
-   "title": "Enhanced Blind-Spot Sensing by Using a Screen-Printed Beam-Splitting Metasurface Reflector for 24-GHz FMCW Radar",
-   "authors": [
-    "Heqing Zhang",
-    "Papa Sakyi",
-    "Gaozhi Xiao",
-    "Zheng Liu",
-    "Shulabh Gupta",
-    "Wilson Hou-Sheng Huang"
-   ],
-   "abstract": "",
-   "published": "2026-12-16",
-   "date_q": 2,
-   "venue": "IEEE Journal of Radio Frequency Identification",
-   "dois": [
-    "10.1109/jrfid.2026.3764889"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jrfid.2026.3764889"
-   },
-   "added": "2026-12-17T00:13+00:00"
-  },
-  {
    "id": "10.1109/tim.2026.3764536",
    "title": "An FMCW Radar Ranging Algorithm for Limited-Samples Based on Joint Hankel Low-Rank and Vandermonde Constraints",
    "authors": [
@@ -26569,6 +26526,71 @@
     "Publisher": "https://doi.org/10.1109/jiot.2026.3767155"
    },
    "added": "2026-12-24T13:56+00:00"
+  },
+  {
+   "id": "10.1109/lawp.2026.3767686",
+   "title": "Full Metal Millimeter Wave Horizontally Polarized Omnidirectional Filtering Antenna Array",
+   "authors": [
+    "Zhonghe Zhang",
+    "Youquan Wen",
+    "Sai-Wai Wong",
+    "Shu-Qing Zhang",
+    "Zhanhui Zhang",
+    "Yejun He"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Antennas and Wireless Propagation Letters",
+   "dois": [
+    "10.1109/lawp.2026.3767686"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/lawp.2026.3767686"
+   },
+   "added": "2026-12-25T13:51+00:00"
+  },
+  {
+   "id": "10.1109/jiot.2026.3767763",
+   "title": "Joint UAV Altitude and Active/Passive Beamforming Optimization for IRS-Assisted Millimeter-Wave Communications",
+   "authors": [
+    "Qian Zeng",
+    "Ke Yuan",
+    "Dong Chen",
+    "Jia Huang"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3767763"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3767763"
+   },
+   "added": "2026-12-25T13:51+00:00"
+  },
+  {
+   "id": "10.1109/jiot.2026.3767568",
+   "title": "A Wearable Edge-Intelligence Interactive System Based on Millimeter-Wave Radar and Environmental Sound Recognition",
+   "authors": [
+    "Jia-Jung Li",
+    "Yu-Ping Liao",
+    "Shih-Yun Huang",
+    "Li-Shan Ma"
+   ],
+   "abstract": "",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3767568"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3767568"
+   },
+   "added": "2026-12-25T13:51+00:00"
   }
  ]
 }
