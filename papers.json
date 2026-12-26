@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:51+00:00",
+ "updated": "2026-12-26T13:09+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -409,8 +409,6 @@
   "10.1109/lawp.2026.3746525": "2026-12-24",
   "10.1109/tap.2026.3762244": "2026-12-25",
   "10.1109/tmc.2026.3764092": "2026-12-17",
-  "10.1109/tim.2026.3764536": "2026-12-18",
-  "10.1109/lsens.2026.3765039": "2026-12-18",
   "10.1109/jiot.2026.3765121": "2026-12-19",
   "10.1109/cvpr54509.2026.02925": "2026-12-19",
   "10.1109/jsen.2026.3762949": "2026-12-20",
@@ -428,7 +426,8 @@
   "10.1109/jiot.2026.3767155": "2026-12-24",
   "10.1109/lawp.2026.3767686": "2026-12-25",
   "10.1109/jiot.2026.3767763": "2026-12-25",
-  "10.1109/jiot.2026.3767568": "2026-12-25"
+  "10.1109/jiot.2026.3767568": "2026-12-25",
+  "10.1109/tns.2026.3768241": "2026-12-26"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -641,7 +640,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-25",
+ "crossref_created": "2026-12-26",
  "crossref_version": 2,
  "papers": [
   {
@@ -26220,48 +26219,6 @@
    "added": "2026-12-17T00:13+00:00"
   },
   {
-   "id": "10.1109/tim.2026.3764536",
-   "title": "An FMCW Radar Ranging Algorithm for Limited-Samples Based on Joint Hankel Low-Rank and Vandermonde Constraints",
-   "authors": [
-    "Zongtang Li",
-    "Baoguo Liu",
-    "Wei Feng",
-    "Huiguang Zhang"
-   ],
-   "abstract": "",
-   "published": "2026-12-17",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3764536"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3764536"
-   },
-   "added": "2026-12-18T12:50+00:00"
-  },
-  {
-   "id": "10.1109/lsens.2026.3765039",
-   "title": "First Demonstration of SFCW and FMCW Ranging With an LNA-Free Single-Diode Mixer Radar Using Coherent Background Subtraction",
-   "authors": [
-    "Syed Doha",
-    "Derek Thompson",
-    "Christopher Williams",
-    "Changzhi Li"
-   ],
-   "abstract": "",
-   "published": "2026-12-17",
-   "date_q": 2,
-   "venue": "IEEE Sensors Letters",
-   "dois": [
-    "10.1109/lsens.2026.3765039"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/lsens.2026.3765039"
-   },
-   "added": "2026-12-18T12:50+00:00"
-  },
-  {
    "id": "10.1109/jsen.2026.3762949",
    "title": "Cross-Station Reliability-Guided Semi-Supervised Radar Signal Deinterleaving",
    "authors": [
@@ -26591,6 +26548,25 @@
     "Publisher": "https://doi.org/10.1109/jiot.2026.3767568"
    },
    "added": "2026-12-25T13:51+00:00"
+  },
+  {
+   "id": "10.1109/tns.2026.3768241",
+   "title": "Development of a 60 GHz Millimeter-Wave Wireless Transmission System for the CEPC Inner Tracker Detector",
+   "authors": [
+    "Jun Hu",
+    "Chongyao Song"
+   ],
+   "abstract": "",
+   "published": "2026-12-25",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Nuclear Science",
+   "dois": [
+    "10.1109/tns.2026.3768241"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tns.2026.3768241"
+   },
+   "added": "2026-12-26T13:09+00:00"
   }
  ]
 }
