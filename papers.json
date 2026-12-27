@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:09+00:00",
+ "updated": "2026-12-27T13:22+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -409,7 +409,7 @@
   "10.1109/lawp.2026.3746525": "2026-12-24",
   "10.1109/tap.2026.3762244": "2026-12-25",
   "10.1109/tmc.2026.3764092": "2026-12-17",
-  "10.1109/jiot.2026.3765121": "2026-12-19",
+  "10.1109/jiot.2026.3765121": "2026-12-27",
   "10.1109/cvpr54509.2026.02925": "2026-12-19",
   "10.1109/jsen.2026.3762949": "2026-12-20",
   "10.1109/tsp.2026.3764051": "2026-12-20",
@@ -640,7 +640,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-26",
+ "crossref_created": "2026-12-27",
  "crossref_version": 2,
  "papers": [
   {
@@ -690,6 +690,85 @@
    "pose": true
   },
   {
+   "id": "10.1109/jiot.2026.3767568",
+   "title": "A Wearable Edge-Intelligence Interactive System Based on Millimeter-Wave Radar and Environmental Sound Recognition",
+   "authors": [
+    "Jia-Jung Li",
+    "Yu-Ping Liao",
+    "Shih-Yun Huang",
+    "Li-Shan Ma"
+   ],
+   "abstract": "Environmental awareness is essential for improving the safety and usability of wearable intelligent systems. However, most existing studies focus on a single sensing modality, limiting their ability to provide comprehensive environmental perception. This paper proposes an edge-intelligent wearable sensing system that integrates millimeter-wave (mmWave) gesture recognition, environmental sound recognition, and rear hazard detection. A lightweight 1D convolutional neural network (1D-CNN) is deployed on an HT32F49395 microcontroller for gesture recognition, while a 2D-CNN running on an STM32 SensorTile performs environmental sound recognition using Log-Mel spectrogram features. Direction score accumulation and FIFO-based temporal voting strategies are adopted to improve gesture and sound recognition stability, respectively. A rear hazard detection module estimates the target distance and azimuth angle using mmWave radar. The sensing results are integrated through an MQTT-based communication framework and transmitted to a mobile application for interaction and warning display. Experimental results show that the quantized gesture recognition model achieves 90.49% validation accuracy with an inference latency of 4 ms, while the temporal voting strategy improves the average environmental sound recognition accuracy from 73.23% to 87.69%. The rear hazard detection module estimates rear-target distance and azimuth angle and provides warning information through the mobile application.",
+   "published": "2026-12-24",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3767568"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3767568"
+   },
+   "added": "2026-12-25T13:51+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "10.1109/tmc.2026.3767692",
+   "title": "From Chest to Head: Accurate In-Bed Heartbeat Sensing via mmWave-based Head Ballistocardiogram Monitoring",
+   "authors": [
+    "Xusheng Zhang",
+    "Duo Zhang",
+    "Hongliu Yang",
+    "Jie Xiong",
+    "Jingfu Dong",
+    "Ruiqi Yu",
+    "Fusang Zhang",
+    "Wenwei Li",
+    "Junzhe Wang",
+    "Daqing Zhang"
+   ],
+   "abstract": "Long-term cardiac monitoring during sleep plays a crucial role in the early detection of cardiovascular disease and in health assessment. Contactless radio frequency (RF) sensing offers a promising approach to unobtrusive, continuous monitoring at home. Existing approaches typically direct sensing devices toward the chest to capture vibrations induced by the heartbeat. However, these approaches are susceptible to strong respiratory interference and sensitive to changes in sleeping posture. In this work, we challenge the conventional sensing paradigm by proposing a novel approach that directs the device toward the human head rather than the chest. By capturing head vibrations caused by blood flow recoil along the head-to-foot axis, we obtain clear and consistent ballistocardiogram (BCG) waveforms with reduced respiratory interference across sleeping postures. To address body movement during overnight monitoring, our system uses waveform enhancement to improve the signal-to-noise ratio and a deep learning model to label key peaks and valleys. We implemented our system on low-cost commercial millimeter-wave radars and evaluated it in real-world experiments with 14 volunteers and 2,016 recordings. A case study using 12 full-night recordings from 6 volunteers demonstrates its effectiveness in monitoring heart rate and heart rate variability.",
+   "published": "2026-12-24",
+   "venue": "IEEE Transactions on Mobile Computing",
+   "dois": [
+    "10.1109/tmc.2026.3767692"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tmc.2026.3767692"
+   },
+   "added": "2026-12-27T13:22+00:00",
+   "date_checked": true,
+   "date_q": 2,
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "10.1109/jiot.2026.3767155",
+   "title": "Motion-Robust Respiration Waveform Sensing for Industrial IoT Using a Single mmWave Radar",
+   "authors": [
+    "Siyuan Chen",
+    "Bo Wang",
+    "Yanjiao Chen",
+    "Yuan Wu",
+    "Hui Xiao",
+    "Tianrui Yin",
+    "Feng Hu"
+   ],
+   "abstract": "Contactless respiration sensing can complement personnel monitoring in industrial Internet of Things (IoT) environments without requiring wearable devices. However, body motion and strong multipath reflections in metal-rich spaces destabilize radar observations and obscure weak respiratory signals. This paper presents a motion-robust respiration sensing framework that recovers continuous waveforms using a single millimeter-wave radar. The framework first stabilizes the radar observation through multipath-aware trajectory correction and local multi-channel phase extraction. A lower-envelope constraint suppresses reflected-path-induced range jumps, while neighboring angle-range cells preserve respiratory evidence during scattering-center migration. A dual-supervised conditional diffusion model then reconstructs respiration from the stabilized observations using multi-scale temporal modeling. Training combines reference-belt waveform supervision with auxiliary pseudo-supervision from radar-derived trajectories to regularize motion representations; inference requires neither the reference belt nor additional sensors. Offline evaluation uses approximately 22 hours of recordings from 18 subjects, with robustness further assessed on five additional unseen subjects without fine-tuning. On the main test set, the framework achieves a Pearson correlation coefficient of 0.894, a respiratory-rate error of 0.8 breaths/min, and a respiratory-cycle duration mean absolute error of 0.07 s. Evaluations in a distribution room, an office, and a corridor support its potential as a contactless physiological sensing component for industrial IoT applications.",
+   "published": "2026-12-23",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3767155"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3767155"
+   },
+   "added": "2026-12-24T13:56+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
+  {
    "id": "10.1109/tmtt.2026.3763559",
    "title": "Radar-Based Human Activity Recognition With Range-Distributed Adaptive Sparsity-Based Time\u2013Doppler Sparse Point Clouds",
    "authors": [
@@ -701,7 +780,7 @@
     "Hong Hong",
     "Xiaohua Zhu"
    ],
-   "abstract": "",
+   "abstract": "Radar-based solutions have attracted great attention in human activity recognition (HAR) for their advantages in accuracy, robustness, and privacy protection. The time\u2013Doppler sparse point cloud (TDSP) has been proven to be a highly efficient representation for human activity characterization. However, it lacks consideration of range information, and as a key parameter, sparsity is determined by empirical experience. To address this issue, this article proposes a novel radar-based HAR with range-distributed adaptive sparsity-based TDSPs (RA-TDSPs). First, the range scope determination was applied to identify the occupied range bins for human activity. Then, a novel two-layer adaptive sparsity-based TDSP algorithm was designed to achieve RA-TDSP, characterizing human activity with less reliance on empirical parameters, thereby improving generalization in practical situations. The first layer of adaptive sparsity consideration addressed external differences across human activities, while the second addressed internal differences within the same activity across different range bins. Finally, the 4D-PointNet architecture was adopted to summarize multidomain features and predict their corresponding labels. Extensive experiments were conducted to demonstrate the feasibility and superiority of our proposed method.",
    "published": "2026-12-21",
    "date_q": 2,
    "venue": "IEEE Transactions on Microwave Theory and Techniques",
@@ -856,7 +935,7 @@
     "Mohammed J.F. Alenazi",
     "HouBing Herbert Song"
    ],
-   "abstract": "",
+   "abstract": "Human activity recognition in AIoT environments is challenging due to visually similar activities, heterogeneous sensing conditions, and sensor degradation. This paper proposes RA-MHAR, a reliability-aware multimodal framework that integrates RGB cameras, acoustic sensors, and ultra-wideband (UWB) localization for robust activity recognition. Visual, acoustic, and UWB observations are encoded using modality-specific networks and integrated through availability-aware reliability weighting and cross-modal attention. UWB provides physical-space trajectory information that complements visual motion and acoustic cues. Prompt-guided semantic features and an Audio-Enhanced Knowledge Graph are further incorporated to provide contextual information. A discriminative classifier predicts the activity, while a language model is used separately to generate natural-language explanations. Experiments on the proposed subject-independent AIoT dataset achieve 95.53% accuracy and a 0.95 F1-score across seven activity classes. Robustness experiments demonstrate graceful performance degradation under sensor impairment and temporal misalignment, highlighting the effectiveness of heterogeneous sensing and reliability-aware fusion for AIoT-based human activity recognition.",
    "published": "2026-12-18",
    "date_q": 2,
    "venue": "IEEE Internet of Things Journal",
@@ -10186,7 +10265,8 @@
     "10.1109/tap.2026.3669301"
    ],
    "links": {
-    "Publisher": "https://doi.org/10.1109/tap.2026.3669301"
+    "Publisher": "https://doi.org/10.1109/tap.2026.3669301",
+    "PDF": "https://arxiv.org/pdf/2612.33851"
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
@@ -26461,30 +26541,6 @@
    "added": "2026-12-24T13:56+00:00"
   },
   {
-   "id": "10.1109/jiot.2026.3767155",
-   "title": "Motion-Robust Respiration Waveform Sensing for Industrial IoT Using a Single mmWave Radar",
-   "authors": [
-    "Siyuan Chen",
-    "Bo Wang",
-    "Yanjiao Chen",
-    "Yuan Wu",
-    "Hui Xiao",
-    "Tianrui Yin",
-    "Feng Hu"
-   ],
-   "abstract": "",
-   "published": "2026-12-23",
-   "date_q": 2,
-   "venue": "IEEE Internet of Things Journal",
-   "dois": [
-    "10.1109/jiot.2026.3767155"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jiot.2026.3767155"
-   },
-   "added": "2026-12-24T13:56+00:00"
-  },
-  {
    "id": "10.1109/lawp.2026.3767686",
    "title": "Full Metal Millimeter Wave Horizontally Polarized Omnidirectional Filtering Antenna Array",
    "authors": [
@@ -26525,27 +26581,6 @@
    ],
    "links": {
     "Publisher": "https://doi.org/10.1109/jiot.2026.3767763"
-   },
-   "added": "2026-12-25T13:51+00:00"
-  },
-  {
-   "id": "10.1109/jiot.2026.3767568",
-   "title": "A Wearable Edge-Intelligence Interactive System Based on Millimeter-Wave Radar and Environmental Sound Recognition",
-   "authors": [
-    "Jia-Jung Li",
-    "Yu-Ping Liao",
-    "Shih-Yun Huang",
-    "Li-Shan Ma"
-   ],
-   "abstract": "",
-   "published": "2026-12-24",
-   "date_q": 2,
-   "venue": "IEEE Internet of Things Journal",
-   "dois": [
-    "10.1109/jiot.2026.3767568"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jiot.2026.3767568"
    },
    "added": "2026-12-25T13:51+00:00"
   },
