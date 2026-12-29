@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:44+00:00",
+ "updated": "2026-12-29T01:57+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -406,7 +406,7 @@
   "10.1109/tmc.2026.3762146": "2026-12-11",
   "10.1109/tap.2026.3755957": "2026-12-28",
   "10.1109/jiot.2026.3762866": "2026-12-12",
-  "10.1109/lcomm.2026.3760858": "2026-12-21",
+  "10.1109/lcomm.2026.3760858": "2026-12-29",
   "10.1109/lawp.2026.3746525": "2026-12-24",
   "10.1109/tap.2026.3762244": "2026-12-25",
   "10.1109/tmc.2026.3764092": "2026-12-17",
@@ -479,7 +479,9 @@
   "10.1145/3715014.3722049": "2026-12-28",
   "10.1145/3746027.3755042": "2026-12-28",
   "10.1145/3774906.3800488": "2026-12-28",
-  "10.1609/aaai.v40i45.41242": "2026-12-28"
+  "10.1609/aaai.v40i45.41242": "2026-12-28",
+  "10.1109/tgrs.2026.3768585": "2026-12-29",
+  "10.1109/jbhi.2026.3768607": "2026-12-29"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -692,7 +694,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-28",
+ "crossref_created": "2026-12-29",
  "crossref_version": 2,
  "papers": [
   {
@@ -8052,6 +8054,111 @@
    "pose": false
   },
   {
+   "id": "10.1109/infocom59046.2026.11571277",
+   "title": "MuBP: Multimodel and Continuous Blood Pressure Measurement via UWB-IMU Fusion on Commercial Smartwatches",
+   "authors": [
+    "Dongzi Wang",
+    "Zhengxin Guo",
+    "Linqing Gui",
+    "Ming Gao",
+    "Kaiyan Cui"
+   ],
+   "abstract": "Blood pressure (BP) is a critical indicator for assessing cardiovascular health. However, existing wearable and Radio Frequency (RF)-based methods typically require users to maintain static postures to obtain stable measurements, failing to ensure continuity during daily activities. To address this, we propose MuBP, which achieves continuous BP measurement via multimodal data fusion of Ultra-Wideband (UWB) and Inertial Measurement Unit (IMU) sensors in commercial smartwatches. The MuBP system first extracts Channel Impulse Responses (CIR) from UWB signals and constructs a motion-aware state matrix to effectively separate wrist motion artifacts from pulse signals. Subsequently, a periodic feature extraction network is designed to capture multi-scale pulse waveform features. Finally, a Bidirectional Long Short-Term Memory (Bi-LSTM) network is adopted to model temporal dependencies, combined with attention mechanisms for adaptive feature selection. We implement the MuBP system on a commercial mobile device and conduct 500 experiments involving 50 participants. Extensive results show that MuBP achieves Mean Errors (ME) and Standard Deviations (STD) of 1.86 \u00b1 6.16 mmHg for systolic BP and 1.08 \u00b1 5.6 mmHg for diastolic BP, maintaining stable measurements under diverse factors and complying with the Association for the Advancement of Medical Instrumentation (AAMI) SP10 standard. Additionally, MuBP supports real-time hypertensive risk alerts, providing an efficient solution for continuous non-invasive BP monitoring in daily life.",
+   "published": "2026-05-18",
+   "venue": "INFOCOM",
+   "conf": "INFOCOM 2026",
+   "dois": [
+    "10.1109/infocom59046.2026.11571277"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571277"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
+  },
+  {
+   "id": "10.1109/infocom59046.2026.11571350",
+   "title": "Ad-Hoc UWB 360\u00b0 Localization with In-Mask AR Visualization for Emergency Operations",
+   "authors": [
+    "Florian Schmickmann",
+    "Pascal J\u00f6rke",
+    "Stefan B\u00f6cker",
+    "Christian Wietfeld"
+   ],
+   "abstract": "Reliable localization of emergency responders under zero-visibility conditions remains a major challenge, particularly when no pre-installed infrastructure is available. This demo presents an ad-hoc body-mounted UWB-based omnidirectional localization system targeting real-world rescue operations with respiratory protection. The wearable system performs fully decentralized cooperative multilateration based on mutual UWB distance and phase-difference-of-arrival measurements. Robust omnidirectional positioning is achieved through an iterative software-in-the-loop optimization process, using high-precision motion capture as ground truth to refine algorithmic performance under realistic conditions. The localization hardware is miniaturized, using an energy efficient custom operating system, and specifically designed for integration into protective gear. It streams on-device rendered real-time position information to an in-mask augmented reality display. This work showcases the current fully-operational system prototype and a handson demonstration highlighting the system\u2019s practicality and robustness. Demo Video\u2014Video demonstration can be accessed at: http://tiny.cc/UwbLoc",
+   "published": "2026-05-18",
+   "venue": "INFOCOM",
+   "conf": "INFOCOM 2026",
+   "dois": [
+    "10.1109/infocom59046.2026.11571350"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571350"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": true,
+   "date_checked": true,
+   "date_q": 3
+  },
+  {
+   "id": "10.1109/infocom59046.2026.11571523",
+   "title": "VibraGait: Multi-User Gait Recognition based on Footstep-Induced Floor Vibrations via mmWave",
+   "authors": [
+    "Junlin Yang",
+    "Jiadi Yu",
+    "Linghe Kong",
+    "Yanmin Zhu",
+    "Daqiang Zhang",
+    "Yi-Chao Chen"
+   ],
+   "abstract": "Gait recognition has become an increasingly attractive and prevalent technology in ubiquitous computing. Recent works have explored radio frequency (RF) signals to directly sense walking postures for non-invasive and privacy-preserving gait recognition. However, these approaches face fundamental limitations including environment-dependent nature and line-of-sight (LoS) constraints. To overcome the above limitations, we consider leveraging footstep-induced mechanical signals (e.g., vibration) on the floor for gait recognition. In this paper, we present a multi-user gait recognition system, VibraGait, which leverages a commercial off-the-shelf (COTS) mmWave radar to sense footstep-induced floor vibrations for identifying individuals. VibraGait first separates mmWave-sensed vibrations from different users using a FaSNet-based neural beamforming model in multi-user scenarios, and then constructs individual vibration patterns using a pulse-response model. Furthermore, VibraGait extracts path-invariant vibration patterns by a vibration pattern standardization method to ensure robustness across arbitrary walking paths. Finally, VibraGait extracts distinctive gait features and recognizes users\u2019 identities using a ConvNeXt model. Extensive experiments in real-world environments show that VibraGait effectively identifies users in multi-user scenarios with an average accuracy of 95.5%.",
+   "published": "2026-05-18",
+   "venue": "INFOCOM",
+   "conf": "INFOCOM 2026",
+   "dois": [
+    "10.1109/infocom59046.2026.11571523"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571523"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
+  },
+  {
+   "id": "10.1109/infocom59046.2026.11571580",
+   "title": "Using Cross-modal Distillation to Improve mmWave-based Speech Recognition",
+   "authors": [
+    "Yinnan Zhou",
+    "Lingyu Wang",
+    "Hao Zhou",
+    "Qiyue Li",
+    "Jie Li",
+    "Yusheng Ji"
+   ],
+   "abstract": "As Society 5.0 advances toward human-centric intelligent services, speech interfaces are increasingly deployed in real-world systems, yet traditional microphone-based speech recognition is vulnerable to acoustic noise and suffers from privacy issues. mmWave-based speech recognition is regarded as a promising alternative, but its performance is constrained by the scarcity of large-scale mmWave speech data and the limited information available in the mmWave modality. To address this challenge, we propose mmHear, a mmWave-based system for speech recognition. mmHear exploits the correlation between microphone speech and mmWave speech measurements in the spectrogram domain, and transfers audio-domain knowledge to strengthen mmWave learning under limited mmWave data. Specifically, mmHear pre-trains an audio teacher on large-scale public speech data, adapts it with a small amount of in-domain microphone recordings, and distills its knowledge into a lightweight mmWave model using synchronized microphone\u2013mmWave pairs. We implement a prototype system and evaluate it in realistic environments. Experimental results show that mmHear achieves an average recognition accuracy of 95.6%.",
+   "published": "2026-05-18",
+   "venue": "INFOCOM",
+   "conf": "INFOCOM 2026",
+   "dois": [
+    "10.1109/infocom59046.2026.11571580"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571580"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
+  },
+  {
    "id": "10.1109/jsen.2025.3544644",
    "title": "Driver Activity Monitoring Based on Modulated Frequency-Selective Surface and Millimeter-Wave Radar",
    "authors": [
@@ -11656,7 +11763,6 @@
    ],
    "abstract": "High-fidelity simulation of mmWave radar signals for dynamic human motion is valuable for developing radar-based human sensing models; yet collecting accurately labeled measurements for a specific deployment site remains expensive. We present HybridSim, a physics-learning hybrid simulator that synthesizes mmWave radar signals from dynamic human meshes under a fixed indoor room configuration, explicitly decoupling propagation into two components. To parameterize the human subject, we use a tri-plane representation to extract human features and a Graph Convolutional Network to stabilize optimization and mitigate gradient instability. The direct signal path is modeled via an inverse-rendering formulation with a microfacet BRDF to capture primary surface reflections. In parallel, the indirect path is approximated by combining 3D Gaussian Splatting with a virtual-receiver geometry to fit and reproduce site-specific multipath interference patterns, achieving substantially lower computational cost than explicit full ray tracing. Experiments in a fixed-room setting show improved agreement with a physically based reference and consistent gains on downstream radar-based human sensing tasks when using HybridSim for site-specific data augmentation.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "ECCV",
    "dois": [
     "10.1007/978-3-032-37258-1_19",
@@ -11671,7 +11777,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": true,
-   "conf": "ECCV 2026"
+   "conf": "ECCV 2026",
+   "date_q": 3
   },
   {
    "id": "10.1145/3810223",
@@ -11717,7 +11824,6 @@
    ],
    "abstract": "Falls are one of the leading causes of injury and hospitalization among elderly individuals, making reliable fall awareness an essential capability for safety monitoring in residential environments. However, existing fall detection systems often rely on wearable devices or fixed sensing installations, which may suffer from low user compliance, limited spatial coverage, or degraded performance under occlusion and poor lighting conditions. In this work, we propose \\textbf{EM-Fall}, an embodied fall detection framework deployed on a mobile humanoid robot. The system integrates millimeter-wave (mmWave) sensing with robotic mobility, allowing the robot to actively adjust its sensing viewpoint and maintain target observability across rooms and under occlusion. To address interference in complex residential environments, including pet motion and multipath artifacts, we design a human-centered perception pipeline combined with lightweight temporal modeling to capture motion evolution before, during, and after fall events. We evaluate the proposed system across eight real indoor environments with four participants and construct an in-home mmWave fall detection dataset. Experimental results show that the embodied mobile sensing paradigm improves monitoring continuity and maintains robust fall detection performance under diverse environmental conditions. The proposed framework provides a practical solution for robot-assisted safety monitoring in home environments.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IROS",
    "dois": [
     "10.1109/iros61738.2026.11777325",
@@ -11731,7 +11837,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false,
-   "conf": "IROS 2026"
+   "conf": "IROS 2026",
+   "date_q": 3
   },
   {
    "id": "arxiv:2605.09604",
@@ -11745,7 +11852,6 @@
    ],
    "abstract": "Millimeter-wave (mmWave) radar provides privacy-preserving sensing and is valuable for human action recognition (HAR). Existing mmWave point cloud datasets are limited in scale and mostly collected under homogeneous single-source settings, preventing current methods from handling real-world distribution shifts caused by heterogeneous radar sources, such as different devices and frequency bands. To address this, we introduce UniMM-HAR, the largest and first mmWave point cloud HAR dataset for heterogeneous multi-source scenarios, standardizing three distinct radar configurations to realistically evaluate cross-source generalization. We further propose the Doppler-aware Point Cloud Network (DAP-Net) to tackle heterogeneity challenges. DAP-Net enhances intra-modal representations and performs cross-modal alignment to learn source-invariant action semantics. Leveraging action-consistent spatio-temporal Doppler patterns as anchors, the Dual-space Doppler Reparameterization (D2R) module performs sample-adaptive geometric densification and Doppler-guided feature recalibration, while the Text Alignment Module (TAM) provides stable semantic anchors via a pretrained textual space. Experiments show that DAP-Net significantly outperforms existing methods under heterogeneous radar settings, achieving state-of-the-art accuracy and strong cross-source robustness.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "ECCV",
    "dois": [
     "10.1007/978-3-032-37035-8_21",
@@ -11759,7 +11865,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false,
-   "conf": "ECCV 2026"
+   "conf": "ECCV 2026",
+   "date_q": 3
   },
   {
    "id": "arxiv:2604.15979",
@@ -11773,7 +11880,6 @@
    ],
    "abstract": "Gait recognition has emerged as a powerful biometric technique for identifying individuals at a distance without requiring user cooperation. Most existing methods focus primarily on RGB-derived modalities, which fall short in real-world scenarios requiring multi-modal collaboration and cross-modal retrieval. To overcome these challenges, we present MMGait, a comprehensive multi-modal gait benchmark integrating data from five heterogeneous sensors, including an RGB camera, a depth camera, an infrared camera, a LiDAR scanner, and a 4D Radar system. MMGait contains twelve modalities and 334,060 sequences from 725 subjects, enabling systematic exploration across geometric, photometric, and motion domains. Based on MMGait, we conduct extensive evaluations on single-modal, cross-modal, and multi-modal paradigms to analyze modality robustness and complementarity. Furthermore, we introduce a new task, Omni Multi-Modal Gait Recognition, which aims to unify the above three gait recognition paradigms within a single model. We also propose a simple yet powerful baseline, OmniGait, which learns a shared embedding space across diverse modalities and achieves promising recognition performance. The MMGait benchmark, codebase, and pretrained checkpoints are publicly available at https://github.com/BNU-IVC/MMGait.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "CVPR",
    "dois": [
     "10.48550/arxiv.2604.15979"
@@ -11786,7 +11892,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false,
-   "conf": "CVPR 2026"
+   "conf": "CVPR 2026",
+   "date_q": 3
   },
   {
    "id": "arxiv:2604.00382",
@@ -11800,7 +11907,6 @@
    ],
    "abstract": "mmWave radar enables human sensing in non-visual scenarios-e.g., through clothing or certain types of walls-where traditional cameras fail due to occlusion or privacy limitations. However, robust anomaly detection with mmWave remains challenging, as signal reflections are influenced by material properties, clutter, and multipath interference, producing complex, non-Gaussian distortions. Existing methods lack contextual awareness and misclassify benign signal variations as anomalies. We present mmAnomaly, a multi-modal anomaly detection framework that combines mmWave radar with RGBD input to incorporate visual context. Our system extracts semantic cues-such as scene geometry and material properties-using a fast ResNet-based classifier, and uses a conditional latent diffusion model to synthesize the expected mmWave spectrum for the given visual context. A dual-input comparison module then identifies spatial deviations between real and generated spectra to localize anomalies. We evaluate mmAnomaly on two multi-modal datasets across three applications: concealed weapon localization, through-wall intruder localization, and through-wall fall localization. The system achieves up to 94% F1 score and sub-meter localization error, demonstrating robust generalization across clothing, occlusions, and cluttered environments. These results establish mmAnomaly as an accurate and interpretable framework for context-aware anomaly detection in mmWave sensing.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "SenSys",
    "dois": [
     "10.1145/3774906.3802773",
@@ -11815,7 +11921,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false,
-   "conf": "SenSys 2026"
+   "conf": "SenSys 2026",
+   "date_q": 3
   },
   {
    "id": "10.1145/3790117",
@@ -11884,7 +11991,6 @@
    ],
    "abstract": "The acquisition of large-scale physical interaction data, a critical prerequisite for modern robot learning, is severely bottlenecked by the prohibitive cost and scalability limits of human-in-the-loop collection paradigms. To break this barrier, we introduce Robust Autonomous Data Acquisition for Robotics (RADAR), a fully autonomous, closed-loop data generation engine that completely removes human intervention from the collection cycle. RADAR elegantly divides the cognitive load into a four-module pipeline. Anchored by 2-5 3D human demonstrations as geometric priors, a Vision-Language Model first orchestrates scene-relevant task generation via precise semantic object grounding and skill retrieval. Next, a Graph Neural Network policy translates these subtasks into physical actions via in-context imitation learning. Following execution, the VLM performs automated success evaluation using a structured Visual Question Answering pipeline. Finally, to shatter the bottleneck of manual resets, a Finite State Machine orchestrates an autonomous environment reset and asymmetric data routing mechanism. Driven by simultaneous forward-reverse planning with a strict Last-In, First-Out causal sequence, the system seamlessly restores unstructured workspaces and robustly recovers from execution failures. This continuous brain-cerebellum synergy transforms data collection into a self-sustaining process. Extensive evaluations highlight RADAR's exceptional versatility. In simulation, our framework achieves up to 90% success rates on complex, long-horizon tasks, effortlessly solving challenges where traditional baselines plummet to near-zero performance. In real-world deployments, the system reliably executes diverse, contact-rich skills (e.g., deformable object manipulation) via few-shot adaptation without domain-specific fine-tuning, providing a highly scalable paradigm for robotic data acquisition.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "IROS",
    "dois": [
     "10.1109/iros61738.2026.11777111",
@@ -11899,7 +12005,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false,
-   "conf": "IROS 2026"
+   "conf": "IROS 2026",
+   "date_q": 3
   },
   {
    "id": "arxiv:2602.05344",
@@ -12064,7 +12171,6 @@
    ],
    "abstract": "Existing Human Motion Prediction (HMP) methods based on RGB-D cameras are sensitive to lighting conditions and raise privacy concerns, limiting their real-world applications such as firefighting and healthcare. Motivated by the robustness and privacy-preserving nature of millimeter-wave (mmWave) radar, this work introduces radar as a novel sensing modality for HMP, for the first time. Nevertheless, radar signals often suffer from specular reflections and multipath effects, resulting in noisy and temporally inconsistent measurements, such as body-part miss-detection. To address these radar-specific artifacts, we propose mmPred, the first diffusion-based framework tailored for radar-based HMP. mmPred introduces a dual-domain historical motion representation to guide the generation process, combining a Time-domain Pose Refinement (TPR) branch for learning fine-grained details and a Frequency-domain Dominant Motion (FDM) branch for capturing global motion trends and suppressing frame-level inconsistency. Furthermore, we design a Global Skeleton-relational Transformer (GST) as the diffusion backbone to model global inter-joint cooperation, enabling corrupted joints to dynamically aggregate information from others. Extensive experiments show that mmPred achieves state-of-the-art performance, outperforming existing methods by 8.6% on mmBody and 22% on mm-Fi.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "AAAI",
    "dois": [
     "10.1609/aaai.v40i5.37378",
@@ -12079,7 +12185,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "AAAI 2026",
    "tab": "conf",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "arxiv:2504.09862",
@@ -12097,7 +12204,6 @@
    ],
    "abstract": "Millimeter-wave radar offers a privacy-preserving and environment-robust alternative to vision-based sensing, enabling human motion analysis in challenging conditions such as low light, occlusions, rain, or smoke. However, its sparse point clouds pose significant challenges for semantic understanding. We present RadarLLM, the first framework that leverages large language models (LLMs) for human motion understanding from radar signals. RadarLLM introduces two key innovations: (1) a motion-guided radar tokenizer based on our Aggregate VQ-VAE architecture, integrating deformable body templates and masked trajectory modeling to convert spatial-temporal radar sequences into compact semantic tokens; and (2) a radar-aware language model that establishes cross-modal alignment between radar and text in a shared embedding space. To overcome the scarcity of paired radar-text data, we generate a realistic radar-text dataset from motion-text datasets with a physics-aware synthesis pipeline. Extensive experiments on both synthetic and real-world benchmarks show that RadarLLM achieves state-of-the-art performance, enabling robust and interpretable motion understanding under privacy and visibility constraints, even in adverse environments. This paper has been accepted for presentation at AAAI 2026. This is an extended version with supplementary materials.",
    "published": "2026-01-01",
-   "date_q": 3,
    "venue": "AAAI",
    "dois": [
     "10.1609/aaai.v40i7.37500",
@@ -12112,104 +12218,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "AAAI 2026",
    "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1109/infocom59046.2026.11571277",
-   "title": "MuBP: Multimodel and Continuous Blood Pressure Measurement via UWB-IMU Fusion on Commercial Smartwatches",
-   "authors": [
-    "Dongzi Wang",
-    "Zhengxin Guo",
-    "Linqing Gui",
-    "Ming Gao",
-    "Kaiyan Cui"
-   ],
-   "abstract": "Blood pressure (BP) is a critical indicator for assessing cardiovascular health. However, existing wearable and Radio Frequency (RF)-based methods typically require users to maintain static postures to obtain stable measurements, failing to ensure continuity during daily activities. To address this, we propose MuBP, which achieves continuous BP measurement via multimodal data fusion of Ultra-Wideband (UWB) and Inertial Measurement Unit (IMU) sensors in commercial smartwatches. The MuBP system first extracts Channel Impulse Responses (CIR) from UWB signals and constructs a motion-aware state matrix to effectively separate wrist motion artifacts from pulse signals. Subsequently, a periodic feature extraction network is designed to capture multi-scale pulse waveform features. Finally, a Bidirectional Long Short-Term Memory (Bi-LSTM) network is adopted to model temporal dependencies, combined with attention mechanisms for adaptive feature selection. We implement the MuBP system on a commercial mobile device and conduct 500 experiments involving 50 participants. Extensive results show that MuBP achieves Mean Errors (ME) and Standard Deviations (STD) of 1.86 \u00b1 6.16 mmHg for systolic BP and 1.08 \u00b1 5.6 mmHg for diastolic BP, maintaining stable measurements under diverse factors and complying with the Association for the Advancement of Medical Instrumentation (AAMI) SP10 standard. Additionally, MuBP supports real-time hypertensive risk alerts, providing an efficient solution for continuous non-invasive BP monitoring in daily life.",
-   "published": "2026-01-01",
-   "venue": "INFOCOM",
-   "conf": "INFOCOM 2026",
-   "dois": [
-    "10.1109/infocom59046.2026.11571277"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571277"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/infocom59046.2026.11571350",
-   "title": "Ad-Hoc UWB 360\u00b0 Localization with In-Mask AR Visualization for Emergency Operations",
-   "authors": [
-    "Florian Schmickmann",
-    "Pascal J\u00f6rke",
-    "Stefan B\u00f6cker",
-    "Christian Wietfeld"
-   ],
-   "abstract": "Reliable localization of emergency responders under zero-visibility conditions remains a major challenge, particularly when no pre-installed infrastructure is available. This demo presents an ad-hoc body-mounted UWB-based omnidirectional localization system targeting real-world rescue operations with respiratory protection. The wearable system performs fully decentralized cooperative multilateration based on mutual UWB distance and phase-difference-of-arrival measurements. Robust omnidirectional positioning is achieved through an iterative software-in-the-loop optimization process, using high-precision motion capture as ground truth to refine algorithmic performance under realistic conditions. The localization hardware is miniaturized, using an energy efficient custom operating system, and specifically designed for integration into protective gear. It streams on-device rendered real-time position information to an in-mask augmented reality display. This work showcases the current fully-operational system prototype and a handson demonstration highlighting the system\u2019s practicality and robustness. Demo Video\u2014Video demonstration can be accessed at: http://tiny.cc/UwbLoc",
-   "published": "2026-01-01",
-   "venue": "INFOCOM",
-   "conf": "INFOCOM 2026",
-   "dois": [
-    "10.1109/infocom59046.2026.11571350"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571350"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1109/infocom59046.2026.11571523",
-   "title": "VibraGait: Multi-User Gait Recognition based on Footstep-Induced Floor Vibrations via mmWave",
-   "authors": [
-    "Junlin Yang",
-    "Jiadi Yu",
-    "Linghe Kong",
-    "Yanmin Zhu",
-    "Daqiang Zhang",
-    "Yi-Chao Chen"
-   ],
-   "abstract": "Gait recognition has become an increasingly attractive and prevalent technology in ubiquitous computing. Recent works have explored radio frequency (RF) signals to directly sense walking postures for non-invasive and privacy-preserving gait recognition. However, these approaches face fundamental limitations including environment-dependent nature and line-of-sight (LoS) constraints. To overcome the above limitations, we consider leveraging footstep-induced mechanical signals (e.g., vibration) on the floor for gait recognition. In this paper, we present a multi-user gait recognition system, VibraGait, which leverages a commercial off-the-shelf (COTS) mmWave radar to sense footstep-induced floor vibrations for identifying individuals. VibraGait first separates mmWave-sensed vibrations from different users using a FaSNet-based neural beamforming model in multi-user scenarios, and then constructs individual vibration patterns using a pulse-response model. Furthermore, VibraGait extracts path-invariant vibration patterns by a vibration pattern standardization method to ensure robustness across arbitrary walking paths. Finally, VibraGait extracts distinctive gait features and recognizes users\u2019 identities using a ConvNeXt model. Extensive experiments in real-world environments show that VibraGait effectively identifies users in multi-user scenarios with an average accuracy of 95.5%.",
-   "published": "2026-01-01",
-   "venue": "INFOCOM",
-   "conf": "INFOCOM 2026",
-   "dois": [
-    "10.1109/infocom59046.2026.11571523"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571523"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/infocom59046.2026.11571580",
-   "title": "Using Cross-modal Distillation to Improve mmWave-based Speech Recognition",
-   "authors": [
-    "Yinnan Zhou",
-    "Lingyu Wang",
-    "Hao Zhou",
-    "Qiyue Li",
-    "Jie Li",
-    "Yusheng Ji"
-   ],
-   "abstract": "As Society 5.0 advances toward human-centric intelligent services, speech interfaces are increasingly deployed in real-world systems, yet traditional microphone-based speech recognition is vulnerable to acoustic noise and suffers from privacy issues. mmWave-based speech recognition is regarded as a promising alternative, but its performance is constrained by the scarcity of large-scale mmWave speech data and the limited information available in the mmWave modality. To address this challenge, we propose mmHear, a mmWave-based system for speech recognition. mmHear exploits the correlation between microphone speech and mmWave speech measurements in the spectrogram domain, and transfers audio-domain knowledge to strengthen mmWave learning under limited mmWave data. Specifically, mmHear pre-trains an audio teacher on large-scale public speech data, adapts it with a small amount of in-domain microphone recordings, and distills its knowledge into a lightweight mmWave model using synchronized microphone\u2013mmWave pairs. We implement a prototype system and evaluate it in realistic environments. Experimental results show that mmHear achieves an average recognition accuracy of 95.6%.",
-   "published": "2026-01-01",
-   "venue": "INFOCOM",
-   "conf": "INFOCOM 2026",
-   "dois": [
-    "10.1109/infocom59046.2026.11571580"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571580"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "10.1145/3774906.3800488",
@@ -20075,7 +20085,6 @@
    ],
    "abstract": "Sparse wearable inertial measurement units (IMUs) have gained popularity for estimating 3D human motion. However, challenges such as pose ambiguity, data drift, and limited adaptability to diverse bodies persist. To address these issues, we propose UMotion, an uncertainty-driven, online fusing-all state estimation framework for 3D human shape and pose estimation, supported by six integrated, body-worn ultra-wideband (UWB) distance sensors with IMUs. UWB sensors measure inter-node distances to infer spatial relationships, aiding in resolving pose ambiguities and body shape variations when combined with anthropometric data. Unfortunately, IMUs are prone to drift, and UWB sensors are affected by body occlusions. Consequently, we develop a tightly coupled Unscented Kalman Filter (UKF) framework that fuses uncertainties from sensor data and estimated human motion based on individual body shape. The UKF iteratively refines IMU and UWB measurements by aligning them with uncertain human motion constraints in real-time, producing optimal estimates for each. Experiments on both synthetic and real-world datasets demonstrate the effectiveness of UMotion in stabilizing sensor data and the improvement over state of the art in pose accuracy.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "CVPR",
    "dois": [
     "10.1109/cvpr52734.2025.00664",
@@ -20090,7 +20099,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "CVPR 2025",
    "tab": "conf",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "arxiv:2503.21122",
@@ -20108,7 +20118,6 @@
    ],
    "abstract": "Wireless sensing systems, particularly those using mmWave technology, offer distinct advantages over traditional vision-based approaches, such as enhanced privacy and effectiveness in poor lighting conditions. These systems, leveraging FMCW signals, have shown success in human-centric applications like localization, gesture recognition, and so on. However, comprehensive mmWave datasets for diverse applications are scarce, often constrained by pre-processed signatures (e.g., point clouds or RA heatmaps) and inconsistent annotation formats. To overcome these limitations, we propose mmGen, a novel and generalized framework tailored for full-scene mmWave signal generation. By constructing physical signal transmission models, mmGen synthesizes human-reflected and environment-reflected mmWave signals from the constructed 3D meshes. Additionally, we incorporate methods to account for material properties, antenna gains, and multipath reflections, enhancing the realism of the synthesized signals. We conduct extensive experiments using a prototype system with commercial mmWave devices and Kinect sensors. The results show that the average similarity of Range-Angle and micro-Doppler signatures between the synthesized and real-captured signals across three different environments exceeds 0.91 and 0.89, respectively, demonstrating the effectiveness and practical applicability of mmGen.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "INFOCOM",
    "dois": [
     "10.1109/infocom55648.2025.11044473",
@@ -20122,7 +20131,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "INFOCOM 2025",
    "tab": "conf",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "arxiv:2503.16764",
@@ -20136,7 +20146,6 @@
    ],
    "abstract": "We introduce BeaMsteerX (BMX), a novel mmWave hand hygiene gesture recognition technique that improves accuracy in longer ranges (1.5m). BMX steers a mmWave beam towards multiple directions around the subject, generating multiple views of the gesture that are then intelligently combined using deep learning to enhance gesture classification. We evaluated BMX using off-the-shelf mmWave radars and collected a total of 7,200 hand hygiene gesture data from 10 subjects performing a six-step hand-rubbing procedure, as recommended by the World Health Organization, using sanitizer, at 1.5m -- over five times longer than in prior works. BMX outperforms state-of-the-art approaches by 31--43% and achieves 91% accuracy at boresight by combining only two beams, demonstrating superior gesture classification in low SNR scenarios. BMX maintained its effectiveness even when the subject was positioned 30 degrees away from the boresight, exhibiting a modest 5% drop in accuracy.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "SenSys",
    "dois": [
     "10.1145/3715014.3722085",
@@ -20150,7 +20159,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "SenSys 2025",
    "tab": "conf",
-   "pose": false
+   "pose": false,
+   "date_q": 3
   },
   {
    "id": "arxiv:2409.19891",
@@ -20162,7 +20172,6 @@
    ],
    "abstract": "This paper presents opt-in camera, a concept of privacy-preserving camera systems capable of recording only specific individuals in a crowd who explicitly consent to be recorded. Our system utilizes a mobile wireless communication tag attached to personal belongings as proof of opt-in and as a means of localizing tag carriers in video footage. Specifically, the on-ground positions of the wireless tag are first tracked over time using the unscented Kalman filter (UKF). The tag trajectory is then matched against visual tracking results for pedestrians found in videos to identify the tag carrier. Technically, we devise a dedicated trajectory matching technique based on constrained linear optimization, as well as a novel calibration technique that handles wireless tag-camera calibration and hyperparameter tuning for the UKF, which mitigates the non-line-of-sight (NLoS) issue in wireless localization. We implemented the proposed opt-in camera system using ultra-wideband (UWB) devices and an off-the-shelf webcam. Experimental results demonstrate that our system can perform opt-in recording of individuals in real-time at 10 fps, with reliable identification accuracy in crowds of 8-23 people in a confined space.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "IROS",
    "dois": [
     "10.1109/iros60139.2025.11247671",
@@ -20176,7 +20185,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "IROS 2025",
    "tab": "conf",
-   "pose": false
+   "pose": false,
+   "date_q": 3
   },
   {
    "id": "arxiv:2407.13930",
@@ -20193,7 +20203,6 @@
    ],
    "abstract": "Traditional methods for human localization and pose estimation (HPE), which mainly rely on RGB images as an input modality, confront substantial limitations in real-world applications due to privacy concerns. In contrast, radar-based HPE methods emerge as a promising alternative, characterized by distinctive attributes such as through-wall recognition and privacy-preserving, rendering the method more conducive to practical deployments. This paper presents a Radar Tensor-based human pose (RT-Pose) dataset and an open-source benchmarking framework. The RT-Pose dataset comprises 4D radar tensors, LiDAR point clouds, and RGB images, and is collected for a total of 72k frames across 240 sequences with six different complexity-level actions. The 4D radar tensor provides raw spatio-temporal information, differentiating it from other radar point cloud-based datasets. We develop an annotation process using RGB images and LiDAR point clouds to accurately label 3D human skeletons. In addition, we propose HRRadarPose, the first single-stage architecture that extracts the high-resolution representation of 4D radar tensors in 3D space to aid human keypoint estimation. HRRadarPose outperforms previous radar-based HPE work on the RT-Pose benchmark. The overall HRRadarPose performance on the RT-Pose dataset, as reflected in a mean per joint position error (MPJPE) of 9.91cm, indicates the persistent challenges in achieving accurate HPE in complex real-world scenarios. RT-Pose is available at https://huggingface.co/datasets/uwipl/RT-Pose.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "ECCV",
    "dois": [
     "10.1007/978-3-031-73036-8_7",
@@ -20207,7 +20216,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "ECCV 2025",
    "tab": "conf",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "arxiv:2406.10708",
@@ -20223,7 +20233,6 @@
    ],
    "abstract": "Compared with an extensive list of automotive radar datasets that support autonomous driving, indoor radar datasets are scarce at a smaller scale in the format of low-resolution radar point clouds and usually under an open-space single-room setting. In this paper, we scale up indoor radar data collection using multi-view high-resolution radar heatmap in a multi-day, multi-room, and multi-subject setting, with an emphasis on the diversity of environment and subjects. Referred to as the millimeter-wave multi-view radar (MMVR) dataset, it consists of $345$K multi-view radar frames collected from $25$ human subjects over $6$ different rooms, $446$K annotated bounding boxes/segmentation instances, and $7.59$ million annotated keypoints to support three major perception tasks of object detection, pose estimation, and instance segmentation, respectively. For each task, we report performance benchmarks under two protocols: a single subject in an open space and multiple subjects in several cluttered rooms with two data splits: random split and cross-environment split over $395$ 1-min data segments. We anticipate that MMVR facilitates indoor radar perception development for indoor vehicle (robot/humanoid) navigation, building energy management, and elderly care for better efficiency, user experience, and safety. The MMVR dataset is available at https://doi.org/10.5281/zenodo.12611978.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "ECCV",
    "dois": [
     "10.1007/978-3-031-72986-7_18",
@@ -20237,7 +20246,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "ECCV 2025",
    "tab": "conf",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "arxiv:2403.16198",
@@ -20250,7 +20260,6 @@
    ],
    "abstract": "Human pose estimation (HPE) from Radio Frequency vision (RF-vision) performs human sensing using RF signals that penetrate obstacles without revealing privacy (e.g., facial information). Recently, mmWave radar has emerged as a promising RF-vision sensor, providing radar point clouds by processing RF signals. However, the mmWave radar has a limited resolution with severe noise, leading to inaccurate and inconsistent human pose estimation. This work proposes mmDiff, a novel diffusion-based pose estimator tailored for noisy radar data. Our approach aims to provide reliable guidance as conditions to diffusion models. Two key challenges are addressed by mmDiff: (1) miss-detection of parts of human bodies, which is addressed by a module that isolates feature extraction from different body parts, and (2) signal inconsistency due to environmental interference, which is tackled by incorporating prior knowledge of body structure and motion. Several modules are designed to achieve these goals, whose features work as the conditions for the subsequent diffusion model, eliminating the miss-detection and instability of HPE based on RF-vision. Extensive experiments demonstrate that mmDiff outperforms existing methods significantly, achieving state-of-the-art performances on public datasets.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "ECCV",
    "dois": [
     "10.1007/978-3-031-72640-8_1",
@@ -20265,7 +20274,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "ECCV 2025",
    "tab": "conf",
-   "pose": true
+   "pose": true,
+   "date_q": 3
   },
   {
    "id": "arxiv:2306.17010",
@@ -20278,7 +20288,6 @@
    ],
    "abstract": "Human motion sensing plays a crucial role in smart systems for decision-making, user interaction, and personalized services. Extensive research that has been conducted is predominantly based on cameras, whose intrusive nature limits their use in smart home applications. To address this, mmWave radars have gained popularity due to their privacy-friendly features. In this work, we propose milliFlow, a novel deep learning approach to estimate scene flow as complementary motion information for mmWave point cloud, serving as an intermediate level of features and directly benefiting downstream human motion sensing tasks. Experimental results demonstrate the superior performance of our method when compared with the competing approaches. Furthermore, by incorporating scene flow information, we achieve remarkable improvements in human activity recognition and human parsing and support human body part tracking. Code and dataset are available at https://github.com/Toytiny/milliFlow.",
    "published": "2025-01-01",
-   "date_q": 3,
    "venue": "ECCV",
    "dois": [
     "10.1007/978-3-031-72691-0_12",
@@ -20293,7 +20302,8 @@
    "added": "2026-12-28T16:44+00:00",
    "conf": "ECCV 2025",
    "tab": "conf",
-   "pose": false
+   "pose": false,
+   "date_q": 3
   },
   {
    "id": "10.1145/3680207.3723461",
@@ -21527,6 +21537,31 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false
+  },
+  {
+   "id": "10.1109/iros58592.2024.10802419",
+   "title": "Tightly Coupled Passive UWB Localization for Low-density Anchor Networks",
+   "authors": [
+    "Nushen M. Senevirathna",
+    "Oscar De Silva",
+    "George K. I. Mann",
+    "Raymond G. Gosine"
+   ],
+   "abstract": "This study investigates the effectiveness of a passive tightly coupled ultra-wideband (UWB) based inertial navigation system for indoor positioning of mobile platforms. Unlike conventional methods that rely on time difference of arrival (TDOA) or two-way ranging (TWR) measurements, the proposed approach utilizes local reception timestamps directly. An error state Kalman filter with right quaternion error definition is used in the state estimation process. Evaluation is performed first in a Matlab simulation environment and then, using a dataset acquired by flying a quadcopter while monitored by a motion capture system. Timestamp measurements were acquired using custom firmware flashed onto Decawave DWM 1000-DEV hardware. Our findings demonstrate that the proposed system outperforms traditional TDOA methods, providing accurate measurements even in the presence of communication interruptions, with as few as one anchor.",
+   "published": "2024-10-14",
+   "venue": "IROS",
+   "conf": "IROS 2024",
+   "dois": [
+    "10.1109/iros58592.2024.10802419"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/iros58592.2024.10802419"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": true,
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/tgrs.2024.3476127",
@@ -23081,6 +23116,31 @@
    "pose": false
   },
   {
+   "id": "10.1109/ipsn61024.2024.00046",
+   "title": "Poster Abstract: Adaptive Chirps Domain Window Order of MM-Wave Radar for UAV Motion Capture",
+   "authors": [
+    "Yan Zhuo",
+    "Han Li",
+    "Chenlong Wang",
+    "Xinlei Chen"
+   ],
+   "abstract": "Accurate motion capture of aerial robots in 3D is a key enabler for autonomous operation. Recently, some research considers using MM-Wave radar sensors for drone motion capture. However, due to the high noise and difficulty in capturing the center of an object in MM-Wave radar, the existing traditional methods have achieved unsatisfactory results. We develop a novel adaptive chirps domain window order method for MM-Wave radar data and customize a neural network architecture.",
+   "published": "2024-07-03",
+   "venue": "IPSN",
+   "conf": "IPSN 2024",
+   "dois": [
+    "10.1109/ipsn61024.2024.00046"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00046"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": true,
+   "date_checked": true,
+   "date_q": 2
+  },
+  {
    "id": "10.1109/jiot.2024.3422251",
    "title": "An Energy-Efficient Edge Processor for Radar-Based Continuous Fall Detection Utilizing Mixed-Radix FFT and Updated Blockwise Computation",
    "authors": [
@@ -23605,6 +23665,32 @@
    "pose": false
   },
   {
+   "id": "10.1109/infocom52122.2024.10621296",
+   "title": "Talk2Radar: Talking to mmWave Radars via Smartphone Speaker",
+   "authors": [
+    "Kaiyan Cui",
+    "Leming Shen",
+    "Yuanqing Zheng",
+    "Fu Xiao",
+    "Jinsong Han"
+   ],
+   "abstract": "Integrated Sensing and Communication (ISAC) is gaining a tremendous amount of attention from both academia and industry. Recent work has brought communication capability to sensing-oriented mmWave radars, enabling more innovative applications. These solutions, however, either require hardware modifications or suffer from limited data rates. This paper presents Talk2Radar, which builds a faster communication channel between smartphone speakers and mmWave radars, without any hardware modification to either commodity smartphones or off-the-shelf radars. In Talk2Radar, a smartphone speaker sends messages by playing carefully designed sounds. A mmWave radar acting as a data receiver captures the emitted sounds by detecting the sound-induced smartphone vibrations, and then decodes the messages. Talk2Radar characterizes smartphone speakers for speaker-to-mmWave radar communication and addresses a series of technical challenges, including modulation and demodulation of extremely weak sound-induced vibrations, multi-speaker concurrent communication and human motion suppression. We implement and evaluate Talk2Radar in various practical settings. Experimental results show that Talk2Radar can achieve a data rate of up to 400bps with an average BER of less than 5%, outperforming the state-of-the-art by approximately 33\u00d7.",
+   "published": "2024-05-20",
+   "venue": "INFOCOM",
+   "conf": "INFOCOM 2024",
+   "dois": [
+    "10.1109/infocom52122.2024.10621296"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/infocom52122.2024.10621296"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
+  },
+  {
    "id": "10.1109/tmc.2024.3402356",
    "title": "Rodar: Robust Gesture Recognition Based on mmWave Radar Under Human Activity Interference",
    "authors": [
@@ -23758,6 +23844,56 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false
+  },
+  {
+   "id": "10.1109/ipsn61024.2024.00035",
+   "title": "Demo Abstract: MARS -An mmWave-based Multi-user Activity Tracking Solution",
+   "authors": [
+    "Argha Sen",
+    "Anirban Das",
+    "Swadhin Pradhan",
+    "Sandip Chakraborty"
+   ],
+   "abstract": "Developing robust wireless sensing mechanisms for continuously monitoring human activities and presence is crucial for creating pervasive interactive intelligent spaces. The existing literature lacks solutions that continuously monitor multiple users\u2019 activities without prior knowledge of the environment. This requires simultaneous localization and tracking of multiple subjects and identifying their activities at various scales, including macro-scale activities like walking and squats and micro-scale activities like typing or sitting. In this demo, we present MARS , a holistic system using a single off-the-shelf mmWave radar. MARS employs an intelligent model to sense both macro and micro activities and uses a dynamic spatial time-sharing approach to sense different subjects simultaneously. Our thorough evaluation demonstrates that MARS can continuously infer activities with over 93% accuracy and an average response time of approximately 2 seconds, even with five subjects performing 19 different activities.",
+   "published": "2024-05-13",
+   "venue": "IPSN",
+   "conf": "IPSN 2024",
+   "dois": [
+    "10.1109/ipsn61024.2024.00035"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00035"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": false,
+   "date_checked": true,
+   "date_q": 3
+  },
+  {
+   "id": "10.1109/ipsn61024.2024.00054",
+   "title": "Poster Abstract: Enhancing Human Motion Sensing with synthesized Millimeter-Waves",
+   "authors": [
+    "Xiaotong Zhang",
+    "Kun Wang",
+    "Zhenjiang Li",
+    "Jin Zhang"
+   ],
+   "abstract": "This poster introduces SynMotion, a novel mmWave-based human motion sensing system addressing the scarcity of training datasets. By synthesizing mmWave signals using existing vision-based human motion datasets, this system overcomes the challenge of collecting and labeling mmWave data, facilitating wider adoption of mmWave technology for applications like activity recognition, skeleton tracking and radar placement recommendation.",
+   "published": "2024-05-13",
+   "venue": "IPSN",
+   "conf": "IPSN 2024",
+   "dois": [
+    "10.1109/ipsn61024.2024.00054"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00054"
+   },
+   "added": "2026-12-28T16:44+00:00",
+   "tab": "conf",
+   "pose": true,
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/trs.2024.3398127",
@@ -25961,122 +26097,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "conf",
    "pose": false
-  },
-  {
-   "id": "10.1109/infocom52122.2024.10621296",
-   "title": "Talk2Radar: Talking to mmWave Radars via Smartphone Speaker",
-   "authors": [
-    "Kaiyan Cui",
-    "Leming Shen",
-    "Yuanqing Zheng",
-    "Fu Xiao",
-    "Jinsong Han"
-   ],
-   "abstract": "Integrated Sensing and Communication (ISAC) is gaining a tremendous amount of attention from both academia and industry. Recent work has brought communication capability to sensing-oriented mmWave radars, enabling more innovative applications. These solutions, however, either require hardware modifications or suffer from limited data rates. This paper presents Talk2Radar, which builds a faster communication channel between smartphone speakers and mmWave radars, without any hardware modification to either commodity smartphones or off-the-shelf radars. In Talk2Radar, a smartphone speaker sends messages by playing carefully designed sounds. A mmWave radar acting as a data receiver captures the emitted sounds by detecting the sound-induced smartphone vibrations, and then decodes the messages. Talk2Radar characterizes smartphone speakers for speaker-to-mmWave radar communication and addresses a series of technical challenges, including modulation and demodulation of extremely weak sound-induced vibrations, multi-speaker concurrent communication and human motion suppression. We implement and evaluate Talk2Radar in various practical settings. Experimental results show that Talk2Radar can achieve a data rate of up to 400bps with an average BER of less than 5%, outperforming the state-of-the-art by approximately 33\u00d7.",
-   "published": "2024-01-01",
-   "venue": "INFOCOM",
-   "conf": "INFOCOM 2024",
-   "dois": [
-    "10.1109/infocom52122.2024.10621296"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/infocom52122.2024.10621296"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/ipsn61024.2024.00035",
-   "title": "Demo Abstract: MARS -An mmWave-based Multi-user Activity Tracking Solution",
-   "authors": [
-    "Argha Sen",
-    "Anirban Das",
-    "Swadhin Pradhan",
-    "Sandip Chakraborty"
-   ],
-   "abstract": "Developing robust wireless sensing mechanisms for continuously monitoring human activities and presence is crucial for creating pervasive interactive intelligent spaces. The existing literature lacks solutions that continuously monitor multiple users\u2019 activities without prior knowledge of the environment. This requires simultaneous localization and tracking of multiple subjects and identifying their activities at various scales, including macro-scale activities like walking and squats and micro-scale activities like typing or sitting. In this demo, we present MARS , a holistic system using a single off-the-shelf mmWave radar. MARS employs an intelligent model to sense both macro and micro activities and uses a dynamic spatial time-sharing approach to sense different subjects simultaneously. Our thorough evaluation demonstrates that MARS can continuously infer activities with over 93% accuracy and an average response time of approximately 2 seconds, even with five subjects performing 19 different activities.",
-   "published": "2024-01-01",
-   "venue": "IPSN",
-   "conf": "IPSN 2024",
-   "dois": [
-    "10.1109/ipsn61024.2024.00035"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00035"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/ipsn61024.2024.00046",
-   "title": "Poster Abstract: Adaptive Chirps Domain Window Order of MM-Wave Radar for UAV Motion Capture",
-   "authors": [
-    "Yan Zhuo",
-    "Han Li",
-    "Chenlong Wang",
-    "Xinlei Chen"
-   ],
-   "abstract": "Accurate motion capture of aerial robots in 3D is a key enabler for autonomous operation. Recently, some research considers using MM-Wave radar sensors for drone motion capture. However, due to the high noise and difficulty in capturing the center of an object in MM-Wave radar, the existing traditional methods have achieved unsatisfactory results. We develop a novel adaptive chirps domain window order method for MM-Wave radar data and customize a neural network architecture.",
-   "published": "2024-01-01",
-   "venue": "IPSN",
-   "conf": "IPSN 2024",
-   "dois": [
-    "10.1109/ipsn61024.2024.00046"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00046"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1109/ipsn61024.2024.00054",
-   "title": "Poster Abstract: Enhancing Human Motion Sensing with synthesized Millimeter-Waves",
-   "authors": [
-    "Xiaotong Zhang",
-    "Kun Wang",
-    "Zhenjiang Li",
-    "Jin Zhang"
-   ],
-   "abstract": "This poster introduces SynMotion, a novel mmWave-based human motion sensing system addressing the scarcity of training datasets. By synthesizing mmWave signals using existing vision-based human motion datasets, this system overcomes the challenge of collecting and labeling mmWave data, facilitating wider adoption of mmWave technology for applications like activity recognition, skeleton tracking and radar placement recommendation.",
-   "published": "2024-01-01",
-   "venue": "IPSN",
-   "conf": "IPSN 2024",
-   "dois": [
-    "10.1109/ipsn61024.2024.00054"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00054"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1109/iros58592.2024.10802419",
-   "title": "Tightly Coupled Passive UWB Localization for Low-density Anchor Networks",
-   "authors": [
-    "Nushen M. Senevirathna",
-    "Oscar De Silva",
-    "George K. I. Mann",
-    "Raymond G. Gosine"
-   ],
-   "abstract": "This study investigates the effectiveness of a passive tightly coupled ultra-wideband (UWB) based inertial navigation system for indoor positioning of mobile platforms. Unlike conventional methods that rely on time difference of arrival (TDOA) or two-way ranging (TWR) measurements, the proposed approach utilizes local reception timestamps directly. An error state Kalman filter with right quaternion error definition is used in the state estimation process. Evaluation is performed first in a Matlab simulation environment and then, using a dataset acquired by flying a quadcopter while monitored by a motion capture system. Timestamp measurements were acquired using custom firmware flashed onto Decawave DWM 1000-DEV hardware. Our findings demonstrate that the proposed system outperforms traditional TDOA methods, providing accurate measurements even in the presence of communication interruptions, with as few as one anchor.",
-   "published": "2024-01-01",
-   "venue": "IROS",
-   "conf": "IROS 2024",
-   "dois": [
-    "10.1109/iros58592.2024.10802419"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/iros58592.2024.10802419"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true
   },
   {
    "id": "10.1145/3636534.3690679",
@@ -28512,7 +28532,7 @@
     "Xinyu Zhang"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28521,7 +28541,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocom55648.2025.11044474"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocom55648.2025.11044619",
@@ -28533,7 +28555,7 @@
     "Eylem Ekici"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28542,7 +28564,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocom55648.2025.11044619"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocom55648.2025.11044639",
@@ -28555,7 +28579,7 @@
     "Zhichao Cao"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28564,7 +28588,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocom55648.2025.11044639"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocom55648.2025.11044672",
@@ -28580,7 +28606,7 @@
     "Jianfeng Ma"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28589,7 +28615,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocom55648.2025.11044672"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocom55648.2025.11044681",
@@ -28603,7 +28631,7 @@
     "Fu Xiao"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28612,7 +28640,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocom55648.2025.11044681"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocom59046.2026.11571171",
@@ -28628,7 +28658,7 @@
     "Junzhou Luo"
    ],
    "abstract": "",
-   "published": "2026-01-01",
+   "published": "2026-05-18",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2026",
    "dois": [
@@ -28637,7 +28667,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocom59046.2026.11571171"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocomwkshps65812.2025.11152872",
@@ -28652,7 +28684,7 @@
     "Ming Xiao"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28661,7 +28693,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocomwkshps65812.2025.11152872"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/infocomwkshps65812.2025.11152883",
@@ -28670,7 +28704,7 @@
     "Seung-Eun Hong"
    ],
    "abstract": "",
-   "published": "2025-01-01",
+   "published": "2025-05-19",
    "venue": "INFOCOM",
    "conf": "INFOCOM 2025",
    "dois": [
@@ -28679,7 +28713,9 @@
    "links": {
     "Publisher": "https://doi.org/10.1109/infocomwkshps65812.2025.11152883"
    },
-   "added": "2026-12-28T16:44+00:00"
+   "added": "2026-12-28T16:44+00:00",
+   "date_checked": true,
+   "date_q": 3
   },
   {
    "id": "10.1109/iros60139.2025.11246786",
@@ -28752,6 +28788,53 @@
     "Publisher": "https://doi.org/10.1145/3711875.3736659"
    },
    "added": "2026-12-28T16:44+00:00"
+  },
+  {
+   "id": "10.1109/tgrs.2026.3768585",
+   "title": "Wave Inversion for Shipboard Coherent Radar With GPS Correction and Huber Regression: A Case Study of Vessel Acceleration and Deceleration",
+   "authors": [
+    "Sitao Wu",
+    "Fan Ding",
+    "Zezong Chen",
+    "Zhijie Hu",
+    "Lianzhen Fu",
+    "Chen Zhao"
+   ],
+   "abstract": "",
+   "published": "2026-12-28",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+   "dois": [
+    "10.1109/tgrs.2026.3768585"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/tgrs.2026.3768585"
+   },
+   "added": "2026-12-29T01:57+00:00"
+  },
+  {
+   "id": "10.1109/jbhi.2026.3768607",
+   "title": "MoDE: Mixture of Demodulation Experts for Multi-label Arrhythmia Detection with mmWave Radar",
+   "authors": [
+    "Ziqian Zhang",
+    "Dongheng Zhang",
+    "Guixin Xu",
+    "Jianyang Wang",
+    "Chaowei Guan",
+    "Mingyu Liu",
+    "Yan Chen"
+   ],
+   "abstract": "",
+   "published": "2026-12-28",
+   "date_q": 2,
+   "venue": "IEEE Journal of Biomedical and Health Informatics",
+   "dois": [
+    "10.1109/jbhi.2026.3768607"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jbhi.2026.3768607"
+   },
+   "added": "2026-12-29T01:57+00:00"
   }
  ]
 }
