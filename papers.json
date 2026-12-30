@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:57+00:00",
+ "updated": "2026-12-30T14:23+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -416,11 +416,6 @@
   "10.1109/jstars.2026.3763050": "2026-12-28",
   "10.1109/tmtt.2026.3758834": "2026-12-28",
   "10.1109/tmtt.2026.3763559": "2026-12-22",
-  "10.1109/tmtt.2026.3749911": "2026-12-22",
-  "10.1109/tmtt.2026.3761715": "2026-12-22",
-  "10.1109/jsen.2026.3763637": "2026-12-22",
-  "10.1109/jsac.2026.3766370": "2026-12-22",
-  "10.1109/tthz.2026.3765756": "2026-12-22",
   "10.1109/tmtt.2026.3764479": "2026-12-23",
   "10.1109/tim.2026.3767320": "2026-12-24",
   "10.1109/jiot.2026.3767155": "2026-12-24",
@@ -481,7 +476,10 @@
   "10.1145/3774906.3800488": "2026-12-28",
   "10.1609/aaai.v40i45.41242": "2026-12-28",
   "10.1109/tgrs.2026.3768585": "2026-12-29",
-  "10.1109/jbhi.2026.3768607": "2026-12-29"
+  "10.1109/jbhi.2026.3768607": "2026-12-29",
+  "10.1109/jiot.2026.3769044": "2026-12-30",
+  "10.1109/jsen.2026.3766943": "2026-12-30",
+  "10.1109/taes.2026.3768754": "2026-12-30"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -694,9 +692,116 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-29",
+ "crossref_created": "2026-12-30",
  "crossref_version": 2,
  "papers": [
+  {
+   "id": "10.1109/jsen.2026.3766943",
+   "title": "RadarFocusNet: Physics-Aware Frequency-Domain Dynamic Convolutions for mmWave Gesture Recognition",
+   "authors": [
+    "Fengyi Zhang",
+    "Xiang Lan",
+    "Yuncan Sheng",
+    "Mengxue Hu",
+    "Jilin Zhu",
+    "Xianpeng Wang"
+   ],
+   "abstract": "",
+   "published": "2026-12-29",
+   "date_q": 2,
+   "venue": "IEEE Sensors Journal",
+   "dois": [
+    "10.1109/jsen.2026.3766943"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jsen.2026.3766943"
+   },
+   "added": "2026-12-30T14:23+00:00",
+   "tab": "ieee",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2612.43888",
+   "title": "DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation",
+   "authors": [
+    "Hoang Hai Pham",
+    "Shuntian Zheng",
+    "Jiaqi Li",
+    "Xiaoman Lu",
+    "Shuyan Zhang",
+    "Sai Gu",
+    "Hesheng Wang",
+    "Yu Guan"
+   ],
+   "abstract": "Millimetre-wave (mmWave) radar offers a promising alternative to cameras for privacy-preserving human sensing, yet accurate 3D human pose estimation remains heavily dependent on costly annotations. We introduce DopplerJEPA, a self-supervised framework that learns radar representations through latent prediction rather than reconstructing noisy radar measurements. Our approach combines Doppler-preserving tokenization with spatial and Doppler prediction tasks to capture spatial structure and motion information. We further introduce Doppler-surprise-guided attention, which uses discrepancies between observed Doppler spectra and predictions from magnitude-only observations as a soft, label-free prior to emphasize potentially informative regions. To support scalable pretraining, we develop a lightweight skeleton-based radar simulator that preserves spatial and Doppler characteristics without detailed human surface modelling, achieving comparable downstream performance to full-mesh simulation at substantially lower cost. Experiments on HuPR, mmRadPose, and RT-Pose demonstrate that DopplerJEPA, combined with our lightweight simulation pipeline, achieves lower joint position errors than strong supervised baselines, particularly under limited supervision.",
+   "published": "2026-12-27",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.43888"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.43888v1",
+    "PDF": "https://arxiv.org/pdf/2612.43888v1"
+   },
+   "added": "2026-12-30T14:23+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
+  {
+   "id": "arxiv:2612.43256",
+   "title": "Use, Fuse, but Reduce: Low-Parametric Range-Doppler and Range-Angle Feature Fusion for mmWave Hand Gesture Recognition",
+   "authors": [
+    "Gaurav Jaswal",
+    "Aman Verma",
+    "Shivraj Bhalekar",
+    "Seshan Srirangarajan",
+    "Sumantra Dutta Roy"
+   ],
+   "abstract": "Millimeter-wave (mmWave) radar-based hand gesture recognition (HGR) is increasingly used for human--computer interaction (HCI), creating a need for models that provide high discriminative capability with low computational complexity for deployment on resource-constrained edge devices. However, Range--Doppler Images (RDIs) primarily encode motion information and do not explicitly represent the angular orientation of hand movements, causing fine-grained micro-gestures to exhibit similar range--Doppler signatures. To address this limitation, we propose the Lightweight Fused Range--Angle--Doppler Network (L-FRADNet), a dual-stream 3D-CNN that jointly exploits spatial information from Range--Angle Images (RAIs) and motion information from RDIs. The two streams employ lightweight domain-specific backbones based on channel tensorization and depthwise (2+1)D convolutions, followed by a Multi-scale Efficient Channel Attention (MSECA) module and a lightweight Gesture Modeling Network (GMN) for multi-scale temporal modeling. ArcFace loss is employed during training to improve feature discriminability by promoting intra-class compactness and inter-class separation. Experiments on the Soli and TinyRadar benchmark datasets demonstrate that L-FRADNet achieves superior recognition accuracy compared with existing single-modality and dual-modality methods while maintaining a compact model size. We further evaluate its generalization using cross-user, cross-session, and cross-radar protocols, and investigate its robustness under receiver-occlusion conditions. The complete fusion model contains only 1.40 million parameters and occupies 16.50 MB, yielding up to a 97\\% reduction in model size relative to state-of-the-art (SOTA) models.",
+   "published": "2026-12-27",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.43256"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.43256v1",
+    "PDF": "https://arxiv.org/pdf/2612.43256v1"
+   },
+   "added": "2026-12-30T14:23+00:00",
+   "tab": "preprint",
+   "pose": false
+  },
+  {
+   "id": "arxiv:2612.42022",
+   "title": "Benchmarking and Bridging Cross-Platform Shifts in mmWave Human Radar Pose Estimation",
+   "authors": [
+    "Haobo Wang",
+    "Minghao Dai",
+    "Bo Liang",
+    "Qian Li",
+    "Yubo Wang",
+    "Hongyue Xu",
+    "Fengzhi Shao",
+    "Lin Gu",
+    "Chenren Xu"
+   ],
+   "abstract": "Millimeter-wave (mmWave) radar offers a promising solution for privacy-preserving 3D human pose estimation, yet its generalization across heterogeneous radar platforms remains largely underexplored. In this work, we establish the first three-vendor mmWave radar pose benchmark for zero-shot cross-platform transfer, supported by a corpus of approximately 483K native radar frames across three distinct commercial radar platforms (TI, BGT60, and Calterah) and five participants, enabling systematic zero-shot evaluation across unseen platforms, subjects, and actions. Our cross-platform analysis reveals substantial shifts in point density, native frame rates, and uncalibrated return intensities. Aggregating multi-frame windows compensates for single-frame sparsity but mixes consecutive motion states, leaving query-time pose evidence implicit. Motivated by these observations, we propose AnCo-Pose, an anchor-context framework that jointly encodes a physical 600 ms window and its center-frame subset. Specifically, pairing spatiotemporal context with a temporal anchor balances temporal coverage and query-time specificity, multi-scale learned joint queries capture complementary spatial structure, and within-window intensity ranking mitigates hardware-dependent variations in signal reflectivity. Extensive experiments and ablations demonstrate that AnCo-Pose achieves state-of-the-art accuracy under strict cross-platform transfer, consistently outperforming existing point-cloud and radar-based approaches by reducing mean per-joint position error (MPJPE) by 7.08 mm on the primary Std-15 benchmark and 10.02 mm on the auxiliary Ext-9 set. Our benchmark and method provide a solid foundation for studying robust radar-based human pose estimation across heterogeneous sensing platforms. We plan to publicly release the dataset and code to facilitate reproducibility and future research.",
+   "published": "2026-12-25",
+   "date_q": 3,
+   "venue": null,
+   "dois": [
+    "10.48550/arxiv.2612.42022"
+   ],
+   "links": {
+    "arXiv": "http://arxiv.org/abs/2612.42022v1",
+    "PDF": "https://arxiv.org/pdf/2612.42022v1"
+   },
+   "added": "2026-12-30T14:23+00:00",
+   "tab": "preprint",
+   "pose": true
+  },
   {
    "id": "arxiv:2612.41064",
    "title": "Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition",
@@ -5696,7 +5801,8 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "preprint",
-   "pose": true
+   "pose": true,
+   "note": "Accepted to AAAI 2027"
   },
   {
    "id": "arxiv:2608.03637",
@@ -12029,7 +12135,8 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false,
-   "date_q": 3
+   "date_q": 3,
+   "note": "Published in IEEE Sensors Journal"
   },
   {
    "id": "arxiv:2605.03333",
@@ -27301,7 +27408,14 @@
   {
    "id": "10.1109/tap.2026.3746013",
    "title": "AI- and Digital-Twin-Enabled Reconfigurable Metasurfaces for Sensing, Communications nd Radar Imaging",
-   "authors": [],
+   "authors": [
+    "Volakis J. L.",
+    "Rengarajan S. R.",
+    "Christodoulou C. G.",
+    "Hoorfar A.",
+    "Costa F.",
+    "Bogdan G."
+   ],
    "abstract": "",
    "published": "2026-08-01",
    "venue": "IEEE Transactions on Antennas and Propagation",
@@ -27543,112 +27657,6 @@
    "added": "2026-12-20T12:22+00:00",
    "date_checked": true,
    "date_q": 2
-  },
-  {
-   "id": "10.1109/tmtt.2026.3749911",
-   "title": "Asynchronous Code-Domain Multiplexing of Distributed Repeaters in Millimeter-Wave FMCW Radar",
-   "authors": [
-    "Tasin Nusrat",
-    "Stavros Vakalis"
-   ],
-   "abstract": "",
-   "published": "2026-12-21",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Microwave Theory and Techniques",
-   "dois": [
-    "10.1109/tmtt.2026.3749911"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmtt.2026.3749911"
-   },
-   "added": "2026-12-22T00:43+00:00"
-  },
-  {
-   "id": "10.1109/tmtt.2026.3761715",
-   "title": "Manifold Optimization of Multifinger Millimeter-Wave GaN HEMTs Using Thermoreflectance-Validated Multiphysics Modeling",
-   "authors": [
-    "Cristian Matei",
-    "Haris Votsi",
-    "Jonas Urbonas",
-    "Abhishek Sahu",
-    "Peter H. Aaen"
-   ],
-   "abstract": "",
-   "published": "2026-12-21",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Microwave Theory and Techniques",
-   "dois": [
-    "10.1109/tmtt.2026.3761715"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tmtt.2026.3761715"
-   },
-   "added": "2026-12-22T00:43+00:00"
-  },
-  {
-   "id": "10.1109/jsen.2026.3763637",
-   "title": "Multistatic mmWave MIMO Radar for Multi-Target Localization and Vital Sign Sensing",
-   "authors": [
-    "Tofar C.-Y. Chang",
-    "Tung-Lin Tsai",
-    "Po-Hsuan Tseng"
-   ],
-   "abstract": "",
-   "published": "2026-12-21",
-   "date_q": 2,
-   "venue": "IEEE Sensors Journal",
-   "dois": [
-    "10.1109/jsen.2026.3763637"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jsen.2026.3763637"
-   },
-   "added": "2026-12-22T00:43+00:00"
-  },
-  {
-   "id": "10.1109/jsac.2026.3766370",
-   "title": "Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks",
-   "authors": [
-    "Varun S. Advani",
-    "Khalid Kanaan",
-    "Ahmed Nasser",
-    "Mohamed Y. Selim",
-    "Ahmed M. Eltawil"
-   ],
-   "abstract": "",
-   "published": "2026-12-21",
-   "date_q": 2,
-   "venue": "IEEE Journal on Selected Areas in Communications",
-   "dois": [
-    "10.1109/jsac.2026.3766370"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/jsac.2026.3766370"
-   },
-   "added": "2026-12-22T00:43+00:00"
-  },
-  {
-   "id": "10.1109/tthz.2026.3765756",
-   "title": "Lens-absorber-coupled Kinetic Inductance Bolometers for Sub-millimeter Wave Detection: Design and Experimental Verification",
-   "authors": [
-    "Juho Luomahaara",
-    "Shahab Oddin Dabironezare",
-    "Leif Gr\u00f6nberg",
-    "Hannu Sipola",
-    "Nuria Llombart",
-    "Kirsi Tappura"
-   ],
-   "abstract": "",
-   "published": "2026-12-21",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Terahertz Science and Technology",
-   "dois": [
-    "10.1109/tthz.2026.3765756"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tthz.2026.3765756"
-   },
-   "added": "2026-12-22T00:43+00:00"
   },
   {
    "id": "10.1109/tmtt.2026.3764479",
@@ -28835,6 +28843,49 @@
     "Publisher": "https://doi.org/10.1109/jbhi.2026.3768607"
    },
    "added": "2026-12-29T01:57+00:00"
+  },
+  {
+   "id": "10.1109/jiot.2026.3769044",
+   "title": "Distance-Robust Device-Free Material Identification Using mmWave radar",
+   "authors": [
+    "Jingmiao Wu",
+    "Yuyang Zhao",
+    "Jie Wang",
+    "Qinghua Gao",
+    "Xianhao Chen",
+    "Yuguang Fang"
+   ],
+   "abstract": "",
+   "published": "2026-12-29",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3769044"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3769044"
+   },
+   "added": "2026-12-30T14:23+00:00"
+  },
+  {
+   "id": "10.1109/taes.2026.3768754",
+   "title": "Hybrid Mamba State-Space Networks for Trajectory Prediction Using Sparse-Array FMCW Radar",
+   "authors": [
+    "Mirza A. Haider",
+    "Saidur R. Pavel",
+    "Yimin D. Zhang"
+   ],
+   "abstract": "",
+   "published": "2026-12-29",
+   "date_q": 2,
+   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+   "dois": [
+    "10.1109/taes.2026.3768754"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/taes.2026.3768754"
+   },
+   "added": "2026-12-30T14:23+00:00"
   }
  ]
 }
