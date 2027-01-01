@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:35+00:00",
+ "updated": "2027-01-01T14:59+00:00",
  "conf_done": [
   "ICLR 2024",
   "ICLR 2025",
@@ -244,78 +244,51 @@
  "abs_tried": {
   "10.1109/tim.2024.3368497": "2026-12-08",
   "10.1109/tce.2024.3375513": "2026-12-08",
-  "10.1109/led.2024.3470117": "2026-12-24",
+  "10.1109/led.2024.3470117": "2027-01-01",
   "10.1109/jiot.2025.3531316": "2026-12-08",
-  "10.1109/lawp.2025.3534080": "2026-12-24",
-  "10.1109/tmag.2025.3548521": "2026-12-24",
+  "10.1109/lawp.2025.3534080": "2027-01-01",
+  "10.1109/tmag.2025.3548521": "2027-01-01",
   "10.1109/jsen.2025.3562260": "2026-12-08",
   "10.1109/taes.2025.3575061": "2026-12-08",
   "10.1109/jsen.2025.3578202": "2026-12-08",
   "10.1109/ojcs.2025.3584205": "2026-12-08",
-  "10.1109/tmtt.2025.3597240": "2026-12-24",
-  "10.1109/thms.2025.3591369": "2026-12-24",
-  "10.1109/tap.2025.3597430": "2026-12-24",
-  "10.1109/tcsii.2025.3607378": "2026-12-24",
-  "10.1109/tvt.2025.3608748": "2026-12-24",
-  "10.1109/jssc.2025.3605564": "2026-12-24",
-  "10.1109/tap.2025.3607197": "2026-12-24",
-  "10.1109/ojap.2025.3612587": "2026-12-24",
-  "10.1109/tap.2025.3610207": "2026-12-24",
-  "10.1109/tap.2025.3610700": "2026-12-24",
-  "10.1109/ojcoms.2025.3613504": "2026-12-24",
-  "10.1109/tap.2025.3611297": "2026-12-24",
-  "10.1109/taes.2025.3614595": "2026-12-24",
-  "10.1109/trs.2025.3614589": "2026-12-24",
-  "10.1109/lra.2025.3617727": "2026-12-24",
-  "10.1109/trs.2025.3618481": "2026-12-24",
-  "10.1109/jmw.2025.3605998": "2026-12-24",
-  "10.1109/lmwt.2025.3614889": "2026-12-24",
-  "10.1109/lsp.2025.3619879": "2026-12-24",
-  "10.1109/lwc.2025.3622342": "2026-12-24",
-  "10.1109/tvt.2025.3622363": "2026-12-24",
-  "10.1109/taes.2025.3622577": "2026-12-24",
-  "10.1109/jiot.2025.3622658": "2026-12-24",
+  "10.1109/tmtt.2025.3597240": "2027-01-01",
+  "10.1109/thms.2025.3591369": "2027-01-01",
+  "10.1109/tap.2025.3597430": "2027-01-01",
+  "10.1109/tcsii.2025.3607378": "2027-01-01",
+  "10.1109/tvt.2025.3608748": "2027-01-01",
+  "10.1109/jssc.2025.3605564": "2027-01-01",
+  "10.1109/tap.2025.3607197": "2027-01-01",
+  "10.1109/ojap.2025.3612587": "2027-01-01",
+  "10.1109/tap.2025.3610207": "2027-01-01",
+  "10.1109/tap.2025.3610700": "2027-01-01",
+  "10.1109/ojcoms.2025.3613504": "2027-01-01",
+  "10.1109/tap.2025.3611297": "2027-01-01",
+  "10.1109/taes.2025.3614595": "2027-01-01",
+  "10.1109/trs.2025.3614589": "2027-01-01",
+  "10.1109/lra.2025.3617727": "2027-01-01",
+  "10.1109/trs.2025.3618481": "2027-01-01",
+  "10.1109/jmw.2025.3605998": "2027-01-01",
+  "10.1109/lmwt.2025.3614889": "2027-01-01",
+  "10.1109/lsp.2025.3619879": "2027-01-01",
+  "10.1109/lwc.2025.3622342": "2027-01-01",
+  "10.1109/tvt.2025.3622363": "2027-01-01",
+  "10.1109/taes.2025.3622577": "2027-01-01",
+  "10.1109/jiot.2025.3622658": "2027-01-01",
   "10.1109/jiot.2025.3635865": "2026-12-08",
-  "10.1109/lawp.2025.3623346": "2026-12-24",
-  "10.1109/tgrs.2025.3649315": "2026-12-24",
+  "10.1109/lawp.2025.3623346": "2027-01-01",
+  "10.1109/tgrs.2025.3649315": "2027-01-01",
   "10.1109/lwc.2026.3652523": "2026-12-08",
-  "10.1109/tmtt.2026.3655396": "2026-12-24",
-  "10.1109/jsen.2026.3680096": "2026-12-24",
-  "10.1109/tmc.2026.3682297": "2026-12-24",
-  "10.1109/tgrs.2026.3681551": "2026-12-24",
-  "10.1109/tcsi.2026.3680965": "2026-12-24",
+  "10.1109/tmtt.2026.3655396": "2027-01-01",
+  "10.1109/jsen.2026.3680096": "2027-01-01",
+  "10.1109/tmc.2026.3682297": "2027-01-01",
+  "10.1109/tgrs.2026.3681551": "2027-01-01",
+  "10.1109/tcsi.2026.3680965": "2027-01-01",
   "10.1109/taes.2026.3713434": "2026-12-08",
-  "10.1109/jmw.2026.3726770": "2026-12-24",
-  "10.1109/tvt.2026.3745500": "2026-12-24",
-  "10.1109/jrfid.2026.3745300": "2026-12-24",
+  "10.1109/jmw.2026.3726770": "2027-01-01",
+  "10.1109/tvt.2026.3745500": "2027-01-01",
+  "10.1109/jrfid.2026.3745300": "2027-01-01",
   "10.1109/tii.2026.3742677": "2026-12-08",
-  "10.1109/icassp48485.2024.10446797": "2026-12-08",
-  "10.1109/icassp48485.2024.10447288": "2026-12-08",
-  "10.1145/3625468.3652181": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10548702": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10548013": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10548322": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10548618": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10548710": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10548969": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10549343": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10549468": "2026-12-08",
-  "10.1109/radarconf2458775.2024.10549702": "2026-12-08",
-  "10.1145/3666025.3699352": "2026-12-08",
-  "10.23919/eurad61604.2024.10734868": "2026-12-08",
-  "10.23919/eurad61604.2024.10734895": "2026-12-08",
-  "10.23919/eurad61604.2024.10734896": "2026-12-08",
-  "10.23919/eurad61604.2024.10734900": "2026-12-08",
-  "10.23919/eurad61604.2024.10734901": "2026-12-08",
-  "10.23919/eurad61604.2024.10734902": "2026-12-08",
-  "10.23919/eurad61604.2024.10734929": "2026-12-08",
-  "10.23919/eurad61604.2024.10734939": "2026-12-08",
-  "10.23919/eurad61604.2024.10734950": "2026-12-08",
-  "10.23919/eurad61604.2024.10734953": "2026-12-08",
-  "10.1145/3666025.3699340": "2026-12-08",
-  "10.1145/3636534.3697439": "2026-12-08",
-  "10.1109/iros58592.2024.10801756": "2026-12-08",
-  "10.1145/3696409.3700254": "2026-12-08",
   "10.1109/icassp49660.2025.10890411": "2026-12-08",
   "10.1109/percom64205.2025.00038": "2026-12-08",
   "10.1109/radar52380.2025.11031250": "2026-12-08",
@@ -325,13 +298,13 @@
   "10.1109/cvpr52734.2025.02584": "2026-12-08",
   "10.1109/3dv66043.2025.00077": "2026-12-08",
   "10.1109/icra55743.2025.11128165": "2026-12-08",
-  "10.1109/infocom55648.2025.11044442": "2026-12-24",
-  "10.1109/infocom55648.2025.11044456": "2026-12-24",
-  "10.1109/infocom55648.2025.11044604": "2026-12-24",
-  "10.1109/infocom55648.2025.11044715": "2026-12-24",
+  "10.1109/infocom55648.2025.11044442": "2027-01-01",
+  "10.1109/infocom55648.2025.11044456": "2027-01-01",
+  "10.1109/infocom55648.2025.11044604": "2027-01-01",
+  "10.1109/infocom55648.2025.11044715": "2027-01-01",
   "10.1145/3746027.3755399": "2026-12-08",
   "10.1109/radarconf2559087.2025.11204889": "2026-12-08",
-  "10.1109/radarconf2559087.2025.11204934": "2026-12-24",
+  "10.1109/radarconf2559087.2025.11204934": "2027-01-01",
   "10.1109/radarconf2559087.2025.11205040": "2026-12-08",
   "10.1109/radarconf2559087.2025.11205051": "2026-12-08",
   "10.1109/radarconf2559087.2025.11205096": "2026-12-08",
@@ -376,38 +349,38 @@
   "10.23919/eurad69232.2026.11747369": "2026-12-08",
   "10.1109/iros61738.2026.11776685": "2026-12-08",
   "10.1109/iros61738.2026.11776510": "2026-12-08",
-  "10.1109/tits.2026.3676634": "2026-12-24",
-  "10.1109/tii.2026.3751473": "2026-12-24",
-  "10.1109/lsp.2026.3682995": "2026-12-24",
-  "10.1109/tgrs.2026.3755102": "2026-12-24",
-  "10.1109/lgrs.2026.3744760": "2026-12-24",
-  "10.1109/tim.2026.3704268": "2026-12-24",
-  "10.1109/lsp.2026.3749568": "2026-12-24",
-  "10.1109/taes.2026.3750839": "2026-12-24",
-  "10.1109/taes.2026.3726923": "2026-12-24",
-  "10.1109/taes.2026.3750019": "2026-12-24",
-  "10.1109/ojemb.2024.3409086": "2026-12-24",
-  "10.1109/tiv.2024.3424942": "2026-12-24",
-  "10.1109/lmwt.2026.3720718": "2026-12-24",
-  "10.1109/trs.2026.3654820": "2026-12-24",
-  "10.1109/trs.2023.3343512": "2026-12-24",
-  "10.1109/trs.2024.3500857": "2026-12-24",
-  "10.1109/trs.2025.3638097": "2026-12-24",
-  "10.1109/trs.2025.3601306": "2026-12-24",
-  "10.1109/tap.2026.3717123": "2026-12-24",
-  "10.1109/tap.2026.3728220": "2026-12-24",
-  "10.1109/tap.2026.3737347": "2026-12-24",
-  "10.1109/tap.2026.3746013": "2026-12-24",
-  "10.1109/tap.2026.3729897": "2026-12-24",
-  "10.1109/tap.2026.3749014": "2026-12-24",
-  "10.1109/tvt.2026.3724182": "2026-12-24",
-  "10.1109/ojap.2026.3667295": "2026-12-24",
+  "10.1109/tits.2026.3676634": "2027-01-01",
+  "10.1109/tii.2026.3751473": "2027-01-01",
+  "10.1109/lsp.2026.3682995": "2027-01-01",
+  "10.1109/tgrs.2026.3755102": "2027-01-01",
+  "10.1109/lgrs.2026.3744760": "2027-01-01",
+  "10.1109/tim.2026.3704268": "2027-01-01",
+  "10.1109/lsp.2026.3749568": "2027-01-01",
+  "10.1109/taes.2026.3750839": "2027-01-01",
+  "10.1109/taes.2026.3726923": "2027-01-01",
+  "10.1109/taes.2026.3750019": "2027-01-01",
+  "10.1109/ojemb.2024.3409086": "2027-01-01",
+  "10.1109/tiv.2024.3424942": "2027-01-01",
+  "10.1109/lmwt.2026.3720718": "2027-01-01",
+  "10.1109/trs.2026.3654820": "2027-01-01",
+  "10.1109/trs.2023.3343512": "2027-01-01",
+  "10.1109/trs.2024.3500857": "2027-01-01",
+  "10.1109/trs.2025.3638097": "2027-01-01",
+  "10.1109/trs.2025.3601306": "2027-01-01",
+  "10.1109/tap.2026.3717123": "2027-01-01",
+  "10.1109/tap.2026.3728220": "2027-01-01",
+  "10.1109/tap.2026.3737347": "2027-01-01",
+  "10.1109/tap.2026.3746013": "2027-01-01",
+  "10.1109/tap.2026.3729897": "2027-01-01",
+  "10.1109/tap.2026.3749014": "2027-01-01",
+  "10.1109/tvt.2026.3724182": "2027-01-01",
+  "10.1109/ojap.2026.3667295": "2027-01-01",
   "10.1109/lwc.2026.3762842": "2026-12-11",
   "10.1109/tmc.2026.3762146": "2026-12-11",
   "10.1109/tap.2026.3755957": "2026-12-28",
   "10.1109/jiot.2026.3762866": "2026-12-12",
   "10.1109/lcomm.2026.3760858": "2026-12-29",
-  "10.1109/lawp.2026.3746525": "2026-12-24",
+  "10.1109/lawp.2026.3746525": "2027-01-01",
   "10.1109/tap.2026.3762244": "2026-12-25",
   "10.1109/tmc.2026.3764092": "2026-12-17",
   "10.1109/jiot.2026.3765121": "2026-12-27",
@@ -416,7 +389,6 @@
   "10.1109/jstars.2026.3763050": "2026-12-28",
   "10.1109/tmtt.2026.3758834": "2026-12-28",
   "10.1109/tmtt.2026.3763559": "2026-12-22",
-  "10.1109/tim.2026.3767320": "2026-12-24",
   "10.1109/jiot.2026.3767155": "2026-12-24",
   "10.1109/lawp.2026.3767686": "2026-12-25",
   "10.1109/jiot.2026.3767763": "2026-12-25",
@@ -432,9 +404,6 @@
   "10.1007/978-3-032-37490-5_35": "2026-12-28",
   "10.1007/978-3-032-37517-9_12": "2026-12-28",
   "10.1007/978-3-032-37517-9_20": "2026-12-28",
-  "10.1109/icassp48485.2024.10446234": "2026-12-28",
-  "10.1109/icassp48485.2024.10448323": "2026-12-28",
-  "10.1109/icassp48485.2024.10448405": "2026-12-28",
   "10.1109/icassp49660.2025.10888967": "2026-12-28",
   "10.1109/icassp49660.2025.10889247": "2026-12-28",
   "10.1109/icassp49660.2025.10890245": "2026-12-28",
@@ -444,7 +413,6 @@
   "10.1109/iccvw69036.2025.00524": "2026-12-28",
   "10.1109/iccvw69036.2025.00526": "2026-12-28",
   "10.1109/iccvw69036.2025.00528": "2026-12-28",
-  "10.1109/infocom52122.2024.10621296": "2026-12-28",
   "10.1109/infocom55648.2025.11044474": "2026-12-28",
   "10.1109/infocom55648.2025.11044619": "2026-12-28",
   "10.1109/infocom55648.2025.11044639": "2026-12-28",
@@ -457,15 +425,7 @@
   "10.1109/infocom59046.2026.11571580": "2026-12-28",
   "10.1109/infocomwkshps65812.2025.11152872": "2026-12-28",
   "10.1109/infocomwkshps65812.2025.11152883": "2026-12-28",
-  "10.1109/ipsn61024.2024.00035": "2026-12-28",
-  "10.1109/ipsn61024.2024.00046": "2026-12-28",
-  "10.1109/ipsn61024.2024.00054": "2026-12-28",
-  "10.1109/iros58592.2024.10802419": "2026-12-28",
   "10.1109/iros60139.2025.11246786": "2026-12-28",
-  "10.1145/3636534.3690679": "2026-12-28",
-  "10.1145/3636534.3698860": "2026-12-28",
-  "10.1145/3643832.3661889": "2026-12-28",
-  "10.1145/3666025.3699331": "2026-12-28",
   "10.1145/3680207.3723461": "2026-12-28",
   "10.1145/3680207.3765268": "2026-12-28",
   "10.1145/3711875.3729162": "2026-12-28",
@@ -479,7 +439,10 @@
   "10.1109/jiot.2026.3769044": "2026-12-30",
   "10.1109/jsen.2026.3766943": "2026-12-30",
   "10.1109/taes.2026.3768754": "2026-12-30",
-  "10.1109/jsen.2026.3765695": "2026-12-31"
+  "10.1109/jsen.2026.3765695": "2026-12-31",
+  "10.1109/jiot.2026.3769286": "2027-01-01",
+  "10.1109/jiot.2026.3769229": "2027-01-01",
+  "10.1109/jas.2026.125798": "2027-01-01"
  },
  "ieee_xplore_checked": null,
  "ieee_swept_ids": [
@@ -692,7 +655,7 @@
   "S97130795",
   "S98183460"
  ],
- "crossref_created": "2026-12-31",
+ "crossref_created": "2027-01-01",
  "crossref_version": 2,
  "papers": [
   {
@@ -12451,32 +12414,6 @@
    "pose": false
   },
   {
-   "id": "arxiv:2512.24923",
-   "title": "No Vision, No Wearables: 5G-based 2D Human Pose Recognition with Integrated Sensing and Communications",
-   "authors": [
-    "Haojin Li",
-    "Dongzhe Li",
-    "Anbang Zhang",
-    "Wenqi Zhang",
-    "Chen Sun",
-    "Haijun Zhang"
-   ],
-   "abstract": "With the increasing maturity of contactless human pose recognition (HPR) technology, indoor interactive applications have raised higher demands for natural, controller-free interaction methods. However, current mainstream HPR solutions relying on vision or radio-frequency (RF) (including WiFi, radar) still face various challenges in practical deployment, such as privacy concerns, susceptibility to occlusion, dedicated equipment and functions, and limited sensing resolution and range. 5G-based integrated sensing and communication (ISAC) technology, by merging communication and sensing functions, offers a new approach to address these challenges in contactless HPR. We propose a practical 5G-based ISAC system capable of inferring 2D HPR from uplink sounding reference signals (SRS). Specifically, rich features are extracted from multiple domains and employ an encoder to achieve unified alignment and representation in a latent space. Subsequently, low-dimensional features are fused to output the human pose state. Experimental results demonstrate that in typical indoor environments, our proposed 5G-based ISAC HPR system significantly outperforms current mainstream baseline solutions in HPR performance, providing a solid technical foundation for universal human-computer interaction.",
-   "published": "2025-12-31",
-   "date_q": 3,
-   "venue": null,
-   "dois": [
-    "10.48550/arxiv.2512.24923"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2512.24923v1",
-    "PDF": "https://arxiv.org/pdf/2512.24923v1"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "preprint",
-   "pose": true
-  },
-  {
    "id": "10.1109/tmc.2025.3649493",
    "title": "mm-ARnet: Exploring Millimeter Wave Radar Point Clouds for Human Action Recognition",
    "authors": [
@@ -20584,32 +20521,6 @@
    "pose": true
   },
   {
-   "id": "10.1145/3696409.3700254",
-   "title": "IdentityKD: Identity-wise Cross-modal Knowledge Distillation for Person Recognition via mmWave Radar Sensors",
-   "authors": [
-    "Liqun Shan",
-    "Rujun Zhang",
-    "Sai Venkatesh Chilukoti",
-    "Xingli Zhang",
-    "Insup Lee",
-    "Xiali Hei"
-   ],
-   "abstract": "Recent advancements in person recognition have raised concerns about identity privacy leaks. Gait recognition through millimeterwave radar provides a privacy-centric method. However, it is challenged by lower accuracy due to the sparse data these sensors capture. We are the first to investigate a cross-modal method, Iden-tityKD, to enhance gait-based person recognition with the assistance of facial data. IdentityKD involves a training process using both gait and facial data, while the inference stage is conducted exclusively with gait data. To effectively transfer facial knowledge to the gait model, we create a composite feature representation using contrastive learning. This method integrates facial and gait features into a unified embedding that captures the unique identityspecific information from both modalities. We employ two distinct contrastive learning losses. One minimizes the distance between embeddings of data pairs from the same person, enhancing intraclass compactness, while the other maximizes the distance between embeddings of data pairs from different individuals, improving inter-class separability. Additionally, we use an identity-wise distillation strategy, which tailors the training process for each individual, ensuring that the model learns to distinguish between different identities more effectively. Our experiments on a dataset of 36 subjects, each providing over 5000 face-gait pairs, demonstrate that IdentityKD improves identity recognition accuracy by 6.5% compared to baseline methods.",
-   "published": "2024-12-28",
-   "date_q": 3,
-   "venue": "ACM MM",
-   "dois": [
-    "10.1145/3696409.3700254"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3696409.3700254"
-   },
-   "conf": "ACM MM 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
    "id": "10.1109/jsen.2024.3510572",
    "title": "User Identification Under the Collaborative Auto-Calibration of Multi-mmWave Radars",
    "authors": [
@@ -20886,29 +20797,6 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3636534.3697439",
-   "title": "Gait Speed Estimation from Millimeter-Wave Wireless Sensing",
-   "authors": [
-    "Zhuangzhuang Gu",
-    "Hem Regmi",
-    "Sanjib Sur"
-   ],
-   "abstract": "Gait speed is an important indicator of human health. Monitoring patients' gait speed can help doctors assess the recovery process, but traditional clinician observation fails to track in home scenarios. Compared to vision-based and wearable approaches, radio frequency signals offer an easily deployable and light free solution protecting user privacy in home scenarios. Therefore, we proposed a millimeter-wave (mmWave) system to accurately extract walking periods from collected trials and calculate gait speeds. To evaluate the robustness and reliability of our system and determine the optimal mounting position, we collected data from 5 volunteers with normal walking speeds and imitated various abnormal gait patterns and walking speeds. The results show that the mmWave device mounted near the ground outperforms across all volunteers than the one mounted near the ceiling, achieving an average estimation error of 0.02 m/s in abnormal gait evaluations.",
-   "published": "2024-12-04",
-   "date_q": 3,
-   "venue": "MobiCom",
-   "dois": [
-    "10.1145/3636534.3697439"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3636534.3697439"
-   },
-   "conf": "MobiCom 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
    "pose": false
   },
   {
@@ -21412,59 +21300,6 @@
    "pose": true
   },
   {
-   "id": "10.1145/3666025.3699352",
-   "title": "BSENSE: In-vehicle Child Detection and Vital Sign Monitoring with a Single mmWave Radar and Synthetic Reflectors",
-   "authors": [
-    "Mingyue Tang",
-    "Pranshu Teckchandani",
-    "Jizheng He",
-    "Hanbo Guo",
-    "Elahe Soltanaghai"
-   ],
-   "abstract": "Recent regulations on monitoring infants and children in vehicle cabins have spurred interest in using Millimeter-wave (mmWave) radars due to their reliability in various lighting conditions and privacy benefits. However, existing radar-based vital sign detection solutions fail in car settings with abundant occlusions or closely-seated multi-person scenarios. To resolve these limitations, we introduce BSENSE, a joint occupancy and vital sign monitoring system using a single radar that is robust to occlusion and varying seating arrangements and number of occupants in vehicle cabins. BSENSE incorporates synthetic wireless reflectors positioned in car corners to redirect radar signals toward blind spots, enabling Non-Line-of-Sight (NLoS) vital sign detection while maintaining sensing performance in Line-of-Sight (LoS) areas. The proposed system employs a hybrid architecture combining signal processing and a deep learning pipeline that can detect the car seating layout and jointly learn occupied seats and signatures of breathing to distinguish adults from children and infants, and monitor their vital signs over time. Our extensive evaluations with 120,000 radar data points, 400 different experimental scenarios, a mix of 10 adults, 5 children of age 1--11, and two programmable infant and child simulators demonstrate BSENSE's capability in child detection with over 97% accuracy and estimating their breathing rate within 6 BPM error, even in multi-person and NLoS scenarios, and across different car models.",
-   "published": "2024-11-04",
-   "date_q": 3,
-   "venue": "SenSys",
-   "dois": [
-    "10.1145/3666025.3699352"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3666025.3699352"
-   },
-   "conf": "SenSys 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3666025.3699340",
-   "title": "Mission: mmWave Radar Person Identification with RGB Cameras",
-   "authors": [
-    "Ruofeng Liu",
-    "Tianshun Yao",
-    "Ruili Shi",
-    "Luoyu Mei",
-    "Shuai Wang",
-    "Zhimeng Yin",
-    "Wenchao Jiang",
-    "Shuai Wang"
-   ],
-   "abstract": "This paper presents Mission, the first-of-this-kind cross-modal reidentification (ReID) design for mmWave Radar and RGB cameras. Given a person of interest detected by Radar in camera-restricted scenarios, Mission can identify the image of the person from cameras that are ubiquitously deployed in camera-allowed areas. We envision that cross Vison-RF ReID can significantly enrich mmWave human sensing with a wide spectrum of applications in security surveillance, tracking, and personalized services. Technically, we introduce a novel method for cross-modal similarity estimation that exploits inherent synergies between fine-grained 2D images and coarse-grained 3D Radar point clouds to effectively overcome their modal discrepancy. Through extensive experiments, we demonstrated that our proposed system can achieve 85% top-1 accuracy and 90% top-5 accuracy among 58 volunteers.",
-   "published": "2024-11-04",
-   "date_q": 3,
-   "venue": "SenSys",
-   "dois": [
-    "10.1145/3666025.3699340"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3666025.3699340"
-   },
-   "conf": "SenSys 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
    "id": "arxiv:2401.17949",
    "title": "An IoT system for smart building combining multiple mmWave FMCW radars applied to people counting",
    "authors": [
@@ -21691,57 +21526,6 @@
    "pose": false
   },
   {
-   "id": "10.1109/iros58592.2024.10801756",
-   "title": "A Hybrid Human Tracking System using UWB Sensors and Monocular Visual Data Fusion for Human Following Robots",
-   "authors": [
-    "Dingzhi Zhang",
-    "Lukas Birner",
-    "Felix Pancheri",
-    "Christoph Rehekampff",
-    "Darius Burschka",
-    "Tim C. Lueth"
-   ],
-   "abstract": "The ability to follow people can benefit the human-robot interaction of mobile robots. This work proposes a hybrid human tracking system for human following robots, integrating sensor fusion of Ultra-Wideband (UWB) and monocular visual positioning to enhance tracking accuracy and precision. At the same time, UWB and the visual positioning system can operate independently, thereby creating a redundancy in the system. Based on our previous study of UWB-positioning, this article elaborates on a visual positioning system that employs human detection using a pre-trained Convolutional Neural Network (CNN), coupled with data fusion process based on experimental assessments. The hybrid human tracking system achieves a 2D Euclidean accuracy RMS of 7.4 cm, demonstrating sufficient accuracy for human following and improving the following performance in real-world experiments compared to our previous study.",
-   "published": "2024-10-14",
-   "date_q": 3,
-   "venue": "IROS",
-   "dois": [
-    "10.1109/iros58592.2024.10801756"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/iros58592.2024.10801756"
-   },
-   "conf": "IROS 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/iros58592.2024.10802419",
-   "title": "Tightly Coupled Passive UWB Localization for Low-density Anchor Networks",
-   "authors": [
-    "Nushen M. Senevirathna",
-    "Oscar De Silva",
-    "George K. I. Mann",
-    "Raymond G. Gosine"
-   ],
-   "abstract": "This study investigates the effectiveness of a passive tightly coupled ultra-wideband (UWB) based inertial navigation system for indoor positioning of mobile platforms. Unlike conventional methods that rely on time difference of arrival (TDOA) or two-way ranging (TWR) measurements, the proposed approach utilizes local reception timestamps directly. An error state Kalman filter with right quaternion error definition is used in the state estimation process. Evaluation is performed first in a Matlab simulation environment and then, using a dataset acquired by flying a quadcopter while monitored by a motion capture system. Timestamp measurements were acquired using custom firmware flashed onto Decawave DWM 1000-DEV hardware. Our findings demonstrate that the proposed system outperforms traditional TDOA methods, providing accurate measurements even in the presence of communication interruptions, with as few as one anchor.",
-   "published": "2024-10-14",
-   "venue": "IROS",
-   "conf": "IROS 2024",
-   "dois": [
-    "10.1109/iros58592.2024.10802419"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/iros58592.2024.10802419"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true,
-   "date_checked": true,
-   "date_q": 3
-  },
-  {
    "id": "10.1109/tgrs.2024.3476127",
    "title": "Robust Lidar-Radar Composite Cloud Boundary Detection Method With Rainfall Pixels Removal",
    "authors": [
@@ -21929,64 +21713,6 @@
    "pose": true
   },
   {
-   "id": "arxiv:2410.12806",
-   "title": "Interpretable Rule-Based System for Radar-Based Gesture Sensing: Enhancing Transparency and Personalization in AI",
-   "authors": [
-    "Sarah Seifi",
-    "Tobias Sukianto",
-    "Cecilia Carbonelli",
-    "Lorenzo Servadei",
-    "Robert Wille"
-   ],
-   "abstract": "The increasing demand in artificial intelligence (AI) for models that are both effective and explainable is critical in domains where safety and trust are paramount. In this study, we introduce MIRA, a transparent and interpretable multi-class rule-based algorithm tailored for radar-based gesture detection. Addressing the critical need for understandable AI, MIRA enhances user trust by providing insight into its decision-making process. We showcase the system's adaptability through personalized rule sets that calibrate to individual user behavior, offering a user-centric AI experience. Alongside presenting a novel multi-class classification architecture, we share an extensive frequency-modulated continuous wave radar gesture dataset and evidence of the superior interpretability of our system through comparative analyses. Our research underscores MIRA's ability to deliver both high interpretability and performance and emphasizes the potential for broader adoption of interpretable AI in safety-critical applications.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734943",
-    "10.48550/arxiv.2410.12806"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2410.12806v1",
-    "PDF": "https://arxiv.org/pdf/2410.12806v1",
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734943"
-   },
-   "note": "Accepted at the 21st European Radar Conference, 4 pages, 2 figure",
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "EuRAD 2024",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "arxiv:2406.13464",
-   "title": "An Efficient yet High-Performance Method for Precise Radar-Based Imaging of Human Hand Poses",
-   "authors": [
-    "Johanna Br\u00e4unig",
-    "Vanessa Wirth",
-    "Marc Stamminger",
-    "Ingrid Ullmann",
-    "Martin Vossiek"
-   ],
-   "abstract": "Contactless hand pose estimation requires sensors that provide precise spatial information and low computational complexity for real-time processing. Unlike vision-based systems, radar offers lighting independence and direct motion assessments. Yet, there is limited research balancing real-time constraints, suitable frame rates for motion evaluations, and the need for precise 3D data. To address this, we extend the ultra-efficient two-tone hand imaging method from our prior work to a three-tone approach. Maintaining high frame rates and real-time constraints, this approach significantly enhances reconstruction accuracy and precision. We assess these measures by evaluating reconstruction results for different hand poses obtained by an imaging radar. Accuracy is assessed against ground truth from a spatially calibrated photogrammetry setup, while precision is measured using 3D-printed hand poses. The results emphasize the method's great potential for future radar-based hand sensing.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734919",
-    "10.48550/arxiv.2406.13464"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2406.13464v1",
-    "PDF": "https://arxiv.org/pdf/2406.13464v1",
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734919"
-   },
-   "note": "Accepted at European Microwave Week (EuMW 2024) to the topic \"R28 Human Activity Monitoring, including Gesture Recogniti",
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "EuRAD 2024",
-   "tab": "conf",
-   "pose": true
-  },
-  {
    "id": "10.1109/trs.2024.3467549",
    "title": "CFAR Compressed Detection in Heavy-Cluttered Indoor Environments Using IR-UWB Radar: New Experimentally Supported Results",
    "authors": [
@@ -22009,250 +21735,6 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734868",
-   "title": "Person identification based on mm-wave radars",
-   "authors": [
-    "S. Hamed Javadi",
-    "Lars Keuninckx",
-    "Hans Cappelle",
-    "Thomas Gielen"
-   ],
-   "abstract": "Well-known approaches to person identification (PID) from afar are based on face recognition or gate detection using a camera. The former is privacy-violating while both suffer from camera poor performance in low/intense light and harsh weather conditions. Mm-wave radars, on the other hand, are proven to be a privacy-friendly robust solution in many applications, including object detection/classification. In this paper, we propose two approaches to radar-based PID using micro-Doppler (MD) analysis and inverse synthetic aperture radar (ISAR). The proposed approaches are evaluated in PID within a family of five members. The results show the great potential of the mm-wave technology in PID applications.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734868"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734868"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734895",
-   "title": "Heart Signal Sensing Using Millimeter-Wave OFDM Waveform in FutureG Communications Systems",
-   "authors": [
-    "Khaldoon Ishmael",
-    "Euodia Lan",
-    "Richard Ordonez",
-    "Yao Zheng",
-    "Victor Lubecke",
-    "Olga Bori\u0107-Lubecke"
-   ],
-   "abstract": "Future generation (FutureG) wireless communication systems are envisioned to explore the copious bandwidth at millimeter-wave bands with integrated joint communications and sensing (JCAS) to enhance network performance and augment human capabilities. The Channel State Information (CSI) provided through the channel estimation process enables the capture of fine-grained information on scatterers in the environment to discern minute physiological motion, such as heartbeat. This work presents the first heart signal detection via CSI from a millimeter-wave Orthogonal Frequency-Division Multiplexing (OFDM) waveform. Trade-offs between using CSI amplitude and phase and the impact of frequency diversity are analyzed theoretically and confirmed experimentally using a 28 GHz OFDM communications system. Heart rates were successfully detected for three human subjects within 6% of photoplethysmography (PPG) reference, with clear benefits of frequency diversity among OFDM subcarriers.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734895"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734895"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734896",
-   "title": "An Uncertainty Aware Semi-Supervised Federated Learning Framework for Radar-based Hand Gesture Recognition",
-   "authors": [
-    "Tobias Sukianto",
-    "Matthias Wagner",
-    "Sarah Seifi",
-    "Cecilia Carbonelli",
-    "Mario Huemer"
-   ],
-   "abstract": "Neural network-based (NN) radar gesture recognition sensors are operated in different domains. The NNs can be trained in a centralized fashion, by using datasets from different individuals and environments. Centralized training faces challenges, such as the risk of data privacy leakage. Federated learning (FL) is a distributed optimization field where data collection, processing, and training of the NN are carried out across multiple clients. A common assumption in FL is that all clients can access ground truth labels. In realistic scenarios, the clients possess partially labeled data, or only a fraction of clients has labeled data. The challenge is known as semi-supervised federated learning (SSFL). For SSFL, one issue is the dependence on the quality of the unlabeled data. In this work, we present a radar-based SSFL framework based on probabilistic pseudo-labeling. It is shown that our framework counteracts poor quality data in the unlabeled dataset during training in gesture sensing.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734896"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734896"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734900",
-   "title": "Low-Complexity Gesture Recognition based on FMCW Radar",
-   "authors": [
-    "Yanhua Zhao",
-    "Vladica Sark",
-    "Milos Krstic",
-    "Eckhard Grass"
-   ],
-   "abstract": "In recent years, mmWave radar-related applications have attracted a lot of attention. Radar-based gesture recognition plays an essential role among them. This paper describes how to create datasets from radar data and presents several recognition pipelines. In addition, this paper focuses on comparing the advantages, disadvantages and differences between Principal Component Analysis (PCA) and Convolutional Neural Networks (CNN) in extracting features from datasets. The experimental results show that combining PCA with a Random Forest classifier can obtain up to 99.5% accuracy, which is comparable to CNN models. The proposed combination also has lower complexity and shorter runtime than the CNN model in the prediction phase. This would benefit real-time systems for gesture recognition.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734900"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734900"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734901",
-   "title": "Quantitative Assessment of People Tracking with FMCW MIMO Radar",
-   "authors": [
-    "Dingyang Wang",
-    "Francesco Fioranelli",
-    "Alexander Yarovoy"
-   ],
-   "abstract": "In this paper the problem of tracking multiple people in an indoor environment is formulated and analyzed with the usage of a Multiple Input Multiple Output (MIMO) Frequency Modulated Continuous Wave (FMCW) radar. The objective is to evaluate the performance of FMCW MIMO radar with relatively limited bandwidth for accurately tracking single and multiple individuals in various scenarios. Three different tracking approaches are compared and quantitatively analyzed with single and multi-target scenarios. As the angular resolution is significant for distinguishing multiple targets, the effect of the number of MIMO channels used is compared among different trackers. The performance is analyzed by metrics of distance error and cardinality error in track association/assignment.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734901"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734901"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734902",
-   "title": "Optimized Data Transmission for Radar-Based Edge-Cloud Human Activity Recognition via Quantization",
-   "authors": [
-    "Victor Tuytte",
-    "Arash Heidari",
-    "Lorin Werthen-Brabants",
-    "Tom Dhaene",
-    "Ivo Couckuyt"
-   ],
-   "abstract": "Radar systems offer a privacy-preserving approach to human activity recognition, leveraging Deep Neural Networks (DNNs) for effective data processing. However, the scalability of large DNNs becomes challenging when handling multiple radar streams simultaneously, such as monitoring several rooms in a hospital. A viable solution, the Split Bidirectional Recurrent Neural Network (Split BiRNN) for Human Activity Recognition, addresses this issue by dividing data processing between on-premise (low-power, low-cost devices) and off-premise (higher performance devices) components. This paper delves into the optimization of data transmission between these two components, considering the significant battery consumption of edge devices due to data transmission. Through quantization techniques, the paper explores the reduction of data size while maintaining accuracy levels. Results indicate that quantization to 2 or 1 bits is feasible, with minimal accuracy loss of 0.21% and 1.12%, respectively.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734902"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734902"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734929",
-   "title": "FMCW Radar Signal Processing Pipeline for Aircraft Marshalling Signals Classification",
-   "authors": [
-    "Jim Vermunt",
-    "Federico Corradi"
-   ],
-   "abstract": "We present a methodology for obtaining a low memory and low computational load for a radar signal processing pipeline of a Frequency-Modulated Continuous-Wave (FMCW) radar tailored to embedded systems. Our analysis covers the entire radar signal processing pipeline, including radar signal conditioning, feature extraction, and neural network models, including pruning and quantization. We focus on a complex dataset of aircraft marshalling signals captured from an ultra-low-power, single-input, single-output (SISO) FMCW radar. With our methodology, we achieve a new state-of-the-art classification accuracy of 71.4%, marking a significant improvement of over six percentage points while maintaining a reduced memory footprint and minimal computing requirements. This advancement contributes to developing efficient radar signal processing systems for resource-constrained applications and represents a crucial step toward realizing highly efficient and accurate radar-based gesture recognition systems.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734929"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734929"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734939",
-   "title": "Optimizing Memory Footprint for Radar-Based Human Activity Recognition on Resource-Constrained Devices",
-   "authors": [
-    "Arash Heidari",
-    "Lorin Werthen-Brabants",
-    "Tom Dhaene",
-    "Ivo Couckuyt"
-   ],
-   "abstract": "Human activity recognition is useful for tasks like patient fall detection. While radar offers privacy-preserving sensing, deploying predictive networks on edge devices faces challenges due to their memory requirements. Previous attempts to address this through hyperparameter tuning often lead to unwanted accuracy decline. On the other hand, pruning is used to reduce memory requirements of deep neural networks, but its effectiveness is limited for compact neural networks such as the Split BiRNN. The Split BiRNN architecture segregates the forward and backward computations across different components enabling quick initial predictions on the edge device and a refined prediction executed in the cloud. Our study enhances a prominent pruning algorithm to reduce memory requirements, making both models more compact. This not only reduces hardware costs but also enhances evaluation speed. Our findings suggest that pruning can sufficiently compact the network while maintaining its accuracy.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734939"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734939"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734950",
-   "title": "In-Cabin Detection, Localization and Classification based on mmWave Radar with TinyML",
-   "authors": [
-    "Zhifei Wang",
-    "Yige Cheng",
-    "Hui Peng",
-    "Huiqiang Zhou",
-    "Zheng Wang",
-    "Hongquan Liu"
-   ],
-   "abstract": "This paper presents a real-time in-cabin detection, localization, and classification solution with a millimeter-wave (mmWave) radar system-on-chip (SoC), Calterah CAL60S344-AE, enabled by tiny machine learning (TinyML). The beam-range-Doppler (BRD) features are proposed to alleviate the impact of interference and facilitate adults and infants classification. We develop two lightweight convolutional neural networks (CNNs) with label-smoothing techniques to overcome noisy labels and augment model generality. Extensive experiments show that the implementation can achieve over 96% accuracy for detection and over 90% accuracy for localization and classification in the worst case, with only 76 KB model size and around 44 ms inference time. Comparative analyses also underscore the importance of model generality and robustness for real-world applications, and demonstrate that satisfactory performance can be attained even by using a simple CNN model.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734950"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734950"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.23919/eurad61604.2024.10734953",
-   "title": "Outdoor Group Counting Based on Micro-Doppler Signatures Obtained with a 77GHz FMCW Radar",
-   "authors": [
-    "Dejvi Cakoni",
-    "Laurent Storrer",
-    "Bruno Cornelis",
-    "Philippe De Doncker",
-    "Fran\u00e7ois Horlin"
-   ],
-   "abstract": "In numerous mass gathering settings along with daily commutes, maintaining an accurate count of individuals is imperative. Radar systems, known for their cost-effectiveness and low energy consumption, facilitate discreet monitoring across various applications. In this work, data was collected via a 77GHz frequency-modulated continuous wave radar (FMCW) in an outdoor pedestrian street. We leverage the unique gait model of each individual, which results in a distinct instantaneous velocity pattern as a function of time to be able to count people. Therefore, we analyze and process our data in the time-frequency domain to generate the so called micro-Doppler signatures (MDS). Then, these MDS are fed to a Convolutional Neural Network (CNN) to classify groups of different sizes. Furthermore, due to the lack of significant amount of data, the CNN was firstly trained with synthetic data and later on with the measurement data, to increase the system performance. The proposed system overcomes the limitations of existing camera-based people counting techniques such as being affected by lighting conditions and distinctly from other radar related work, targets an outdoor scenario.",
-   "published": "2024-09-25",
-   "date_q": 3,
-   "venue": "EuRAD",
-   "dois": [
-    "10.23919/eurad61604.2024.10734953"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.23919/eurad61604.2024.10734953"
-   },
-   "conf": "EuRAD 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
    "pose": false
   },
   {
@@ -22832,34 +22314,6 @@
    "pose": false
   },
   {
-   "id": "10.1145/3678577",
-   "title": "mP-Gait: Fine-grained Parkinson's Disease Gait Impairment Assessment with Robust Feature Analysis",
-   "authors": [
-    "W.C. Zhang",
-    "Haipeng Dai",
-    "Dongyu Xia",
-    "Yang Pan",
-    "Zeshui Li",
-    "Wei Wang",
-    "Zhen Li",
-    "Lei Wang",
-    "Guihai Chen"
-   ],
-   "abstract": "Patients with Parkinson's disease (PD) often show gait impairments including shuffling gait, festination, and lack of arm and leg coordination. Quantitative gait analysis can provide valuable insights for PD diagnosis and monitoring. Prior work has utilized 3D motion capture, foot pressure sensors, IMUs, etc. to assess the severity of gait impairment in PD patients These sensors, despite their high precision, are often expensive and cumbersome to wear which makes them not the best option for long-term monitoring and naturalistic deployment settings. In this paper, we introduce mP-Gait, a millimeter-wave (mmWave) radar-based system designed to detect the gait features in PD patients and predict the severity of their gait impairment. Leveraging the high frequency and wide bandwidth of mmWave radar signals, mP-Gait is able to capture high-resolution reflected signals from different body parts during walking. We develop a pipeline to detect walking, extract gait features using signal analysis methods, and predict patients' UPDRS-III gait scores with a machine learning model. As gait features from PD patients with gait impairment are correctly and robustly extracted, mP-Gait is able to observe the fine-grained gait impairment severity fluctuation caused by medication response. To evaluate mP-Gait, we collected gait features from 144 participants (with UPDRS-III gait scores between 0 and 2) containing over 4000 gait cycles. Our results show that mP-Gait can achieve a mean absolute error of 0.379 points in predicting UPDRS-III gait scores.",
-   "published": "2024-08-22",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3678577"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3678577"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
    "id": "10.1109/tmtt.2024.3439566",
    "title": "Authors\u2019 Reply to \u201cComments on \u2018A Novel Rotary FMCW Radar for Omnidirectional Multi-Person Localization and Vital Signs Detection\u201d\u2019",
    "authors": [
@@ -23292,31 +22746,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false
-  },
-  {
-   "id": "10.1109/ipsn61024.2024.00046",
-   "title": "Poster Abstract: Adaptive Chirps Domain Window Order of MM-Wave Radar for UAV Motion Capture",
-   "authors": [
-    "Yan Zhuo",
-    "Han Li",
-    "Chenlong Wang",
-    "Xinlei Chen"
-   ],
-   "abstract": "Accurate motion capture of aerial robots in 3D is a key enabler for autonomous operation. Recently, some research considers using MM-Wave radar sensors for drone motion capture. However, due to the high noise and difficulty in capturing the center of an object in MM-Wave radar, the existing traditional methods have achieved unsatisfactory results. We develop a novel adaptive chirps domain window order method for MM-Wave radar data and customize a neural network architecture.",
-   "published": "2024-07-03",
-   "venue": "IPSN",
-   "conf": "IPSN 2024",
-   "dois": [
-    "10.1109/ipsn61024.2024.00046"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00046"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true,
-   "date_checked": true,
-   "date_q": 2
   },
   {
    "id": "10.1109/jiot.2024.3422251",
@@ -23843,32 +23272,6 @@
    "pose": false
   },
   {
-   "id": "10.1109/infocom52122.2024.10621296",
-   "title": "Talk2Radar: Talking to mmWave Radars via Smartphone Speaker",
-   "authors": [
-    "Kaiyan Cui",
-    "Leming Shen",
-    "Yuanqing Zheng",
-    "Fu Xiao",
-    "Jinsong Han"
-   ],
-   "abstract": "Integrated Sensing and Communication (ISAC) is gaining a tremendous amount of attention from both academia and industry. Recent work has brought communication capability to sensing-oriented mmWave radars, enabling more innovative applications. These solutions, however, either require hardware modifications or suffer from limited data rates. This paper presents Talk2Radar, which builds a faster communication channel between smartphone speakers and mmWave radars, without any hardware modification to either commodity smartphones or off-the-shelf radars. In Talk2Radar, a smartphone speaker sends messages by playing carefully designed sounds. A mmWave radar acting as a data receiver captures the emitted sounds by detecting the sound-induced smartphone vibrations, and then decodes the messages. Talk2Radar characterizes smartphone speakers for speaker-to-mmWave radar communication and addresses a series of technical challenges, including modulation and demodulation of extremely weak sound-induced vibrations, multi-speaker concurrent communication and human motion suppression. We implement and evaluate Talk2Radar in various practical settings. Experimental results show that Talk2Radar can achieve a data rate of up to 400bps with an average BER of less than 5%, outperforming the state-of-the-art by approximately 33\u00d7.",
-   "published": "2024-05-20",
-   "venue": "INFOCOM",
-   "conf": "INFOCOM 2024",
-   "dois": [
-    "10.1109/infocom52122.2024.10621296"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/infocom52122.2024.10621296"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false,
-   "date_checked": true,
-   "date_q": 3
-  },
-  {
    "id": "10.1109/tmc.2024.3402356",
    "title": "Rodar: Robust Gesture Recognition Based on mmWave Radar Under Human Activity Interference",
    "authors": [
@@ -23973,33 +23376,6 @@
    "pose": false
   },
   {
-   "id": "arxiv:2309.11957",
-   "title": "Continuous Multi-user Activity Tracking via Room-Scale mmWave Sensing",
-   "authors": [
-    "Argha Sen",
-    "Anirban Das",
-    "Swadhin Pradhan",
-    "Sandip Chakraborty"
-   ],
-   "abstract": "Continuous detection of human activities and presence is essential for developing a pervasive interactive smart space. Existing literature lacks robust wireless sensing mechanisms capable of continuously monitoring multiple users' activities without prior knowledge of the environment. Developing such a mechanism requires simultaneous localization and tracking of multiple subjects. In addition, it requires identifying their activities at various scales, some being macro-scale activities like walking, squats, etc., while others are micro-scale activities like typing or sitting, etc. In this paper, we develop a holistic system called MARS using a single Commercial off the-shelf (COTS) Millimeter Wave (mmWave) radar, which employs an intelligent model to sense both macro and micro activities. In addition, it uses a dynamic spatial time sharing approach to sense different subjects simultaneously. A thorough evaluation of MARS shows that it can infer activities continuously with a weighted F1-Score of > 94% and an average response time of approx 2 sec, with 5 subjects and 19 different activities.",
-   "published": "2024-05-13",
-   "date_q": 3,
-   "venue": "IPSN",
-   "dois": [
-    "10.1109/ipsn61024.2024.00018",
-    "10.48550/arxiv.2309.11957"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2309.11957v1",
-    "PDF": "https://arxiv.org/pdf/2309.11957v1",
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00018"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "IPSN 2024",
-   "tab": "conf",
-   "pose": false
-  },
-  {
    "id": "10.1109/lawp.2024.3399752",
    "title": "Sparse Array Optimization Based on Double-Deck ADMM for Near-Field MMW 3-D Reconstruction of Human Bodies",
    "authors": [
@@ -24024,56 +23400,6 @@
    "pose": false
   },
   {
-   "id": "10.1109/ipsn61024.2024.00035",
-   "title": "Demo Abstract: MARS -An mmWave-based Multi-user Activity Tracking Solution",
-   "authors": [
-    "Argha Sen",
-    "Anirban Das",
-    "Swadhin Pradhan",
-    "Sandip Chakraborty"
-   ],
-   "abstract": "Developing robust wireless sensing mechanisms for continuously monitoring human activities and presence is crucial for creating pervasive interactive intelligent spaces. The existing literature lacks solutions that continuously monitor multiple users\u2019 activities without prior knowledge of the environment. This requires simultaneous localization and tracking of multiple subjects and identifying their activities at various scales, including macro-scale activities like walking and squats and micro-scale activities like typing or sitting. In this demo, we present MARS , a holistic system using a single off-the-shelf mmWave radar. MARS employs an intelligent model to sense both macro and micro activities and uses a dynamic spatial time-sharing approach to sense different subjects simultaneously. Our thorough evaluation demonstrates that MARS can continuously infer activities with over 93% accuracy and an average response time of approximately 2 seconds, even with five subjects performing 19 different activities.",
-   "published": "2024-05-13",
-   "venue": "IPSN",
-   "conf": "IPSN 2024",
-   "dois": [
-    "10.1109/ipsn61024.2024.00035"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00035"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false,
-   "date_checked": true,
-   "date_q": 3
-  },
-  {
-   "id": "10.1109/ipsn61024.2024.00054",
-   "title": "Poster Abstract: Enhancing Human Motion Sensing with synthesized Millimeter-Waves",
-   "authors": [
-    "Xiaotong Zhang",
-    "Kun Wang",
-    "Zhenjiang Li",
-    "Jin Zhang"
-   ],
-   "abstract": "This poster introduces SynMotion, a novel mmWave-based human motion sensing system addressing the scarcity of training datasets. By synthesizing mmWave signals using existing vision-based human motion datasets, this system overcomes the challenge of collecting and labeling mmWave data, facilitating wider adoption of mmWave technology for applications like activity recognition, skeleton tracking and radar placement recommendation.",
-   "published": "2024-05-13",
-   "venue": "IPSN",
-   "conf": "IPSN 2024",
-   "dois": [
-    "10.1109/ipsn61024.2024.00054"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/ipsn61024.2024.00054"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true,
-   "date_checked": true,
-   "date_q": 3
-  },
-  {
    "id": "10.1109/trs.2024.3398127",
    "title": "Corruption Robustness Analysis of Radar Micro-Doppler Classification for Human Activity Recognition",
    "authors": [
@@ -24096,256 +23422,6 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "arxiv:2402.19124",
-   "title": "Analysis of Processing Pipelines for Indoor Human Tracking using FMCW radar",
-   "authors": [
-    "Dingyang Wang",
-    "Francesco Fioranelli",
-    "Alexander Yarovoy"
-   ],
-   "abstract": "In this paper, the problem of formulating effective processing pipelines for indoor human tracking is investigated, with the usage of a Multiple Input Multiple Output (MIMO) Frequency Modulated Continuous Wave (FMCW) radar. Specifically, two processing pipelines starting with detections on the Range-Azimuth (RA) maps and the Range-Doppler (RD) maps are formulated and compared, together with subsequent clustering and tracking algorithms and their relevant parameters. Experimental results are presented to validate and assess both pipelines, using a 24 GHz commercial radar platform with 250 MHz bandwidth and 15 virtual channels. Scenarios where 1 and 2 people move in an indoor environment are considered, and the influence of the number of virtual channels and detectors' parameters is discussed. The characteristics and limitations of both pipelines are presented, with the approach based on detections on RA maps showing in general more robust results.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548911",
-    "10.48550/arxiv.2402.19124"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2402.19124v2",
-    "PDF": "https://arxiv.org/pdf/2402.19124v2",
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548911"
-   },
-   "note": "Accepted for presentation at IEEE RadarConf'24, Denver, USA",
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "RadarConf 2024",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10548702",
-   "title": "A Millimeter-Wave MIMO Radar Network for Human Activity Recognition and Fall Detection",
-   "authors": [
-    "Ann-Christine Froehlich",
-    "Desar Mejdani",
-    "Lukas Engel",
-    "Johanna Braeunig",
-    "Christoph Kammel",
-    "Martin Vossiek",
-    "Ingrid Ullmann"
-   ],
-   "abstract": "Falling is a major risk for elderly people. To enable independent living, fall detection and activity monitoring are desirable. Radar is a sensor principle that offers the possibility to detect falls in a contactless, privacy-preserving fashion. Therefore, in combination with deep learning, it has become a widely investigated technique for human activity recognition and fall detection. Current systems, however, come with some limitations: When using just one monostatic radar, it is impossible to measure lateral velocities. This motivates the use of a radar network consisting of two spatially orthogonal radars. Contrary to some previous works which applied similar radar networks, this paper introduces the first millimeter-wave multiple-input-multiple-output (MIMO) radar network with two orthogonal radars for human activity recognition and fall detection. Using millimeter-wave MIMO radars enables a higher resolution and the use of angular information for the recognition task. First measurement results and deep-learning-based activity recognition are presented.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548702"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548702"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10548013",
-   "title": "Radar Based Joint Human Activity and Agility Recognition via Multi Input Multi Task Learning",
-   "authors": [
-    "Emre Kurto\u011flu",
-    "Moeness G. Amin",
-    "Sevgi Z. Gurbuz"
-   ],
-   "abstract": "Radar-based recognition of human activities of daily living has been a focus of research for over a decade. Current techniques focus on generalized motion recognition of any person and rely on massive amounts of data to characterize generic human activity. However, human gait is actually a person-specific biometric, correlated with health and agility, which depends on a person's mobility ethogram. This paper proposes a multi-input multi-task deep learning framework for jointly learning a person's agility and activity. As a proof of concept, we consider three categories of agility represented by slow, fast and nominal motion articulations and show that joint consideration of agility and activity can lead to improved activity classification accuracy and estimation of agility. To the best of our knowledge, this work represents the first work considering personalized motion recognition and agility characterization using radar.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548013"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548013"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10548322",
-   "title": "FMCW Radar Range Profile and Micro-Doppler Signature Fusion for Improved Traffic Signaling Motion Classification",
-   "authors": [
-    "Bidya Debnath",
-    "Iffat Ara Ebu",
-    "Sabyasachi Biswas",
-    "Ali C. Gurbuz",
-    "John E. Ball"
-   ],
-   "abstract": "Human activity recognition plays a crucial role in Advanced Driver-Assisted Systems (ADAS). A significant challenge in achieving automotive autonomy lies in the difficulty faced by self-driving cars in navigating roads without operational traffic lights. In such scenarios, human intervention often involves directing vehicles through signaling with appropriate signs or gestures. This poses a considerable challenge for autonomous vehicles to interpret these gestures effectively. This study focuses on leveraging a dataset of traffic signaling motions obtained through millimeter-wave (mmWave) radar, a technology commonly used in the US traffic system. In this paper, we developed multimodal convolutional neural networks (CNN), considering both data fusion and feature fusion of radar range profiles and micro-doppler$(\\mu-\\mathbf{D})$signatures, and compared the results with Unimodal CNNs on range profile and$\\mu-\\mathbf{D}$signatures. The findings indicate that the fusion-based CNNs outperform unimodal CNNs based on individual radar range profiles and$\\mu- \\mathbf{D}$signatures by about 10% and 6.5% respectively. Specifically, the accuracy achieved through multimodal CNNs reached around 92% and 96% for data-level and feature-level fusion respectively, showcasing the effectiveness of combining information from both modalities in enhancing human gesture recognition in traffic-directing scenarios.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548322"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548322"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10548618",
-   "title": "Enhancing Indoor Radar Detection: An FMCW Radar System for Distinguishing Human Presence and Swinging Blinds",
-   "authors": [
-    "Xiangyuan Peng",
-    "Miao Zhang",
-    "Lorenzo Servadei",
-    "Robert Wille"
-   ],
-   "abstract": "This paper introduces an innovative indoor presence detection system with Frequency-Modulated Continuous-Wave (FMCW) radar, specifically engineered to address the challenge posed by swinging blinds in indoor environments. A prevalent issue in radar human detection for smart homes is the striking similarity between the motion of blinds swayed by natural wind and the moving patterns linked to human respiration. To overcome this challenge, our approach integrates motion frequency information using a Three-Dimensional Convolutional Neural Network (3D CNN) and utilizes deep metric learning to effectively distinguish between highly similar data from different classes. Remarkably, our model has achieved a classification accuracy of 96.85%, significantly surpassing the performance of existing state-of-the-art reconstruction-based methods. Additionally, our method is optimized for high operational efficiency, delivering real-time predictions every three seconds. This advancement highlights a contribution to the field of indoor radar presence detection, offering a more robust and efficient solution for smart home environments.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548618"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548618"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10548710",
-   "title": "CNN-Based In-Vehicle Occupant Sensing Using Millimeter-Wave Radar",
-   "authors": [
-    "Jayson P. van Marter",
-    "Anil Varghese Mani",
-    "Anand G. Dabak",
-    "Sandeep Rao",
-    "Murat Torlak"
-   ],
-   "abstract": "In-vehicle occupant sensing seeks to perform three primary tasks: detect one or more occupants in a vehicle, localize a detected occupant to a seat, and classify the detected occupant. While in-vehicle occupancy detection is very reliable using millimeter-wave radar, occupant localization and classification per seat are more challenging due to limited angular resolution, ambient reflections, and multipath reflections within the vehicle. In this paper, we propose a novel deep-learning method for high-accuracy occupant seat localization and classification. Our deep learning model extracts spatial features through a 3D convolutional neural network (CNN) and temporal features through a recurrent neural network (RNN), showing considerable improvement in accuracy as more data becomes available over time. Testing our proposed deep learning model on new groups of participants unseen during training and validation, we demonstrate an accuracy of 95.5% for occupant seat localization and an accuracy of 85.1% when classifying as baby, child, or adult.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548710"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548710"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10548969",
-   "title": "Deep Learning-Based High-Resolution Radar Micro-Doppler Signature Reconstruction for Enhanced Activity Recognition",
-   "authors": [
-    "Sabyasachi Biswas",
-    "Ahmed Manavi Alam",
-    "Ali C. Gurbuz"
-   ],
-   "abstract": "Micro-Doppler signatures$(\\mu-\\mathbf{DS})$play a crucial role in activity classification using radar. However, conventional methods for$\\mu-\\mathbf{DS}$generation, such as the Short-Time Fourier Transform (STFT), suffer from several limitations, such as the resolution limit, sensitivity to noise, and the need for parameter tuning. To overcome these challenges, we introduce a novel deep learning (DL) based approach that directly reconstructs high-resolution$\\mu-\\mathbf{DS}$from 1D complex time-domain signals. Our deep learning architecture comprises three key components: an autoencoder block to enhance the signal-to-noise ratio (SNR), a Convolutional STFT block to acquire the knowledge of frequency transformations necessary for generating pseudo-spectrograms, and a UNET block for the reconstruction of high-resolution spectrogram images. We conducted evaluations of the proposed method using both synthetic and real-world datasets. In the case of synthetic data, we generated 1D complex time-domain signals with multiple time-varying frequencies and assessed the network's performance in generating high-resolution$\\mu-\\mathbf{DS}$under different SNR levels. For real-world data, A radar-based American Sign Language (ASL) dataset, consisting of 20 ASL signs are used, to assess the classification performance achieved with$\\mu-\\mathbf{DS}$generated by the proposed approach. Our results demonstrated a 3.34% increase in classification accuracy compared to traditional STFT-based$\\mu-\\mathbf{DS}$. Both synthetic and experimental$\\mu-\\mathbf{DS}$revealed that our approach effectively learns to reconstruct higher-resolution and sparser spectrograms, showcasing its potential for improving radar-based activity recognition applications.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10548969"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10548969"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10549343",
-   "title": "Implementation of Deep Learning-based Kick Gesture Recognition Using 60 GHz Radar Sensor",
-   "authors": [
-    "Hyo-In Baek",
-    "Younghwan Chae",
-    "Hae-Seung Lim",
-    "Jae-Eun Lee",
-    "Seongwook Lee"
-   ],
-   "abstract": "In the realm of automotive technology, hands-free trunk operation systems have emerged as a cornerstone of convenience and functionality. Predominantly reliant on ultra-sonic and camera-based sensors, these systems, however, falter in adverse weather conditions such as rain, snow, and fog, and are limited by short detection ranges and susceptibility to false alarms due to unintentional movements. Addressing these limitations, this paper proposes an innovative solution utilizing a 60 GHz frequency-modulated continuous wave radar sensor. This system is resilient in various weather conditions and has a robust detection mechanism for kick gestures. By employing two-dimensional fast Fourier transform for range and velocity analysis and an antenna array system for azimuth angle extraction, our radar sensor effectively discerns kick gestures. The data, once processed, is channeled through controller area network flexible data-rate communication to a deep learning classifier. This classifier, tested for accuracy, successfully identifies valid kick gestures with a remarkable 99.75% accuracy. Our findings present a significant advancement in sensor technology for smart trunk systems, paving the way for more reliable and efficient hands-free automotive operations.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10549343"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10549343"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10549468",
-   "title": "5G-Based Passive Radar Sensing for Human Activity Recognition Using Deep Learning",
-   "authors": [
-    "Manu Dwivedi",
-    "Ian Ellis L. Hulede",
-    "Oscar Venegas",
-    "Jonathan Ashdown",
-    "Amitav Mukherjee"
-   ],
-   "abstract": "Wireless sensing and human activity recognition is an important research direction for next-generation wire-less communications systems as they evolve towards Integrated Sensing and Communications (ISAC) using a single waveform. Although gesture recognition is a well-studied field in WiFi systems, relatively few works have exploited the use of the Fifth Generation (5G) New Radio (NR) waveform for sensing and activity recognition. This paper explores the utilization of 5G NR as an illuminator of opportunity to perform passive radar detection and activity recognition. It proposes leveraging the synchronization signal block (SSB) signal of 5G, which is emitted periodically, for processing in passive coherent location (PCL) systems. We develop a signal processing pipeline involving processing of the SSBs that are transmitted at regular intervals to extract the Channel State Information (CSI) between the transmitter and the receiver. The CSI data which provides the characteristics of the radio channel is fed into a Deep Learning (DL) model to discern specific gestures. Experimental results with an over-the-air 5G signal collection campaign show excellent classification results across five categories of activities.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10549468"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10549468"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/radarconf2458775.2024.10549702",
-   "title": "CNN-Based Children Counting in Real-World Using Multiple IR-UWB Radars",
-   "authors": [
-    "Aejin Park",
-    "Kyungphil Ryoo",
-    "Sangyeop Lee",
-    "Suchun Park",
-    "Wonjong Lee",
-    "Kyoungwoo Lee"
-   ],
-   "abstract": "With the advancement of loT and sensor technology, the ability to detect human presence and count individuals in real-time has become increasingly essential. This is particularly significant in privacy-sensitive areas where traditional vision sensors are not feasible, making the counting of individuals a key aspect of safety. In this context, we propose the people counting method using Impulse Radio-Ultra WideBand (IR-UWB) radar as the most efficient and adaptable solution in real-world environments. While previous research for estimating the number of people with IR-UWB radar has largely been conducted in controlled experimental environments, real-world settings present challenges, such as numerous obstacles and the multi path effect. To address these, our approach involves the use of multiple IR-UWB radars. Furthermore, to validate our methodology, we set up a challenging real-world scenario to count the number of children in restrooms. Since children have a lower Radar Cross Section (RCS) value compared to adults, distinguishing children signals from multipath signals using a single IR-UWB radar presents a significant challenge. In this paper, we propose that visualizes multiple IR-UWB radar signals into single image, counting the number of children in restrooms using Convolutional Neural Network (CNN). Based on our experiments, our approach not only achieves a 95% accuracy rate in categorizing child counts as \u2018none\u2019, \u2018single\u2019, or \u2018many\u2019, but also reaches a 74% accuracy rate when distinguishing counts of 0 to 4 children.",
-   "published": "2024-05-06",
-   "date_q": 3,
-   "venue": "RadarConf",
-   "dois": [
-    "10.1109/radarconf2458775.2024.10549702"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/radarconf2458775.2024.10549702"
-   },
-   "conf": "RadarConf 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
    "pose": false
   },
   {
@@ -24587,31 +23663,6 @@
    "pose": false
   },
   {
-   "id": "10.1145/3625468.3652181",
-   "title": "A Driver Activity Dataset with Multiple RGB-D Cameras and mmWave Radars",
-   "authors": [
-    "Guan-Hua Li",
-    "Hsin-Che Chiang",
-    "Yi-Chen Li",
-    "Shervin Shirmohammadi",
-    "Cheng-Hsin Hsu"
-   ],
-   "abstract": "Driver activity recognition has become crucial for intelligent transportation and automotive safety systems. However, existing studies mainly focus on fatigue-related behaviors while neglecting other activities for analyzing driver behavior and intent. In this work, we introduce a novel dataset for fine-grained driver activities, utilizing diverse sensors such as mmWave radars, RGB, and depth cameras, each of which includes three camera angles: body, face, and hands. This multi-modal and multi-angle approach allows for comprehensive driver behavior analysis, including hand gestures, head movement, and object interactions. Moreover, including mmWave radars provides significant privacy advantages, as the sparse dynamic point clouds prevent the identification of the driver's face and other personal information. This dataset is valuable for researchers and developers on driver activity recognition and behavior analysis. It enables the development and evaluation of robust, privacy-conscious solutions for improving road safety, driver assistance, and in-vehicle interaction. Furthermore, the multi-modal nature of the data enables the exploration of sensor fusion techniques, unlocking the full potential of diverse sensing modalities to understand complex driver behaviors.",
-   "published": "2024-04-17",
-   "date_q": 3,
-   "venue": "ACM MM",
-   "dois": [
-    "10.1145/3625468.3652181"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3625468.3652181"
-   },
-   "conf": "ACM MM 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
    "id": "10.1109/jiot.2023.3344100",
    "title": "Human Activity Recognition From FMCW Radar Signals Utilizing Cross-Terms Free WVD",
    "authors": [
@@ -24676,223 +23727,6 @@
    },
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
-   "pose": false
-  },
-  {
-   "id": "arxiv:2312.10346",
-   "title": "MMBaT: A Multi-task Framework for mmWave-based Human Body Reconstruction and Translation Prediction",
-   "authors": [
-    "Jiarui Yang",
-    "Songpengcheng Xia",
-    "Yifan Song",
-    "Qi Wu",
-    "Ling Pei"
-   ],
-   "abstract": "Human body reconstruction with Millimeter Wave (mmWave) radar point clouds has gained significant interest due to its ability to work in adverse environments and its capacity to mitigate privacy concerns associated with traditional camera-based solutions. Despite pioneering efforts in this field, two challenges persist. Firstly, raw point clouds contain massive noise points, usually caused by the ambient objects and multi-path effects of Radio Frequency (RF) signals. Recent approaches typically rely on prior knowledge or elaborate preprocessing methods, limiting their applicability. Secondly, even after noise removal, the sparse and inconsistent body-related points pose an obstacle to accurate human body reconstruction. To address these challenges, we introduce mmBaT, a novel multi-task deep learning framework that concurrently estimates the human body and predicts body translations in subsequent frames to extract body-related point clouds. Our method is evaluated on two public datasets that are collected with different radar devices and noise levels. A comprehensive comparison against other state-of-the-art methods demonstrates our method has a superior reconstruction performance and generalization ability from noisy raw data, even when compared to methods provided with body-related point clouds.",
-   "published": "2024-04-14",
-   "date_q": 3,
-   "venue": "ICASSP",
-   "dois": [
-    "10.1109/icassp48485.2024.10448164",
-    "10.48550/arxiv.2312.10346"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2312.10346v1",
-    "PDF": "https://arxiv.org/pdf/2312.10346v1",
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10448164"
-   },
-   "note": "Accepted by IEEE ICASSP 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "ICASSP 2024",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "arxiv:2312.09489",
-   "title": "Multi-stage Learning for Radar Pulse Activity Segmentation",
-   "authors": [
-    "Zi Huang",
-    "Akila Pemasiri",
-    "Simon Denman",
-    "Clinton Fookes",
-    "Terrence Martin"
-   ],
-   "abstract": "Radio signal recognition is a crucial function in electronic warfare. Precise identification and localisation of radar pulse activities are required by electronic warfare systems to produce effective countermeasures. Despite the importance of these tasks, deep learning-based radar pulse activity recognition methods have remained largely underexplored. While deep learning for radar modulation recognition has been explored previously, classification tasks are generally limited to short and non-interleaved IQ signals, limiting their applicability to military applications. To address this gap, we introduce an end-to-end multi-stage learning approach to detect and localise pulse activities of interleaved radar signals across an extended time horizon. We propose a simple, yet highly effective multi-stage architecture for incrementally predicting fine-grained segmentation masks that localise radar pulse activities across multiple channels. We demonstrate the performance of our approach against several reference models on a novel radar dataset, while also providing a first-of-its-kind benchmark for radar pulse activity segmentation.",
-   "published": "2024-04-14",
-   "date_q": 3,
-   "venue": "ICASSP",
-   "dois": [
-    "10.1109/icassp48485.2024.10445810",
-    "10.48550/arxiv.2312.09489"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2312.09489v1",
-    "PDF": "https://arxiv.org/pdf/2312.09489v1",
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10445810"
-   },
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "ICASSP 2024",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "arxiv:2312.08894",
-   "title": "HAROOD: Human Activity Classification and Out-of-Distribution Detection with Short-Range FMCW Radar",
-   "authors": [
-    "Sabri Mustafa Kahya",
-    "Muhammet Sami Yavuz",
-    "Eckehard Steinbach"
-   ],
-   "abstract": "We propose HAROOD as a short-range FMCW radar-based human activity classifier and out-of-distribution (OOD) detector. It aims to classify human sitting, standing, and walking activities and to detect any other moving or stationary object as OOD. We introduce a two-stage network. The first stage is trained with a novel loss function that includes intermediate reconstruction loss, intermediate contrastive loss, and triplet loss. The second stage uses the first stage's output as its input and is trained with cross-entropy loss. It creates a simple classifier that performs the activity classification. On our dataset collected by 60 GHz short-range FMCW radar, we achieve an average classification accuracy of 96.51%. Also, we achieve an average AUROC of 95.04% as an OOD detector. Additionally, our extensive evaluations demonstrate the superiority of HAROOD over the state-of-the-art OOD detection methods in terms of standard OOD detection metrics.",
-   "published": "2024-04-14",
-   "date_q": 3,
-   "venue": "ICASSP",
-   "dois": [
-    "10.1109/icassp48485.2024.10447729",
-    "10.48550/arxiv.2312.08894"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2312.08894v1",
-    "PDF": "https://arxiv.org/pdf/2312.08894v1",
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10447729"
-   },
-   "note": "Accepted at ICASSP 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "ICASSP 2024",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/icassp48485.2024.10446797",
-   "title": "Source-Free Domain Adaptation for Millimeter Wave Radar Based Human Activity Recognition",
-   "authors": [
-    "Jin Liu",
-    "Dejiao Zeng",
-    "Ludi Li",
-    "Hanhe Lin",
-    "Xu Tian"
-   ],
-   "abstract": "Human activity recognition based on millimeter-wave radar is dedicated to monitor people\u2019s daily activities and detect specific dangerous actions. Although existing methods achieve some improvement, they rarely consider the challenges of domain difference, such as ages and environments. To address this challenge, we propose a source-free domain adaptation method for millimeter wave radar based human activity recognition, which achieves knowledge transfer from the source domain to the target domain. Firstly, we propose balanced clustering to obtain cluster centers of source domain as the prior-knowledge through the pre-trained model. Then, in order to perform domain adaptation, the model is fine-tuned by the integration of domain adaptation and self-supervision of the target domain. Experiment results on several transfer tasks show that our proposed method is effective in human activity recognition and outperforms some other advanced transfer learning methods.",
-   "published": "2024-04-14",
-   "date_q": 3,
-   "venue": "ICASSP",
-   "dois": [
-    "10.1109/icassp48485.2024.10446797"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10446797"
-   },
-   "conf": "ICASSP 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/icassp48485.2024.10447288",
-   "title": "GSTNet: Gait Spatio-Temporal Network for Gait Recognition Using Millimeter-Wave Radar",
-   "authors": [
-    "Qiuxia Wu",
-    "Zicheng Wang",
-    "Kunming Su",
-    "Sangni Xu"
-   ],
-   "abstract": "The millimeter-wave (mmWave) radar-based gait recognition technology has attracted significant attention due to its cost-effectiveness and weather resilience. The majority of existing methods are primarily designed for the recognition of gait patterns on the fixed route, and they achieve significant performance. However, fewer advancements have been made in gait pattern recognition for the free route, primarily owing to the challenges posed by data sparsity and route diversity in such contexts. To take those issues into account, we present a novel framework named Gait Spatio-Temporal Network (GSTNet), designed for efficient human gait recognition from spatiotemporal features. The GSTNet is composed of Multi-Temporal Resolution DGCNN (MTRD) and Dynamic Feature Capturing Module (DFCM). The MTDR regroups frames before edge convolution, extracting not only the spatial features of each frame but also the dynamic features from neighboring frames to cope with relative data sparsity. The DFCM adaptively generates weights for each frame through temporal features to handle diverse gait samples. Experiments demonstrate our GSTNet achieves state-of-the-art on the mmGait and STPointGCN datasets. Additionally, we provide results from the ablation study to further validate the efficacy of the proposed framework.",
-   "published": "2024-04-14",
-   "date_q": 3,
-   "venue": "ICASSP",
-   "dois": [
-    "10.1109/icassp48485.2024.10447288"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10447288"
-   },
-   "conf": "ICASSP 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/icassp48485.2024.10446234",
-   "title": "SIMFALL: A Data Generator for RF-Based Fall Detection",
-   "authors": [
-    "Jiamu Li",
-    "Dongheng Zhang",
-    "Qi Chen",
-    "Yadong Li",
-    "Jianyang Wang",
-    "Wenxuan Li",
-    "Yang Hu",
-    "Qibin Sun",
-    "Yan Chen"
-   ],
-   "abstract": "Fall detection using Radio Frequency (RF) signals with deep learning has exhibited significant promise in recent years. However, the costly collection of RF data with falls has hampered the performance of existing methods. While there has been approaches which can generate RF signals using various simulation methods, they rely on human-body modeling based on other modalities. Moreover, the realism of the generated signals is insufficient because these approaches cannot accurately capture the human radar cross section (RCS). In this paper, we propose SimFall, which generates simulated data for RF-based fall detection without overhead for data collection. SimFall first simulates the fall process by manipulating the human body mesh based on practical fall model. Then a grid shooting and bouncing ray (SBR) method is utilized to calculate the accurate RCS. Finally, SimFall computes the original signal and transforms it into different forms that reveal the features of falls. The experimental results demonstrate that the data produced by SimFall effectively enhances the accuracy of the RF-based fall detection network.",
-   "published": "2024-04-14",
-   "venue": "ICASSP",
-   "conf": "ICASSP 2024",
-   "dois": [
-    "10.1109/icassp48485.2024.10446234"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10446234"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "date_checked": true,
-   "date_q": 3,
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1109/icassp48485.2024.10448323",
-   "title": "Enabling Orientation-Free Mmwave-Based Vital Sign Sensing with Multi-Domain Signal Analysis",
-   "authors": [
-    "Hanqin Gong",
-    "Dongheng Zhang",
-    "Jinbo Chen",
-    "Yadong Li",
-    "Guixin Xu",
-    "Yuqin Yuan",
-    "Yang Hu",
-    "Yan Chen"
-   ],
-   "abstract": "Contactless vital signs estimation using mmWave radar has gained significant attention. However, existing studies are built upon the radar being directed facing the thorax to capture fine-grained vital signs, ignoring the angle variation between the radar and thorax in practical deployment. In this paper, we propose a spatial-temporal optimization model to estimate the human body orientations between the radar and thorax through extracting the multi-domain features of reflected signal. By aligning the signal variation captured from different angles, we can realize orientation-free vital sign sensing. The system achieves an average angle estimation error of 13.1\u00b0, and a 14.8% discrepancy reduction in terms of the mean absolute error of the signal captured at different angles.",
-   "published": "2024-04-14",
-   "venue": "ICASSP",
-   "conf": "ICASSP 2024",
-   "dois": [
-    "10.1109/icassp48485.2024.10448323"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10448323"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "date_checked": true,
-   "date_q": 3,
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1109/icassp48485.2024.10448405",
-   "title": "Motion-Tolerant Radar-Based Heart Sound Detection",
-   "authors": [
-    "Yu Rong",
-    "Kawon Han",
-    "Isabella Lenz",
-    "Daniel W. Bliss"
-   ],
-   "abstract": "This paper presents a novel motion-tolerant heart sound (HS) detection approach using a millimeter-wave (mmWave) Frequency-Modulated Continuous Wave (FMCW) radar sensor. Recent works demonstrate, in ideal stationary scenarios, radar-based HS detection from chest surface vibrations due to sound pressure waves. However, similar to the known motion distortion problem for radar-based vital signs detection, we have observed that HS measurement is severely affected by other motion artifacts as the HS-induced skin vibration is extremely small (a few micrometers) compared to body motion. Therefore, we develop a phase-tracking-based motion cancellation technique to mitigate the effect of body motions and thus radar-based HS detection is feasible. Simulation and measurement results validate the motion-tolerant radar-based HS detection in the presence of random body motions (RBM).",
-   "published": "2024-04-14",
-   "venue": "ICASSP",
-   "conf": "ICASSP 2024",
-   "dois": [
-    "10.1109/icassp48485.2024.10448405"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/icassp48485.2024.10448405"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "date_checked": true,
-   "date_q": 3,
-   "tab": "conf",
    "pose": false
   },
   {
@@ -25395,30 +24229,6 @@
    "pose": true
   },
   {
-   "id": "10.1145/3643543",
-   "title": "XRF55: A Radio Frequency Dataset for Human Indoor Action Analysis",
-   "authors": [
-    "Fei Wang",
-    "Yizhe Lv",
-    "Mengdie Zhu",
-    "Han Ding",
-    "Jinsong Han"
-   ],
-   "abstract": "Radio frequency (RF) devices such as Wi-Fi transceivers, radio frequency identification tags, and millimeter-wave radars have appeared in large numbers in daily lives. The presence and movement of humans can affect the propagation of RF signals, further, this phenomenon is exploited for human action recognition. Compared to camera solutions, RF approaches exhibit greater resilience to occlusions and lighting conditions, while also raising fewer privacy concerns in indoor scenarios. However, current works have many limitations, including the unavailability of datasets, insufficient training samples, and simple or limited action categories for specific applications, which seriously hinder the growth of RF solutions, presenting a significant obstacle in transitioning RF sensing research from the laboratory to a wide range of everyday life applications. To facilitate the transitioning, in this paper, we introduce and release a large-scale multiple radio frequency dataset, named XRF55, for indoor human action analysis. XRF55 encompasses 42.9K RF samples and 55 action classes of human-object interactions, human-human interactions, fitness, body motions, and human-computer interactions, collected from 39 subjects within 100 days. These actions were meticulously selected from 19 RF sensing papers and 16 video action recognition datasets. Each action is chosen to support various applications with high practical value, such as elderly fall detection, fatigue monitoring, domestic violence detection, etc. Moreover, XRF55 contains 23 RFID tags at 922.38MHz, 9 Wi-Fi links at 5.64GHz, one mmWave radar at 60-64GHz, and one Azure Kinect with RGB+D+IR sensors, covering frequency across decimeter wave, centimeter wave, and millimeter wave. In addition, we apply a mutual learning strategy over XRF55 for the task of action recognition. Unlike simple modality fusion, under mutual learning, three RF modalities are trained collaboratively and then work solely. We find these three RF modalities will promote each other. It is worth mentioning that, with synchronized Kinect, XRF55 also supports the exploration of action detection, action segmentation, pose estimation, human parsing, mesh reconstruction, etc., with RF-only or RF-Vision approaches.",
-   "published": "2024-03-06",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3643543"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3643543"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
    "id": "10.1109/jerm.2024.3368688",
    "title": "Acceleration-Based Low-Cost CW Radar System for Real-Time Elderly Fall Detection",
    "authors": [
@@ -25911,33 +24721,6 @@
    "pose": false
   },
   {
-   "id": "arxiv:2403.11261",
-   "title": "A Lie Group Approach to Riemannian Batch Normalization",
-   "authors": [
-    "Ziheng Chen",
-    "Yue Song",
-    "Yunmei Liu",
-    "Nicu Sebe"
-   ],
-   "abstract": "Manifold-valued measurements exist in numerous applications within computer vision and machine learning. Recent studies have extended Deep Neural Networks (DNNs) to manifolds, and concomitantly, normalization techniques have also been adapted to several manifolds, referred to as Riemannian normalization. Nonetheless, most of the existing Riemannian normalization methods have been derived in an ad hoc manner and only apply to specific manifolds. This paper establishes a unified framework for Riemannian Batch Normalization (RBN) techniques on Lie groups. Our framework offers the theoretical guarantee of controlling both the Riemannian mean and variance. Empirically, we focus on Symmetric Positive Definite (SPD) manifolds, which possess three distinct types of Lie group structures. Using the deformation concept, we generalize the existing Lie groups on SPD manifolds into three families of parameterized Lie groups. Specific normalization layers induced by these Lie groups are then proposed for SPD neural networks. We demonstrate the effectiveness of our approach through three sets of experiments: radar recognition, human action recognition, and electroencephalography (EEG) classification. The code is available at https://github.com/GitZH-Chen/LieBN.git.",
-   "published": "2024-01-16",
-   "date_q": 3,
-   "venue": "ICLR 2024 poster",
-   "dois": [
-    "10.48550/arxiv.2403.11261"
-   ],
-   "links": {
-    "arXiv": "http://arxiv.org/abs/2403.11261v1",
-    "PDF": "https://arxiv.org/pdf/2403.11261v1",
-    "OpenReview": "https://openreview.net/forum?id=okYdj8Ysru"
-   },
-   "note": "Accepted by ICLR 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "conf": "ICLR 2024",
-   "tab": "conf",
-   "pose": false
-  },
-  {
    "id": "10.1109/tim.2024.3353863",
    "title": "Performance Analysis of a Walk-Through Portal Array for Passive Millimeter-Wave 3-D Imaging",
    "authors": [
@@ -26151,231 +24934,6 @@
    "added": "2026-12-08T11:08+00:00",
    "tab": "ieee",
    "pose": false
-  },
-  {
-   "id": "10.1145/3699754",
-   "title": "Uranus: Empowering Generalized Gesture Recognition with Mobility through Generating Large-scale mmWave Radar Data",
-   "authors": [
-    "Yue Ling",
-    "Dong Yang Zhao",
-    "Kaikai Deng",
-    "Kangwen Yin",
-    "Wenxin Zheng",
-    "Huad\u00f3ng Ma"
-   ],
-   "abstract": "Millimeter-wave radar shows great sensing capabilities for pervasive and privacy-preserving gesture recognition. However, the lack of large-scale, dynamic radar datasets hinders the advancement of deep learning models for generalized gesture recognition in dynamic scenes. To address this problem, we opt for designing a system that employs wealthy dynamic 2D videos to generate realistic radar data, but it confronts two challenges including i) simulating the complex signal reflection characteristics of humans and the background and ii) extracting elusive gesture-relevant features from dynamic radar data. To this end, we design Uranus with two key components: (i) a dynamic data generation network (DDG-Net) combines several key modules, human reflection model, background reflection extractor, and data fitting model to simulate the signal reflection characteristics of humans and the background, followed by fitting the number and global distribution of points in point clouds to generate realistic radar data; (ii) a dynamic gesture recognition network (DGR-Net) combines two modules, spatial feature extraction and global feature fusion, to extract spatial and global features of points in point clouds, respectively, to achieve generalized gesture recognition. We implement and evaluate Uranus with dynamic video data from public video sources and self-collected radar data, demonstrating that Uranus outperforms the state-of-the-art approaches for gesture recognition in dynamic scenes.",
-   "published": "2024-01-01",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3699754"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3699754",
-    "PDF": "https://dl.acm.org/doi/pdf/10.1145/3699754"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3678552",
-   "title": "RDGait: A mmWave Based Gait User Recognition System for Complex Indoor Environments Using Single-chip Radar",
-   "authors": [
-    "Dequan Wang",
-    "Xinran Zhang",
-    "Kai Wang",
-    "Wang Lingyu",
-    "Xiaoran Fan",
-    "Yanyong Zhang"
-   ],
-   "abstract": "In this paper, we aim to study millimeter-wave-based gait recognition in complex indoor environments, focusing on dealing with multipath ghosts and supporting rapid deployment to new environments. We design a ghost detection algorithm based on velocity change patterns. This algorithm relies solely on velocity estimation, requiring no environmental priors or multipath modeling. Hence, it is suitable for single-chip millimeter-wave radar with low angular resolution and can be conveniently deployed in new indoor settings. In addition, we build a gait recognition network based on an attention-based Recurrent Neural Network (RNN) to extract spatiotemporal-velocity features from RD heatmaps. We have evaluated RDGait in two scenarios: a corridor scenario and a crowded office scenario, with 125 volunteers of different genders and ages ranging from 6 to 63. RDGait achieves a user recognition accuracy exceeding 95% among 125 candidates in both scenarios. We have further deployed RDGait in two additional scenarios using the pretrain-finetune approach. With minimal user registration data, RDGait could achieve satisfactory (> 90%) recognition accuracy in these new environments considering different radar placements, heights, and number of co-existing users.",
-   "published": "2024-01-01",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3678552"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3678552"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3678581",
-   "title": "Hypnos: A Contactless Sleep Stage Monitoring System Using UWB Signals",
-   "authors": [
-    "Siheng Li",
-    "Beihong Jin",
-    "Fusang Zhang",
-    "Zhi Wang",
-    "Junqi Ma",
-    "Xiaoyong Ren",
-    "Haiqin Liu"
-   ],
-   "abstract": "As a fundamental physiological process, sleep plays a vital role in human health. High-quality sleep requires a reasonable distribution of sleep duration over different sleep stages. Recently, contactless solutions have been used for in-home sleep stage monitoring via wireless signals as it enables monitoring daily sleep in a non-intrusive manner. However, various factors, such as the subject's physiological characteristics during sleep, the subject's health status, and even the sleep environment, pose challenges to wireless signal analysis. In this paper, we propose Hypnos, a contactless sleep monitoring system that identifies different sleep stages using an ultra-wideband (UWB) device. Hypnos enables automated bed localization and extracts signals containing coarse-grained body movements and fine-grained chest movements due to breathing and heartbeat from the subject, which acts as the preparation step for sleep staging. The key to our system is a seq2seq deep learning model, which adopts an attention-based sequence encoder to learn the patterns and transitions within and between sleep epochs and combines with contrastive learning to improve the generalizability of the encoder. Particularly, we incorporate sleep apnea detection as an auxiliary task into the model to reduce the interference of sleep apnea with sleep staging. Moreover, we design a two-step training for better adaptation of subjects with different severities of sleep disorders. We conduct extensive experiments on 100 subjects, including healthy individuals and patients with sleep disorders, and the experimental results show that Hypnos achieves excellent performance in multi-stage sleep classification (including 5-stage sleep classification), and outperforms other baseline methods.",
-   "published": "2024-01-01",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3678581"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3678581",
-    "PDF": "https://dl.acm.org/doi/pdf/10.1145/3678581"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1145/3678512",
-   "title": "View-agnostic Human Exercise Cataloging with Single MmWave Radar",
-   "authors": [
-    "Alan Liu",
-    "Yu-Tai Lin",
-    "Karthikeyan Sundaresan"
-   ],
-   "abstract": "Advances in mmWave-based sensing have enabled a privacy-friendly approach to pose and gesture recognition. Yet, providing robustness with the sparsity of reflected signals has been a long-standing challenge towards its practical deployment, constraining subjects to often face the radar. We present RF-HAC- a first-of-its-kind system that brings robust, automated and real-time human activity cataloging to practice by not only classifying exercises performed by subjects in their natural environments and poses, but also tracking the corresponding number of exercise repetitions. RF-HAC's unique approach (i) brings the diversity of multiple radars to scalably train a novel, self-supervised, pose-agnostic transformer-based exercise classifier directly on 3D RF point clouds with minimal manual effort and be deployed on a single radar; and (ii) leverages the underlying doppler behavior of exercises to design a robust self-similarity based segmentation algorithm for counting the repetitions in unstructured RF point clouds. Evaluations on a comprehensive set of challenging exercises in both seen and unseen environments/subjects highlight RF-HAC's robustness with high accuracy (over 90%) and readiness for real-time, practical deployments over prior art.",
-   "published": "2024-01-01",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3678512"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3678512"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1145/3643551",
-   "title": "UHead: Driver Attention Monitoring System Using UWB Radar",
-   "authors": [
-    "Chongzhi Xu",
-    "Xiaolong Zheng",
-    "Zhiyuan Ren",
-    "Liang Liu",
-    "Huad\u00f3ng Ma"
-   ],
-   "abstract": "The focus of Advanced driver-assistance systems (ADAS) is extending from the vehicle and road conditions to the driver because the driver's attention is critical to driving safety. Although existing sensor and camera based methods can monitor driver attention, they rely on specialised hardware and environmental conditions. In this paper, we aim to develop an effective and easy-to-use driver attention monitoring system based on UWB radar. We exploit the strong association between head motions and driver attention and propose UHead that infers driver attention by monitoring the direction and angle of the driver's head rotation. The core idea is to extract rotational time-frequency representation from reflected signals and to estimate head rotation angles from complex head reflections. To eliminate the dynamic noise generated by other body parts, UHead leverages the large magnitude and high velocity of head rotation to extract head motion information from the dynamically coupled information. UHead uses a bilinear joint time-frequency representation to avoid the loss of time and frequency resolution caused by windowing of traditional methods. We also design a head structure-based rotation angle estimation algorithm to accurately estimate the rotation angle from the time-varying rotation information of multiple reflection points in the head. Experimental results show that we achieve 12.96\u00b0 median error of 3D head rotation angle estimation in real vehicle scenes.",
-   "published": "2024-01-01",
-   "venue": "IMWUT",
-   "dois": [
-    "10.1145/3643551"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3643551"
-   },
-   "conf": "IMWUT 2024",
-   "added": "2026-12-08T11:08+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3636534.3690679",
-   "title": "Fine-grained Textile Moisture Sensing with Commodity UWB",
-   "authors": [
-    "Chi Lin",
-    "Zhaohe Wang",
-    "Jie Xiong",
-    "Fengqi Li",
-    "Guowei Wu"
-   ],
-   "abstract": "RF sensing has attracted a tremendous amount of attention and achieved promising progress in applications such as human gesture recognition and vital sign monitoring. This paper delves into sensing the moisture level of fabrics---an important metric for smart clothing, wound care, and textile manufacturing. We present TMSense, an innovative contact-free fabric moisture measurement system that leverages UWB signals for sensing. We introduce a set of signal processing methods to tackle the challenge of weak fabric reflections that can be easily overwhelmed by noise interference. Additionally, we adopt a model-driven approach to get rid of reliance on extensive datasets. By exploiting the changes in the dielectric properties induced by moisture in textile fabrics, we establish a theoretical model that bridges the characteristics of the RF signal with the moisture content. Based on this model, we successfully eliminate interfering factors such as target-device distance and target attributes through delicate signal processing and parameter calibration. Comprehensive experiments conducted under various conditions, including different materials, sample forms, and parameter settings, demonstrate an impressively low median error of 1.4% on textile moisture measurements, outperforming commodity moisture sensors on the market.",
-   "published": "2024-01-01",
-   "venue": "MobiCom",
-   "conf": "MobiCom 2024",
-   "dois": [
-    "10.1145/3636534.3690679"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3636534.3690679"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3636534.3698860",
-   "title": "Demo: Real-time mmWave Radar Human Sensing Testbed",
-   "authors": [
-    "Ruofeng Liu",
-    "Shuai Wang",
-    "Shuai Wang",
-    "Wenchao Jiang",
-    "Weiwei Chen",
-    "Ruili Shi",
-    "Luoyu Mei",
-    "Taiwei Ling"
-   ],
-   "abstract": "Millimeter-wave (mmWave) radar is emerging as a promising sensor for various human sensing tasks. Deep learning is frequently applied in radar-based applications, which typically require extensive data collection and labeling. In this demo, we present a low-cost hardware setup and a cross-platform software pipeline that automatically captures radar data of human activities, labels ground truth, and tests inference models in real time. The effectiveness of the testbed is demonstrated through real-time human pose estimation.",
-   "published": "2024-01-01",
-   "venue": "MobiCom",
-   "conf": "MobiCom 2024",
-   "dois": [
-    "10.1145/3636534.3698860"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3636534.3698860"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true
-  },
-  {
-   "id": "10.1145/3643832.3661889",
-   "title": "UWB-Fi: Pushing Wi-Fi towards Ultra-wideband for Fine-Granularity Sensing",
-   "authors": [
-    "Xin Li",
-    "Hongbo Wang",
-    "Zhe Chen",
-    "Zhiping Jiang",
-    "Jun Luo"
-   ],
-   "abstract": "The limited bandwidth of Wi-Fi severely confines the granularity (especially in differentiating multiple subjects) of Wi-Fi sensing, posing a significant challenge for its wide adoption. Though utilizing multiple channels to expand the effective bandwidth sounds plausible, continuous spectrum stitching towards ultra-wideband (UWB) is far from practical given various constraints (e.g., the runtime channel availability and inconsistent channel responses across a wide bandwidth). To this end, we propose UWB-Fi as a novel Wi-Fi sensing system with ultra-wide bandwidth, leveraging only discrete and irregular channel sampling. We first design a fast channel hopping scheme to perform arbitrary sampling across 4.7GHz (i.e., 2.4 to 7.1GHz) bandwidth on commodity Wi-Fi hardware without interrupting default communications. As no signal processing tool is available to handle such channel samples, we innovate in a model-based deep learning approach that translates discrete channel samples to high-dimensional spectral parameters; this method successfully avoids the bias-variance tradeoff in parameter estimation, while filtering out hardware-related offsets inherent to Wi-Fi. Through extensive evaluations, we demonstrate that UWB-Fi successfully achieves fine-granularity sensing, enabling centimeter-level resolution for indoor multi-person sensing.",
-   "published": "2024-01-01",
-   "venue": "MobiSys",
-   "conf": "MobiSys 2024",
-   "dois": [
-    "10.1145/3643832.3661889"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3643832.3661889"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": false
-  },
-  {
-   "id": "10.1145/3666025.3699331",
-   "title": "mmCLIP: Boosting mmWave-based Zero-shot HAR via Signal-Text Alignment",
-   "authors": [
-    "Qiming Cao",
-    "Hongfei Xue",
-    "Tianci Liu",
-    "Xingchen Wang",
-    "Haoyu Wang",
-    "Xincheng Zhang",
-    "Lu Su"
-   ],
-   "abstract": "Millimeter-wave (mmWave) based human activity recognition (HAR) systems have demonstrated promising performance in various applications, leveraging the power of deep neural networks. However, these systems are suffering from the scarcity of available mmWave data for model training. To address this challenge, we explore the possibility of transferring knowledge from large AI models built on massive text and visual data to enhance the generalizability of mmWave-based HAR models. Towards this end, we introduce mmCLIP, a novel system that aligns mmWave signal space and text space to facilitate zero-shot recognition for unseen activities. To enable this alignment, we employ cross-modality signal synthesis to augment mmWave signal data using large human mesh datasets and design an activity attribute decomposition and recomposition approach to characterize the semantic interconnections among activities. We conducted extensive experiments to demonstrate the effectiveness of our proposed framework.",
-   "published": "2024-01-01",
-   "venue": "SenSys",
-   "conf": "SenSys 2024",
-   "dois": [
-    "10.1145/3666025.3699331"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1145/3666025.3699331"
-   },
-   "added": "2026-12-28T16:44+00:00",
-   "tab": "conf",
-   "pose": true
   }
  ],
  "pending": [
@@ -27730,25 +26288,6 @@
    "date_q": 2
   },
   {
-   "id": "10.1109/tim.2026.3767320",
-   "title": "Motion-Compensated Detection of Vocal Signal from a Moving Subject Using mmWave FMCW Radar",
-   "authors": [
-    "Yong-Il Park",
-    "Jung-Hoon Han"
-   ],
-   "abstract": "",
-   "published": "2026-12-23",
-   "date_q": 2,
-   "venue": "IEEE Transactions on Instrumentation and Measurement",
-   "dois": [
-    "10.1109/tim.2026.3767320"
-   ],
-   "links": {
-    "Publisher": "https://doi.org/10.1109/tim.2026.3767320"
-   },
-   "added": "2026-12-24T13:56+00:00"
-  },
-  {
    "id": "10.1109/lawp.2026.3767686",
    "title": "Full Metal Millimeter Wave Horizontally Polarized Omnidirectional Filtering Antenna Array",
    "authors": [
@@ -28960,6 +27499,74 @@
     "Publisher": "https://doi.org/10.1109/jsen.2026.3765695"
    },
    "added": "2026-12-31T14:35+00:00"
+  },
+  {
+   "id": "10.1109/jiot.2026.3769286",
+   "title": "Non-Contact Blood Pressure Monitoring with Personalized Pulse Wave Reconstruction and Multi-Domain Feature Fusion Using Millimeter-Wave Radar",
+   "authors": [
+    "Xiaolu Zeng",
+    "Dongyuan Xiao",
+    "Xiaopeng Yang",
+    "Miao Liu",
+    "Wenfeng Che",
+    "Zemin Kuang"
+   ],
+   "abstract": "",
+   "published": "2026-12-31",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3769286"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3769286"
+   },
+   "added": "2027-01-01T14:59+00:00"
+  },
+  {
+   "id": "10.1109/jiot.2026.3769229",
+   "title": "Movable RIS-Assisted 5G Millimeter-Wave Communication Coverage Extension: Geometry-Based Optimization and Indoor Experimental Validation",
+   "authors": [
+    "Wenkang Yang",
+    "Ziqian Zhang",
+    "Kui Tang",
+    "Ke Chen",
+    "Junming Zhao",
+    "Tian Jiang",
+    "Yijun Feng"
+   ],
+   "abstract": "",
+   "published": "2026-12-31",
+   "date_q": 2,
+   "venue": "IEEE Internet of Things Journal",
+   "dois": [
+    "10.1109/jiot.2026.3769229"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jiot.2026.3769229"
+   },
+   "added": "2027-01-01T14:59+00:00"
+  },
+  {
+   "id": "10.1109/jas.2026.125798",
+   "title": "Aerial-Surface-Undersea Monitoring of Maritime Uncooperative Target via Radar-Optical-Acoustic Composite Measurements",
+   "authors": [
+    "Yuehang Jiang",
+    "Xian Yang",
+    "Jing Yan",
+    "Zexing Tian",
+    "Xinping Guan"
+   ],
+   "abstract": "",
+   "published": "2026-12-01",
+   "venue": "IEEE/CAA Journal of Automatica Sinica",
+   "dois": [
+    "10.1109/jas.2026.125798"
+   ],
+   "links": {
+    "Publisher": "https://doi.org/10.1109/jas.2026.125798"
+   },
+   "added": "2027-01-01T14:59+00:00"
   }
  ]
 }
